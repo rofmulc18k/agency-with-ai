@@ -446,6 +446,7 @@ def write_reader(output):
     assets.mkdir(exist_ok=True)
     for name in ("reader.css", "reader.js"):
         shutil.copyfile(PRESENTATION / name, assets / name)
+    shutil.copyfile(ROOT / "LICENSE", output / "LICENSE")
     (output / "index.html").write_text(reader, encoding="utf-8")
 
 

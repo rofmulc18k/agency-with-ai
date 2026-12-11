@@ -2,6 +2,8 @@
 
 MIT 6.S950 *Agency with AI* 2026 年秋季课程的 12 讲中文课件。[课程官网](https://agencyai.mit.edu/) · [翻译、读图补注与署名](translation/README.md)
 
+课程材料和中文改编采用 [CC BY-SA 4.0](LICENSE)。第三方材料、代码和字体适用各自的许可条款。
+
 ## 本地浏览
 
 ```sh
