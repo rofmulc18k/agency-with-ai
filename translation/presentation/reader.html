@@ -4,47 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>用 AI，保有主动权 · 中文课件</title>
-  <link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">
   <link rel="stylesheet" href="reader/reader.css">
   <script defer src="reader/reader.js"></script>
 </head>
-<body>
-  <a class="skip" href="#lecture-heading">跳到课件</a>
-  <header class="masthead">
-    <a class="brand" href="index.html" lang="en">agency <i>with</i> AI</a>
-    <div class="course">
-      <span class="course-code">MIT 6.S950</span>
-      <span>用 AI，保有主动权</span>
+<body class="reader">
+  <a class="skip" href="#player">跳到课件</a>
+  <button class="contents-toggle" type="button" aria-controls="contents" aria-expanded="false" hidden>讲次目录</button>
+  <aside id="contents" class="sidebar">
+    <nav aria-label="讲次目录">
+      <!--reader:contents-->
+    </nav>
+    <div class="sidebar-actions">
+      <a id="standalone" href="<!--reader:deck-->" target="_blank" rel="noopener">独立打开 <span aria-hidden="true">↗</span></a>
+      <a href="about.html">关于</a>
     </div>
-    <button class="contents-toggle" type="button" aria-controls="contents" aria-expanded="false" hidden>讲次目录</button>
-  </header>
-  <div class="shell">
-    <aside id="contents" class="sidebar">
-      <nav aria-label="讲次目录">
-        <h2 class="contents-label">课程目录</h2>
-        <!--reader:contents-->
-      </nav>
-    </aside>
-    <main class="main">
-      <div class="deck-heading">
-        <div>
-          <p class="deck-module" id="lecture-module"><!--reader:module--></p>
-          <h1 id="lecture-heading" tabindex="-1"><!--reader:title--></h1>
-        </div>
-        <a class="standalone" id="standalone" href="<!--reader:deck-->" target="_blank" rel="noopener">
-          独立打开 <span aria-hidden="true">↗</span>
-        </a>
-      </div>
-      <div class="player" id="player">
-        <iframe src="<!--reader:deck-->" title="<!--reader:title-->" allowfullscreen></iframe>
-      </div>
-      <footer class="credits">
-        <p>原作 Shen Shen，MIT EECS · 2026 年秋</p>
-        <p><a href="https://agencyai.mit.edu/">原课程网站</a> ·
-          <a href="https://agencyai.mit.edu/credits/">署名与许可</a> ·
-          <a href="LICENSE">CC BY-SA 4.0</a></p>
-      </footer>
-    </main>
-  </div>
+  </aside>
+  <main class="player" id="player" aria-label="课件" tabindex="-1">
+    <iframe src="<!--reader:deck-->" title="<!--reader:title-->" allowfullscreen></iframe>
+  </main>
 </body>
 </html>

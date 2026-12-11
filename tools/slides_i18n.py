@@ -429,13 +429,13 @@ def write_reader(output):
             title = unescape(re.search(r"<title>(.*?)</title>", html).group(1)).split("｜", 1)[-1]
             label = title.split("：", 1)[-1]
             current = ' aria-current="page"' if first is None else ""
-            first = first or {"module": module, "title": title, "deck": path}
+            first = first or {"title": title, "deck": path}
             links.append(
                 f'<li><a href="{path}" data-lecture="{name}" data-title="{escape(title)}"{current}>'
                 f'<span class="lecture-number">{number:02}</span><span>{escape(label)}</span></a></li>'
             )
         if links:
-            sections.append(f'<section class="module"><h3>{module}</h3><ul>{"".join(links)}</ul></section>')
+            sections.append(f'<section class="module"><h2>{module}</h2><ul>{"".join(links)}</ul></section>')
     if first is None:
         return
     reader = (PRESENTATION / "reader.html").read_text(encoding="utf-8")
@@ -444,9 +444,10 @@ def write_reader(output):
         reader = reader.replace(f"<!--reader:{field}-->", escape(value))
     assets = output / "reader"
     assets.mkdir(exist_ok=True)
-    for name in ("reader.css", "reader.js"):
+    for name in ("reader.css", "reader.js", "OFL-WenKai.txt"):
         shutil.copyfile(PRESENTATION / name, assets / name)
     shutil.copyfile(ROOT / "LICENSE", output / "LICENSE")
+    shutil.copyfile(PRESENTATION / "about.html", output / "about.html")
     (output / "index.html").write_text(reader, encoding="utf-8")
 
 
