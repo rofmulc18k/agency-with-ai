@@ -1,0 +1,324 @@
+title: '6.S950 - Agency with AI (Fall 26) - Lecture 3: Vibe or Spec'
+slides:
+- number: 1
+  id: dbc124755561
+  strings:
+    6882e08cf69aff1120c4b8615a697b29/1: 'Lecture 3: Vibe or Spec'
+    b105bc48f4bfc4cd1db456e8f41615ee/1: Shen Shen
+    b105bc48f4bfc4cd1db456e8f41615ee/2: Sep 29, 2026
+    b105bc48f4bfc4cd1db456e8f41615ee/3: 2:30pm, Room 37-212
+    b105bc48f4bfc4cd1db456e8f41615ee/4: ⟦1⟧Slides in PDF⟦/1⟧
+    241846ca754d4a81668d4cca1940e101/1: ⟦1⟧Effective AI use in applied machine-learning projects⟦/1⟧
+- number: 2
+  id: 9bdb9d9d2f4a
+  strings:
+    1ce3e75e8c674df88c2fe1aa99434355/1: Outline
+    57b98cf8d9ea4cc9b1548b531e3bd21d/1: A. from vibe to spec
+    57b98cf8d9ea4cc9b1548b531e3bd21d/2: B. why vibe
+    57b98cf8d9ea4cc9b1548b531e3bd21d/3: C. why spec
+    57b98cf8d9ea4cc9b1548b531e3bd21d/4: D. writing (or vibing) a spec
+- number: 3
+  id: 5f344afd221c
+  strings:
+    22b3b977a41e1f0a02e5c1640f74124e/1: ⟦1⟧The vibe coding post, 2025⟦/1⟧ · ⟦2⟧spec-kit, GitHub 2025⟦/2⟧
+    83294324e73f17e8c76d65c7af8a3979/1: ⟦1⟧vibe coding⟦/1⟧
+    5900874e2965e7af8e63314e55e095a9/1: ⟦1⟧spec-driven development⟦/1⟧
+    b37c599a909f/1: both ends got popular in 2025
+- number: 4
+  id: 8b6ac6fa8db4
+  strings:
+    9013f5142b84/1: same arc
+    9013f5142b84/2: 'anigans: my (very virtuous) horcrux '
+    b79cd3b5a32b/1: This bio and this diagram were what i started with as the "system design" 
+    316322890af7/1: private, secure distillation of my knowledge
+    4c6ea819f76e/1: logistics
+    0200cb596f32/1: notation, formatting
+    a364719e1e97/1: data analysis
+- number: 5
+  id: 3370b8e91429
+  strings:
+    25aac1f2e4a799bcf27ca55497e47ef1/1: anigans self-portrait of its origin
+    5a76b843c23b/1: the harness (we will talk more about this in week 5)
+- number: 6
+  id: 3eeaa7f2d1db
+  strings:
+    115fea3b88a9f22aafed98919be469da/1: I then got lured by
+    c9b0cbe1f5efb2250f1cd810161aa521/1: 'Gradually, I realized:'
+    c9b0cbe1f5efb2250f1cd810161aa521/2: 1. anigans did not need what either could do -- both were overkill.
+    c9b0cbe1f5efb2250f1cd810161aa521/3: 2. Neither runtime helped anigans do what I wanted her to do.
+      Both were overkill and not enough at once.
+    c9b0cbe1f5efb2250f1cd810161aa521/4: 3. I also don't understand these runtimes well enough to trust
+      that I can extend anigans to more use cases.
+    9772c0e235bc2efe344f0dc09689ed6f/1: ⟦1⟧OpenClaw⟦/1⟧ · ⟦2⟧Hermes⟦/2⟧
+    7ab77aef2afe/1: a novelty, not so reliable (during my use). sometimes anigans did not answer, sometimes
+      an upgrade required tedious patching, sometimes the whole system went offline without notice... 
+- number: 7
+  id: c9cd5ef20ee6
+  strings:
+    90d1bfed4fdc/1: Now, just specs + scripts on bare metal
+- number: 8
+  id: 569520627c0d
+  strings:
+    c611f91c506d396dd5de11266acac910/1: '⟦1⟧A rational design process: how and why to fake it, IEEE TSE
+      1986⟦/1⟧'
+- number: 9
+  id: 65072f046613
+  strings:
+    076ba57c432580d2907c00b583ddf937/1: The spec came last
+    5daeeae6c3f7830ce81e4d205f537586/1: A doc or a spec is important, but it need not reproduce the chronological
+      order in which decisions were made.
+    3f4d94f0d3477741f658d07fd8ea885c/1: For anigans, one requirement was clear from the start, that it
+      could only ever be staff-facing.
+    c0a00b067f8b/1: 'The rest I could not have written upfront. It ran in the real order: vibe, learn
+      from failure, write lessons into specs, then vibe again where it helps.'
+- number: 10
+  id: 5ab762cfbbc2
+  strings:
+    826fe75e21b6558579cfb78ee99f9e81/1: 'Aside: you asked about agentic AI tooling'
+    430d8834ed9d5acb1eed8b1ec0a8e8cd/1: ⟦1⟧Teaching toolkit, GitHub⟦/1⟧
+    d7755cf2552a/1: 'my repo has breadcrumbs⟦1⟧
+
+       '
+    478808884dd6/1: 15min AMA
+    478808884dd6/2: we will do another one in lecture 4 (after we think more about our project and what
+      use case and need we may have) 
+- number: 11
+  id: a3425daaf772
+  strings:
+    11ec6d5601366cc593339566c5e4dfa7/1: Outline
+    32e452b556b66495b8bd74c065e3c00d/1: A. from vibe to spec
+    32e452b556b66495b8bd74c065e3c00d/2: B. why vibe
+    32e452b556b66495b8bd74c065e3c00d/3: C. why spec
+    32e452b556b66495b8bd74c065e3c00d/4: D. writing (or vibing) a spec
+- number: 12
+  id: e683bcd61d59
+  strings:
+    929e5d1146cc4f4b9bee98f85c22d704/1: Describe roughly, accept quickly, iterate by feel.
+    abce3338594348729dd33c02320efca0/1: Write down what the thing must do before any code, then test the
+      code to it.
+    be28d0ac6dfb4432a06e1681620d2eb6/1: 'Neither end is wrong:'
+    be28d0ac6dfb4432a06e1681620d2eb6/2: A script that makes an expected animation clearly belongs near
+      vibe. 
+    be28d0ac6dfb4432a06e1681620d2eb6/3: A system other people depend on clearly belongs near spec (eventually).
+    00eaf1e467df47a1ae383b1fd5871a32/1: 'What ⟦1⟧⟦2⟧is⟦/2⟧⟦/1⟧ wrong, to me: defaulting to one end for
+      ⟦3⟧⟦4⟧everything⟦/4⟧⟦/3⟧ without ⟦5⟧⟦6⟧reflection⟦/6⟧⟦/5⟧.'
+    2afc282e0e0f/1: ⟦1⟧vibe coding⟦/1⟧
+    eacf010c9623/1: ⟦1⟧spec-driven development⟦/1⟧
+    1387131fb0ac/1: Picking the point on the spectrum, per step in the project, is the important judgment
+      call.
+- number: 13
+  id: 86477499f9cd
+  strings:
+    8316c275ec11/1: Both ends are actually almost as old as computer science
+    1e6d13a8a275/1: Two steps are “all that is required if the effort is sufficiently small and if the
+      final product is to be operated by those who built it.”
+    d71f7fb21cce/1: ⟦1⟧Royce, Managing the Development of Large Software Systems, 1970⟦/1⟧
+- number: 14
+  id: 4934a34956af
+  strings:
+    02c9cea1146474d3a6ca3a564e66356c/1: “the waterfall paper” says build it twice
+    7dadff874cc637019b0dac13cac65a21/1: “I believe in this concept, but the implementation described above
+      is risky and invites failure.”
+    d182f934d558d024fc0bedf708cef43e/1: Its fix adds a pilot run first, “Do it twice.”
+    4c645be9150e626ac9db35cd4cb497a0/1: ⟦1⟧Royce, Managing the Development of Large Software Systems,
+      1970⟦/1⟧
+- number: 15
+  id: 8f50ed37cfc2
+  strings:
+    6d8c6812da3482c0c99077b1da3812e7/1: Sometimes the biggest risk is building the wrong thing
+    3cc6edba420cde52e66c31d14344e5e0/1: When you don’t yet know what would be useful, try a rough version.
+      Use what you learn to decide what to specify.
+    02670686b736b66defbb19ab41e0a0c3/1: When the risk is getting known behavior wrong, state that behavior
+      and check it.
+    34adc360b17eb776b331d7cb39534c1c/1: ⟦1⟧Boehm, A Spiral Model of Software Development and Enhancement,
+      1988⟦/1⟧
+- number: 16
+  id: e7a6fd10e26a
+  strings:
+    7b2f583e14dc12a1c52446d35391f517/1: Requirements come from iteratively trying versions
+    c363122d62b13419e680b3a09c6799cd/1: ⟦1⟧No Silver Bullet, UNC technical report 1986⟦/1⟧
+- number: 17
+  id: 0a9db4338a10
+  strings:
+    dba916480bafa9886e1db2bdf7eb5675/1: Vibe coders find requirements in the output
+    87f16863b945cf6f51735223ab502c03/1: ⟦1⟧Building Software by Rolling the Dice, FSE 2026⟦/1⟧
+    62bc0b63f38a/1: Vibe makes each version cheaper to build and try.
+    62bc0b63f38a/2: The discovery still comes from trying them.
+- number: 18
+  id: 1d2ef66701e6
+  strings:
+    7d6381bc908e/1: ⟦1⟧Building Software by Rolling the Dice, FSE 2026⟦/1⟧
+    2e19043e4a7e/1: 🙋 Which one of these live streamers would you want to be? 
+    2e19043e4a7e/2:      What else would you want to know before casting your vote?
+- number: 19
+  id: 8e39cb12072e
+  strings:
+    db594ef206d7c9185c05ad340ff951a0/1: Outline
+    36a71c812535ced3b0e847dcc1f742f6/1: A. from vibe to spec
+    36a71c812535ced3b0e847dcc1f742f6/2: B. why vibe
+    36a71c812535ced3b0e847dcc1f742f6/3: C. why spec
+    36a71c812535ced3b0e847dcc1f742f6/4: D. writing (or vibing) a spec
+- number: 20
+  id: 923d34103200
+  strings:
+    f81c4ed11231/1: ad (and graffiti) as seen on an MBTA train, 09/2026
+    dd38fa4fe183/1: I'd say "Vibe code without the fundamentals"
+- number: 21
+  id: 8d9711adf4f7
+  strings:
+    9f6ab5da249b/1: ⟦1⟧Building Software by Rolling the Dice, FSE 2026⟦/1⟧
+    39e75a00bb52/1: the same paper from before that studied vibe-code live streamers
+- number: 22
+  id: 00832a312bb8
+  strings:
+    2f5027ebc80080f8051a0ec8f01f28c4/1: It costs time and accuracy to "refine" the spec while prompting
+    2b0ff35cba16dd0f6d24134086c07c7e/1: the same instructions, given at once, versus one piece per turn.
+      agents get lost in the back-and-forth (as humans do)
+    0bf8dd74ccff2037567d39ae3408cced/1: ⟦1⟧LLMs Get Lost In Multi-Turn Conversation, ICLR 2026⟦/1⟧
+- number: 23
+  id: e9f60adcee3d
+  strings:
+    a2779c65e6aa2772099e50a248a07500/1: Models guess the format and miss the corner case
+    d71485608a586ba698d345bef1d8935e/1: Stating requirements does not guarantee that the model follows
+      them. Adding more instructions can make some harder to follow.
+    0f40c7e4230970edc7eecbb633f0a544/1: ⟦1⟧What Prompts Don’t Say, Findings of ACL 2026⟦/1⟧
+- number: 24
+  id: bea6f9ca7e7b
+  strings:
+    821e2a6d2a6ed172b20e9ec827c4910b/1: Implementing a change and choosing the change are different tasks
+    53a6ebbdc2a95e0a3d1bc499f3b44f64/1: The instruction matters.
+    d928f5908fac216d0977203641a562f2/1: '⟦1⟧CodeTaste: Can LLMs Generate Human-Level Code Refactorings?,
+      ICML 2026⟦/1⟧'
+- number: 25
+  id: 30d05637ad0e
+  strings:
+    a86e05df2ab7379eb8bb6688f4870106/1: 'My view: of the ⟦1⟧shortcuts⟦/1⟧ for judging a stranger''s repo,
+      the spec may be the last one standing'
+    cdc4aaccc7d4/1: i used to rely on small things like a clean .gitignore as a (pretty reliable) shortcut.
+    6afbeec9e249/1: now, clean .gitignore doesn't mean much... (meanwhile, some AI-code-critique papers'
+      own repos don't ignore `.DS_Store` ... ... 🫠)
+- number: 26
+  id: 9743624bdbfe
+  strings:
+    0d2d6acf02fa7d13b02b5536f81339e2/1: ⟦1⟧The agent principal-agent problem, crawshaw.io 2026⟦/1⟧ · ⟦2⟧Job
+      Market Signaling, QJE 1973⟦/2⟧
+    188c14b819f8/1: A signal separates people only while it is costly to fake.
+- number: 27
+  id: 4409988430d2
+  strings:
+    a89d0713c4e9c7d7aa6644c58d4fca2f/1: Outline
+    de4684ac39d1b56e38d9d7a8d45bed6a/1: A. from vibe to spec
+    de4684ac39d1b56e38d9d7a8d45bed6a/2: B. why vibe
+    de4684ac39d1b56e38d9d7a8d45bed6a/3: C. why spec
+    de4684ac39d1b56e38d9d7a8d45bed6a/4: D. writing (or vibing) a spec
+- number: 28
+  id: da7f2f345a63
+  strings:
+    d181bc1ae8934d9c97b46aee99cfcf43/1: Spec-first no longer needs to be faked
+    dc12cd0ce8694dad81373f92f3c366a4/1: an agent can now turn "something" into code.
+    6551ec9dae4a443cbd6ba0fcd2ea5198/1: that "something" becomes the main place our intent enters the
+      system.
+    99d3556c814b/1: if we're casual about that "something", the agent can fill the gap with just the most
+      statistically typical intent -- average coder behavior. 
+    82220658db61/1: might as well inject that "something" as a spec instead of a careless prompt.
+- number: 29
+  id: 4ccac4b3e826
+  strings:
+    616a69c61f468c65f35addf101e50b8e/1: 'note: spec ⟦1⟧well⟦/1⟧ is not easy, and human review throughout'
+    1281a11295dc180e50236d47a4df06ca/1: ⟦1⟧spec-driven-development skill, agent-skills 2026⟦/1⟧
+    2e7e77db426a/1: an agent can even draft the spec -- when it's ⟦1⟧⟦2⟧that⟦/2⟧⟦/1⟧ easy to spec, what
+      excuse is there not to?
+- number: 30
+  id: 8a27ebfb6334
+  strings:
+    94f1ba2c76a4c8777cf7df7e4e73e5fc/1: Prompting advice already asks for a spec
+    d1e41e7e3545cfafbcaa6e52e35f44c1/1: ⟦1⟧OpenAI prompt engineering guide, copy in openai-cookbook, 2024⟦/1⟧
+- number: 31
+  id: 278aa10e7fcb
+  strings:
+    35ecae5e8f217465857161ac27070b9c/1: Refine the goal until each part is concrete enough to act on
+    7352f2f66174a0344c768e2d4b659771/1: The bold boxes mark those concrete goals.
+    7352f2f66174a0344c768e2d4b659771/2: Each can be assigned to one agent.
+    2f112b970b1ed7b97a8a82fbd9f72d65/1: ⟦1⟧Goal-directed requirements acquisition, Science of Computer
+      Programming 1993⟦/1⟧
+- number: 32
+  id: 06583e908025
+  strings:
+    22c68f9db8f10016c0c2f63bb25994e3/1: Specify who does what, and what they act on
+    98464b7479bb78481064c700d0d27b68/1: ⟦1⟧Goal-directed requirements acquisition, Science of Computer
+      Programming 1993⟦/1⟧
+    15f22ba4609b/1: not just for multi-agent systems.
+    15f22ba4609b/2: each box can also just be one function that does one thing, and does that one thing
+      well.
+    15f22ba4609b/3: good old divide-and-conquer and modularization
+- number: 33
+  id: 4a5927dc2f47
+  strings:
+    0b384780a206/1: 'e.g., this skill''s vague goal: keep me informed and help me navigate the field.'
+- number: 34
+  id: cd969a31e399
+  strings:
+    27da0f1a9867236743da1fbc589a049b/1: Choose one part of the goal to specify
+    536de1660a73ff27ef2eee100bb73ee2/1: Keeps me informed and helps me find my way through the field.
+    536de1660a73ff27ef2eee100bb73ee2/2: Notice new sources. An LLM screens the feed and the venues.
+    536de1660a73ff27ef2eee100bb73ee2/3: Judge each source. I decide, with the LLM’s triage as a draft.
+    536de1660a73ff27ef2eee100bb73ee2/4: Keep decisions findable. The LLM files each call, and a script
+      commits the shortlist.
+    aab0382dd01452af6a2f7c931b6d94b0/1: What would count as doing this part well?
+    aab0382dd01452af6a2f7c931b6d94b0/2: A spec can describe research, evaluation, or code.
+    aab0382dd01452af6a2f7c931b6d94b0/3: Spell out the behavior that would be costly to get wrong.
+- number: 35
+  id: 8fa62c631cfe
+  strings:
+    d647b7fc88c95fb5fa9a75327587244d/1: identify ambiguity and clarify
+    04c76516ae12d4742d9c3885c055cf69/1: ⟦1⟧Clarity Is Not Assumed, ASE 2026, Fig. 4⟦/1⟧
+    44a4007178a6/1: e.g. For [1, 2, 2, 3, 4, 4, 5], what should we return?
+    2e332f052e39/1: 'Keep one of each → [1, 2, 3, 4, 5]⟦1⟧
+
+      Remove all occurrences of repeated values → [1, 3, 5]'
+    78c3bfeb1f52/1: For our feed, does "new" mean unread or published since the last sweep?
+- number: 36
+  id: 066df0e6cecb
+  strings:
+    1ab88e13a72d224e241d24735223f5e8/1: Ask the agent to surface missing decisions
+    27234086cb029a14538d3b04e601ada6/1: “Without explicit prompting, models almost never interact, even
+      for severely underspecified inputs.”
+    27234086cb029a14538d3b04e601ada6/2: 'Try: “Before writing code, list the decisions this spec leaves
+      open, and ask me about the ones that change behavior.” Then write the answers into the spec.'
+    c4bd59efc989f441a22709090d859bbe/1: ⟦1⟧Ask or Assume?, EMNLP 2026⟦/1⟧ · ⟦2⟧Ambig-SWE, ICLR 2026⟦/2⟧
+- number: 37
+  id: 0d4a621a20d3
+  strings:
+    25e39e44b4ed7a533b4ab2d3ed93660e/1: Make requirements checkable, and choose tests that catch plausible
+      gaps
+    e3aedb97bd3780f95f37c3b2ab943a2c/1: “Fast” needs a workload and a time limit.
+    e3aedb97bd3780f95f37c3b2ab943a2c/2: When the feed is unavailable, the sweep shall report the failure
+      and write no list.
+    265636eeb80904073817e6ad91024092/1: ⟦1⟧Easy Approach to Requirements Syntax, IEEE RE 2009⟦/1⟧ · ⟦2⟧Testing,
+      6.102 2026⟦/2⟧
+    bd3a10d764e9/1: Screen unread entries.⟦1⟧Old + unread → screen.⟦2⟧Recent + already read → skip.
+- number: 38
+  id: 99117204dc7a
+  strings:
+    244e3c22061dd8830a0add7d6ade543a/1: Give examples when words are insufficient
+    2c80732cd15ad5e8db1a85a118439f09/1: ⟦1⟧The Tacit Dimension, 1966⟦/1⟧ 
+- number: 39
+  id: 539f411b6e98
+  strings:
+    8f754782f8bfc4290906bb08a5a210a0/1: ⟦1⟧Jacobellis v. Ohio, concurrence, US Supreme Court 1964⟦/1⟧
+    c203be1fef2e/1: Give examples when definitions may really be impossible 
+- number: 40
+  id: fd14a2708d9a
+  strings:
+    b1bafc028bfcf8589188aa13fbe9c5a0/1: Readers should agree on which outcomes the spec allows
+    ab79b17ceef0e79e30f676aae6b27719/1: Give a partner the spec and a concrete case. Ask which outcomes
+      it allows and which it rules out.
+    ab79b17ceef0e79e30f676aae6b27719/2: Clarify disagreements about what is allowed. Several outputs may
+      satisfy the same spec.
+    ab79b17ceef0e79e30f676aae6b27719/3: Lab 3 practices this with a partner.
+    f53e692c9d5e/1: Check the result against both the spec and the goal
+    38248ae123df/1: Build one increment and try it.
+    38248ae123df/2: If the result misses the goal, ask what needs to change.
+    9f120098e07d/1: The code breaks a promise. Fix the code.
+    9f120098e07d/2: The spec misses the goal. Revise the requirement.
+    9f120098e07d/3: Use reveals a new need. Decide if to add it.

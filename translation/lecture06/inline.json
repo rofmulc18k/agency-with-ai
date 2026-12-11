@@ -1,0 +1,1156 @@
+{
+  "30ba0a48e66c/a7e0e70e0c7156b46d0b2acdc6b625d9/4": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/agency-with-ai/materials\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "30ba0a48e66c/8fa9417fd154d833b477bd7034ff5881/1": {
+    "tokens": {
+      "⟦1⟧": "<em>",
+      "⟦/1⟧": "</em>"
+    },
+    "attribute": false
+  },
+  "1eb863b6b507/88fc9b957e7c5faca9ac5463297a23c4/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "1eb863b6b507/cd1cb65d75f65de2951e2a3b8f1bded2/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "1eb863b6b507/c44c8dec7fe05472a90fc50e4b1acc10/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.newyorker.com/magazine/1985/03/25\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "1eb863b6b507/201560bd85fb5362bb7ff961eed91e84/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.newyorker.com/cartoons/blitts-kvetchbook/four-paws-six-feet\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "27429041ae6f/dd9b69cc6bd1bd20b29b9b30df5ada6c/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "27429041ae6f/8c3154837d2acaabc003ff011c3c7298/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "27429041ae6f/27a34b05db103575f17651662710c58f/1": {
+    "tokens": {
+      "⟦1⟧": "<br>"
+    },
+    "attribute": false
+  },
+  "27429041ae6f/c938e0e03c9eaedba8f282368e5eb379/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.anthropic.com/engineering/building-c-compiler\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "30a8ebdd541d/e303b776c7fd4c9c2b44b6632e5a8ca6/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "30a8ebdd541d/8ecc49ebeaca40e40d1123b8e71128a8/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "30a8ebdd541d/54a9e551505154b616bff101a6972194/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.anthropic.com/engineering/building-c-compiler\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "3d537358d4f3/200940bbdfb6fbcb8cc805d2b3238a07/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "3d537358d4f3/2837b31241aac51fda2490b6d009e9e6/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "3d537358d4f3/992ea1cd51a2ca6e36d1b2d215b22679/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://claude.com/blog/code-review\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://cognition.com/blog/multi-agents-working\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "1da1e001c594/d4b7d456968cff4f083b0c870fa38173/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "1da1e001c594/588444ae4e5d8139818e1b9ee7fb357d/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "1da1e001c594/f9027c7b921bc65c616befcf180a486d/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.anthropic.com/engineering/april-23-postmortem\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "873cecd606ae/786607d2b77c9044373cde8525f087c2/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "873cecd606ae/22ea690a243f6a95b5dd3bf605246bb6/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "873cecd606ae/7c7489d34c0e4d9dd4b2c53fbdffdca3/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://cursor.com/blog/scaling-agents\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://simonwillison.net/2026/Jan/23/fastrender/\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "873cecd606ae/eaf3afcfd4686200d6e25213f6510180/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "48d34745ea00/e13da00c6cb6225ca6b17984e8a137ea/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "48d34745ea00/e35cae161a55e1a09c643111179404b4/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://cursor.com/blog/scaling-agents\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://www.anthropic.com/engineering/multi-agent-research-system\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "7f40eaf55788/f76f95fbc52ad53c0f0bd2caab296461/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "7f40eaf55788/5bf3d64b5b20047530f84ee15e4973d2/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "7f40eaf55788/daa96227fbca8ab42ba16461704b3e5c/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "7f40eaf55788/8138a109a78806d16fc82e1db88e3838/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "7f40eaf55788/569a2f819c5dc70099c0a53a0938db31/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://cursor.com/blog/self-driving-codebases\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://cursor.com/blog/projects\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "d3a10262577f/27fab2c0d5ed424ce482f9047b1d5574/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "d3a10262577f/d91faafdfbe439d89607acb3efdcb658/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "d3a10262577f/bdc547fb2f33ef23caa030eb383034e9/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.kimi.com/blog/kimi-k2-5.html\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://www.kimi.com/en/blog/kimi-k2-6\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "065038637ef1/370aae5c08bf0dbcb28feb0a1eb944b6/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "065038637ef1/b4f29a0ef937737aec72ac2df9449e13/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.kimi.com/blog/kimi-k2-5.html\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "c436514c4d87/65f42f8e37fd4e46a881709be0b80e0e/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "c436514c4d87/82d23bfcb57e6a54ed054f77582319dd/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://cognition.com/blog/multi-agents-working\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "e354d8b138f2/718f42ea0a1b28ed0b1508d888ac7be4/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "e354d8b138f2/f094c4013d12c44c1b35729d0c23fbaa/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "e354d8b138f2/a59ceab65da14c20510e913623037504/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "e354d8b138f2/35f35326638cea144456fe591d7bed7a/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://cognition.com/blog/devin-fusion\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://cognition.com/blog/local-fusion\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "fffa3e22c985/71b809f51f6e6c5e68cfca8c382cd13d/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "fffa3e22c985/240eec4ce56e191b1032b162623fb113/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/anthropics/claude-code/issues/26264\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "7aa2ceff5eec/b5a34c593f32755d957c1b06cacd8c93/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "7aa2ceff5eec/3e90c1bcf6300335d9affd808cc88a95/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/anthropics/claude-code/issues/88950\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "fc1d3a6aa584/958efcee576c69986166896d2d7cc0ea/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "fc1d3a6aa584/f1a47c411ecf73f6d473426bc5791cdb/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://openai.com/index/navier-stokes-solution/\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "80995f10b5ee/9496542f5191fcdbf92bf9b1a8637158/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "80995f10b5ee/a1e247e7f45a485fcd2e0f3602af40d0/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "80995f10b5ee/90be51760b47f0e2baa1b2b2cc9514ff/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.dwarkesh.com/p/noam-brown\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "1beee5511a96/30ebfd84bfd03234653023a807108407/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "1beee5511a96/d9ac129ea24a0ceef4afbb2124981633/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://cims.nyu.edu/~tristanb/statement.pdf\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "428fd96e8205/6d1f9c0520940ac7be9b23ce23e8c23c/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "428fd96e8205/ba6d471dc223b0fc368c0864ef90c793/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://builders.ramp.com/post/why-we-built-our-background-agent\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://x.com/zachbruggeman/status/2075598835100123419\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "d090baf257ff/4cd593ab631a88342201525d3741f718/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "d090baf257ff/ff40a84780bfcaf79e108f5df829907f/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.nature.com/articles/s41586-025-09442-9\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://deepmind.google/blog/uncovering-repurposed-medicines-to-fight-liver-fibrosis/\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "b6b793970e99/1727c40a3b1a3a84d5d5d6c414c24e5b/1": {
+    "tokens": {
+      "⟦1⟧": "<br>",
+      "⟦2⟧": "<span style=\"font-size: 75%; color: rgb(136,136,136);\">",
+      "⟦/2⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "b6b793970e99/bb8d38a6dacde2e7a3580e0ec4e13454/1": {
+    "tokens": {
+      "⟦1⟧": "<br>",
+      "⟦2⟧": "<span style=\"font-size: 75%; color: rgb(136,136,136);\">",
+      "⟦/2⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "b7c41d9e2a05/6f7bf1c1e03bc07944cbfb6e894d57e1/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "b7c41d9e2a05/07e31d175b45c9502f42a998e7234001/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://courses.cs.duke.edu/compsci408/fall16/readings/mythical_man_month.pdf\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "b7c41d9e2a05/cbee6e7b941c12a2f045fe344b65e99f/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: #2a78d6;\">",
+      "⟦/1⟧": "</span>",
+      "⟦2⟧": "<span style=\"font-size: 85%;\">",
+      "⟦/2⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "b7c41d9e2a05/6e9988d5d090518eb07808519284944c/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: #eb6834;\">",
+      "⟦/1⟧": "</span>",
+      "⟦2⟧": "<span style=\"font-size: 85%;\">",
+      "⟦/2⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "b7c41d9e2a05/18258296180a95b8af87063c63a2f854/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: #1baf7a;\">",
+      "⟦/1⟧": "</span>",
+      "⟦2⟧": "<span style=\"font-size: 85%;\">",
+      "⟦/2⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "b7c41d9e2a05/30dec61bde8ddfccc6224f2a9850be95/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: #eda100;\">",
+      "⟦/1⟧": "</span>",
+      "⟦2⟧": "<span style=\"font-size: 85%;\">",
+      "⟦/2⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "e5d03a8b61f7/d93f3ef8e32b2ec4bc7a3a2d7d3dbe09/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "e5d03a8b61f7/c68eb36cf5cab1b681eeefc74c12794a/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "e5d03a8b61f7/6d40de57965e25ac1f2f542600ab32da/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "e5d03a8b61f7/615e1b57969f33385b7f8d6e078f27f0/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.win.tue.nl/~wstomv/edu/2ip30/references/criteria_for_modularization.pdf\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "c5f9c6142259/fe328e5fef5ee751e154bd166dc561d4/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "c5f9c6142259/d00c3942bf9b101c45de13726651758d/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.anthropic.com/engineering/building-c-compiler\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "0aff6e86af45/073a873c24323e1ba5f7038d2fac8584/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.melconway.com/Home/Committees_Paper.html\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://arxiv.org/abs/1807.04975\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "0aff6e86af45/dc77322510a51fbfa29e4cfd26ecabb6/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"background-color: #ffe58a;\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "db23e94cd769/6504610e49b4a880562218105d6d0577/1": {
+    "tokens": {
+      "⟦1⟧": "<br>",
+      "⟦2⟧": "<span style=\"font-size: 85%;\">",
+      "⟦/2⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "db23e94cd769/d2419e36589da66d657509ab5efb9fca/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"display: inline-block; padding: 0 8px; margin: 0 6px 4px 0; border-radius: 3px; background-color: #ffe58a; font-size: 65%; line-height: 1.7;\">",
+      "⟦/1⟧": "</span>",
+      "⟦2⟧": "<span style=\"display: inline-block; padding: 0 8px; margin: 0 6px 4px 0; border-radius: 3px; background-color: #efefec; font-size: 65%; line-height: 1.7;\">",
+      "⟦/2⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "db23e94cd769/6dbd2727f1586ef6fbc598345e9213ce/1": {
+    "tokens": {
+      "⟦1⟧": "<br>",
+      "⟦2⟧": "<span style=\"font-size: 85%;\">",
+      "⟦/2⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "db23e94cd769/2d01c1c7d67d1b8d2f252e83225ed070/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"display: inline-block; padding: 0 8px; margin: 0 6px 4px 0; border-radius: 3px; background-color: #efefec; font-size: 65%; line-height: 1.7;\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "db23e94cd769/aea146f715b97f7d5fa252d612aec831/1": {
+    "tokens": {
+      "⟦1⟧": "<br>",
+      "⟦2⟧": "<span style=\"font-size: 85%;\">",
+      "⟦/2⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "db23e94cd769/a534cce608335d39e21c9b6f2609b58c/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"display: inline-block; padding: 0 8px; margin: 0 6px 4px 0; border-radius: 3px; background-color: #efefec; font-size: 65%; line-height: 1.7;\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "db23e94cd769/f4772cb59be130f20faa349a86af7661/1": {
+    "tokens": {
+      "⟦1⟧": "<br>",
+      "⟦2⟧": "<span style=\"font-size: 85%;\">",
+      "⟦/2⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "db23e94cd769/43922f71dd30164bcf77bfb07df560a9/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"display: inline-block; padding: 0 8px; margin: 0 6px 4px 0; border-radius: 3px; background-color: #efefec; font-size: 65%; line-height: 1.7;\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "db23e94cd769/fa32b0812bc1b6aa19b58065be36874f/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "db23e94cd769/1dc3ac4fedbe54105ea2d5933e129a08/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://courses.cs.duke.edu/compsci408/fall16/readings/mythical_man_month.pdf\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "a1590c530da4/e63d8a24ca14c240241f20c0b9470137/1": {
+    "tokens": {
+      "⟦1⟧": "<br>",
+      "⟦2⟧": "<span style=\"font-size: 85%;\">",
+      "⟦/2⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "a1590c530da4/fcb2e3a1173d3823893d451cc97ffa2e/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"display: inline-block; padding: 0 8px; margin: 0 6px 4px 0; border-radius: 3px; background-color: #ffe58a; font-size: 65%; line-height: 1.7;\">",
+      "⟦/1⟧": "</span>",
+      "⟦2⟧": "<span style=\"display: inline-block; padding: 0 8px; margin: 0 6px 4px 0; border-radius: 3px; background-color: #efefec; font-size: 65%; line-height: 1.7;\">",
+      "⟦/2⟧": "</span>",
+      "⟦3⟧": "<span style=\"display: inline-block; padding: 0 8px; margin: 0 6px 4px 0; border-radius: 3px; background-color: #efefec; font-size: 65%; line-height: 1.7;\">",
+      "⟦/3⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "a1590c530da4/9cac3c44942459720882cf04182e97cb/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"display: inline-block; padding: 0 8px; margin: 0 6px 4px 0; border-radius: 3px; background-color: #efefec; font-size: 65%; line-height: 1.7;\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "a1590c530da4/eadf25c216d4ddf3499ee90fbfd3ab71/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"display: inline-block; padding: 0 8px; margin: 0 6px 4px 0; border-radius: 3px; background-color: #efefec; font-size: 65%; line-height: 1.7;\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "a1590c530da4/f6c8e0851941a0f5eae7191bd79b045c/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"display: inline-block; padding: 0 8px; margin: 0 6px 4px 0; border-radius: 3px; background-color: #efefec; font-size: 65%; line-height: 1.7;\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "a1590c530da4/abcc9cc1e813ed445945a02bec5ed2c1/1": {
+    "tokens": {
+      "⟦1⟧": "<br>",
+      "⟦2⟧": "<span style=\"font-size: 85%;\">",
+      "⟦/2⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "a1590c530da4/884c1dd4ddf98f841bb368a5b568c83b/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"display: inline-block; padding: 0 8px; margin: 0 6px 4px 0; border-radius: 3px; background-color: #efefec; font-size: 65%; line-height: 1.7;\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "a1590c530da4/6ff595693c13fd0b688d278b623bec22/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "a1590c530da4/e3a70b0119dd4fe747ed621774806c5b/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.anthropic.com/engineering/building-c-compiler\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "cd191dd91bd8/27a8577372cdea6f147c2989a7aeb99e/1": {
+    "tokens": {
+      "⟦1⟧": "<br>",
+      "⟦2⟧": "<span style=\"font-size: 85%;\">",
+      "⟦/2⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "cd191dd91bd8/a4a8164e57e7dfe6e743c3cd21c2e87d/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"display: inline-block; padding: 0 8px; margin: 0 6px 4px 0; border-radius: 3px; background-color: #ffe58a; font-size: 65%; line-height: 1.7;\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "cd191dd91bd8/e56e6a03252e5221078dc2f376391388/1": {
+    "tokens": {
+      "⟦1⟧": "<br>",
+      "⟦2⟧": "<span style=\"font-size: 85%;\">",
+      "⟦/2⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "cd191dd91bd8/ff7307a08803557f538cc06e0c8c9e37/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"display: inline-block; padding: 0 8px; margin: 0 6px 4px 0; border-radius: 3px; background-color: #efefec; font-size: 65%; line-height: 1.7;\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "cd191dd91bd8/09aa074297f1c757868f9991fff62842/1": {
+    "tokens": {
+      "⟦1⟧": "<br>",
+      "⟦2⟧": "<span style=\"font-size: 85%;\">",
+      "⟦/2⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "cd191dd91bd8/7c3d4eb1d7cdc87603556502648e793a/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"display: inline-block; padding: 0 8px; margin: 0 6px 4px 0; border-radius: 3px; background-color: #efefec; font-size: 65%; line-height: 1.7;\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "cd191dd91bd8/380dd463479430f843d5249c155fcdb7/1": {
+    "tokens": {
+      "⟦1⟧": "<br>",
+      "⟦2⟧": "<span style=\"font-size: 85%;\">",
+      "⟦/2⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "cd191dd91bd8/d8157229211bb506f3d43c8f3094f6da/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"display: inline-block; padding: 0 8px; margin: 0 6px 4px 0; border-radius: 3px; background-color: #efefec; font-size: 65%; line-height: 1.7;\">",
+      "⟦/1⟧": "</span>",
+      "⟦2⟧": "<span style=\"display: inline-block; padding: 0 8px; margin: 0 6px 4px 0; border-radius: 3px; background-color: #efefec; font-size: 65%; line-height: 1.7;\">",
+      "⟦/2⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "cd191dd91bd8/57211fd57722a25d4886e4657f834d77/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"background-color: #ffe58a;\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "cd191dd91bd8/20aa6de463bf5b213023c5516f7cbc23/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "cd191dd91bd8/def57f0064b8299ac924cdd46502c7f8/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.win.tue.nl/~wstomv/edu/2ip30/references/criteria_for_modularization.pdf\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://cognition.com/blog/dont-build-multi-agents\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "ffbc27b6b6bb/0a2f681fc7a3e4d570290e6adab68c33/1": {
+    "tokens": {
+      "⟦1⟧": "<br>",
+      "⟦2⟧": "<span style=\"font-size: 85%;\">",
+      "⟦/2⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "ffbc27b6b6bb/ef1927fe876fbad3148151a5358cd1bd/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"display: inline-block; padding: 0 8px; margin: 0 6px 4px 0; border-radius: 3px; background-color: #ffe58a; font-size: 65%; line-height: 1.7;\">",
+      "⟦/1⟧": "</span>",
+      "⟦2⟧": "<span style=\"display: inline-block; padding: 0 8px; margin: 0 6px 4px 0; border-radius: 3px; background-color: #efefec; font-size: 65%; line-height: 1.7;\">",
+      "⟦/2⟧": "</span>",
+      "⟦3⟧": "<span style=\"display: inline-block; padding: 0 8px; margin: 0 6px 4px 0; border-radius: 3px; background-color: #efefec; font-size: 65%; line-height: 1.7;\">",
+      "⟦/3⟧": "</span>",
+      "⟦4⟧": "<span style=\"display: inline-block; padding: 0 8px; margin: 0 6px 4px 0; border-radius: 3px; background-color: #efefec; font-size: 65%; line-height: 1.7;\">",
+      "⟦/4⟧": "</span>",
+      "⟦5⟧": "<span style=\"display: inline-block; padding: 0 8px; margin: 0 6px 4px 0; border-radius: 3px; background-color: #efefec; font-size: 65%; line-height: 1.7;\">",
+      "⟦/5⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "ffbc27b6b6bb/9fe57edee50c74f38ae6475e5b4ae66a/1": {
+    "tokens": {
+      "⟦1⟧": "<br>"
+    },
+    "attribute": false
+  },
+  "ffbc27b6b6bb/40c3fd3a0f618c269b4c3527264ba7f0/1": {
+    "tokens": {
+      "⟦1⟧": "<br>",
+      "⟦2⟧": "<span style=\"font-size: 85%;\">",
+      "⟦/2⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "ffbc27b6b6bb/0cc54dca97b28f9abfaeb403a40310f9/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"display: inline-block; padding: 0 8px; margin: 0 6px 4px 0; border-radius: 3px; background-color: #efefec; font-size: 65%; line-height: 1.7;\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "ffbc27b6b6bb/22ccbdfc163b22209b94a95fac9465ad/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "ffbc27b6b6bb/15c975ec57c700f60d9dfe472b5e8bb0/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.anthropic.com/engineering/april-23-postmortem\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://arxiv.org/abs/2509.08713\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "363522fc3035/0ae9ed48e02ed1171d7caeebc8a85cbd/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://builders.ramp.com/post/why-we-built-our-background-agent\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "5cf56e14dd6e/fcb0a29055885a8bb5f63e9df5216250/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "5cf56e14dd6e/7f1bc6d0ec097c53cddbe73545c7ec61/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "5cf56e14dd6e/7ab0f6d4bb79b592188d505ff1e1b453/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "5cf56e14dd6e/4790e716872b5ff06191af167b5200a8/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1145/174666.174668\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "f0376ecda2ad/38cdcac3d78db28fcfd4ee911c9c304f/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "f0376ecda2ad/ab83a89d5f45e476f34ea3f8017a3b34/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "f0376ecda2ad/67a99be785d1825bb6b0b1677ec245bb/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1041e52d3be19f0a9bc491657488e4a-Abstract-Datasets_and_Benchmarks_Track.html\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "5eede63e64f7/82a3e1effb77fcf6d0d0cbb624997e12/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "5eede63e64f7/3c63eb706ae7d7dec9c3e763a1830d3d/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "5eede63e64f7/0e30e94b92933a37f697a27708649f8e/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "5eede63e64f7/84f55a02016fe45dce15ef51f568601f/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://cognition.com/blog/dont-build-multi-agents\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "2ae802e388e1/44169a092a24448d5d44dee9ad5c4ce4/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "2ae802e388e1/7ecb66c384a6b0f611a6af638d0e1eee/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "2ae802e388e1/e23b8eea12c96779c82db4aac2113ab8/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "2ae802e388e1/747bc6ae80ef946824c46cbf5c6dd22f/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://drive.google.com/file/d/1QGJ-BrdiTGslS71sYH4OJoidsry3Ps9g/view\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "d1317c08ba91/9bd9273f4d24fe00f54034e9ce491b9c/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "d1317c08ba91/5321d0d5854bc079b671edf6e553eb93/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "d1317c08ba91/2320332a31572ed78a109d135327f207/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "d1317c08ba91/68594cf8ec0bbbada0ad1e280343aae3/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "d1317c08ba91/0cbaa37ffb10efe7a1f3054418428185/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://proceedings.iclr.cc/paper_files/paper/2025/hash/66a026c0d17040889b50f0dfa650e5e0-Abstract-Conference.html\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "3ed734178d09/a0f58d4744a8ac2e3bb22f6c899bade2/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "3ed734178d09/2bcb0dee1317261925a2df4ccaaf20d0/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "3ed734178d09/532161d8f222fbe7e17ea92af6568f3f/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://proceedings.iclr.cc/paper_files/paper/2025/hash/66a026c0d17040889b50f0dfa650e5e0-Abstract-Conference.html\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "44dd00e43a0c/fd955fbb904d91cd752adba6abdf61aa/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "44dd00e43a0c/a5b4138219b63d3a5b7e830d9daaa740/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://en.wikipedia.org/wiki/Ringelmann_effect\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://doi.org/10.1037/0022-3514.50.5.936\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "e173b12df67a/72b80727eefdbecfac42871687df2fd4/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "e173b12df67a/67345ea565ced2cc8171f95e26235ded/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://en.wikipedia.org/wiki/Ringelmann_effect\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://openlibrary.org/books/OL5478242M/Group_process_and_productivity\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "171f053cd141/2390dd13d18b7b92bb6075cedab8e807/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "171f053cd141/c0acb7439a836c996a45b9a2655f7a92/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "171f053cd141/7b5048c14731f7411ed636c76fa00d74/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "171f053cd141/7c5cf78933bff9db61e1e8c28e442c61/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "171f053cd141/870b443b9e2560fc2cdc617709143929/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.sg.ethz.ch/publications/2016/scholtes2016from-aristotle-to/paper_bQeEC8G.pdf\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "bafe9aa55576/c26af9d73d9bb0ada52c7578e3648378/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "bafe9aa55576/dc207e8645b638a48f7e3b18404053e9/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "bafe9aa55576/42ed0da57f01664bfdc4218a7c35f602/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "bafe9aa55576/89ab557237b53aac39c3f30e69a661a6/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1109/TRO.2007.907480\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://arxiv.org/abs/2609.33113\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "18ce60726c59/3d7f64c3e98f55409204f5a4763db884/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "18ce60726c59/9a2afae219403620fca8e5bba4fc0002/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "18ce60726c59/83fddc005e0247f4f42f2bbb94abe432/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "18ce60726c59/ef899e042cc29be30f043f35d98137e9/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1038/s41586-019-0941-9\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "18ce60726c59/d22e04063c38b9c9227e893fb7357cfa/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "54f54379c29f/5dc684a228581eb0919722fa154f3cb5/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "54f54379c29f/cb9d5647f9e2fdde40891e333db5b453/1": {
+    "tokens": {
+      "⟦1⟧": "<br>",
+      "⟦2⟧": "<strong>",
+      "⟦/2⟧": "</strong>",
+      "⟦3⟧": "<br>"
+    },
+    "attribute": false
+  },
+  "54f54379c29f/63537efcf45c15b19ca3247df0e8da46/1": {
+    "tokens": {
+      "⟦1⟧": "<br>",
+      "⟦2⟧": "<strong>",
+      "⟦/2⟧": "</strong>",
+      "⟦3⟧": "<br>"
+    },
+    "attribute": false
+  },
+  "54f54379c29f/08456eb494dc097dd282834639ee7cf2/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://code.claude.com/docs/en/agent-teams\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://github.com/anthropics/claude-code/releases/tag/v2.1.154\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>",
+      "⟦3⟧": "<a href=\"https://github.com/anthropics/claude-code/releases/tag/v2.1.219\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/3⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "5204e91497bc/a59a2556510e62b773fc5a400c6baa00/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "5204e91497bc/e87d1fa1cd7357dd6c56308d4ce299c6/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "5204e91497bc/9790be0a494eec66231c625d9abe2b2e/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "5204e91497bc/4c21b0cfd61737a8dc333b30dbfba651/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "5204e91497bc/4075174eb81c50815ceeff0a35eedbd9/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://aclanthology.org/2024.acl-long.331/\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://arxiv.org/abs/2508.17536\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "aee2ccd51c57/5affe6d169c4bbb7d9d25c2358430f84/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "aee2ccd51c57/878e3217575dc708d041fb2a9b9d508c/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "aee2ccd51c57/d700c8be99f000640cac09b5b9358a8f/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.nature.com/articles/s42256-026-01268-y\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "b74d74f1fa30/3eac9767fefc5620ff7d4e5a7812b17a/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "b74d74f1fa30/48780783f2a69a8fb58158a33143e500/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "b74d74f1fa30/2ae6e8a619b7cf791e35914268ff31ec/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "1a65649aa657/2cde7359bbe62af7211d9efedb869706/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "1a65649aa657/1f1f44fc20aa40ae045d42bd0e23c19f/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.anthropic.com/engineering/building-c-compiler\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "b6bd80575e03/e6cdf320b0aee736f766ebdedb9114ef/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "b6bd80575e03/c372c2813d80d4e4ec0dac82f0a84d85/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.anthropic.com/engineering/building-c-compiler\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "1224aa19d2ab/eaf58b4b038b233214f7279e2f4f1c57/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "1224aa19d2ab/47119e13d30b3de9ea936ec3d5a30b8d/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "1224aa19d2ab/0aeba206ee2f68763e4769213afafae8/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.modular.com/blog/the-claude-c-compiler-what-it-reveals-about-the-future-of-software\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://www.anthropic.com/engineering/redesigning-source-control\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "c420680f6cbb/53c6bd75f3ca1d58d3426f9c73973e39/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "c420680f6cbb/1363cf5ade5b4940d817a4b74546ae6e/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.anthropic.com/engineering/harness-design-long-running-apps\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "b3c74a2e9d16/91e33d24fc6b049d68c113e76b8cb560/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "b3c74a2e9d16/b9cf7995a83147a9872becf06c1c4a04/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.anthropic.com/engineering/harness-design-long-running-apps\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "4cc7e2634b5b/7885955802ff60e8711374ebadae834b/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "4cc7e2634b5b/3027a9f2c3cec5cf14641af46ce47947/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "4cc7e2634b5b/84248874f903e73ed084c3b68f7dd48d/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.anthropic.com/engineering/harness-design-long-running-apps\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "15b4a42077f5/45f0b7ebbad6f4331e01ee6d1566eb5a/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "15b4a42077f5/fdde719b9a4d530e39e5bc293afea13d/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://code.claude.com/docs/en/agent-teams\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "15b4a42077f5/9511932fbfa0/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "304bacdc654a/b521570d442ed171a2c00873f6e4f28c/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "304bacdc654a/8a1d1c8821d3312de1084ed6cf595a87/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "304bacdc654a/e8760c3724f8d27f88ee8174894a115a/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "304bacdc654a/87d04f6e8b724c96e9b255c368148ce9/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "304bacdc654a/96a976392a154950eeb67637dcc42135/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://code.claude.com/docs/en/agent-teams\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "2231559d7b5b/b1e99c08018590848f0ff6c454ede541/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "2231559d7b5b/8251c4eff41c128c245c8d7505b7ab3a/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "2231559d7b5b/308d180a0823c8080d7462b27eb4fdd0/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://openai.com/index/harness-engineering/\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "0591b370ef07/e7e8fdc1a5aeee0e1699c653ccfe30d5/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "0591b370ef07/5c4f3b1b8d3be4fcdfec30857e7ee386/alt": {
+    "tokens": {},
+    "attribute": true
+  },
+  "0591b370ef07/7e0b9f6a36f71f17ec69d3746427cf1d/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://openai.com/index/open-source-codex-orchestration-symphony/\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  }
+}

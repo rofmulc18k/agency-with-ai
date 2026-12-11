@@ -1,0 +1,12 @@
+# Generated HTML and local archives
+/build/
+/.lecture[0-9][0-9]-*/
+/agencyai-slides*.bundle
+
+# Local development and browser output
+/.agents/
+/.aws/
+/.codex/
+/.playwright-mcp/
+/.venv/
+__pycache__/

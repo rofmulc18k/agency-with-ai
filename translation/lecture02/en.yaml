@@ -1,0 +1,349 @@
+title: '6.S950 - Agency with AI (Fall 26) - Lecture 2: Reading Matters'
+slides:
+- number: 1
+  id: w02-title
+  strings:
+    0ff0aa19e55e4994ade7f9a0861272e4/1: 'Lecture 2: Reading Matters'
+    b3c7debe0d5a439ab168d29436889391/1: Shen Shen
+    b3c7debe0d5a439ab168d29436889391/2: Sep 22, 2026
+    b3c7debe0d5a439ab168d29436889391/3: 2:30pm, Room 37-212
+    b3c7debe0d5a439ab168d29436889391/4: ⟦1⟧Slides in PDF⟦/1⟧
+    5f764f746dc842e89574e38527014a00/1: ⟦1⟧Effective AI use in applied machine-learning projects⟦/1⟧
+- number: 2
+  id: w02-outline-1
+  strings:
+    4172e3458af0f32e128683bf1cb2ffcf/1: Outline
+    fc43e00074a377b97c0760687444a5e7/1: A. what supports confidence in an AI answer?
+    fc43e00074a377b97c0760687444a5e7/2: B. checking claims beyond the literature
+    fc43e00074a377b97c0760687444a5e7/3: C. why still read?
+    fc43e00074a377b97c0760687444a5e7/4: D. reading with AI
+    17c755ef4cb64459be29024b996d9867/1: A. what supports confidence in an AI answer?
+    17c755ef4cb64459be29024b996d9867/2: B. checking claims beyond the literature
+    17c755ef4cb64459be29024b996d9867/3: C. why still read?
+    17c755ef4cb64459be29024b996d9867/4: D. reading with AI
+- number: 3
+  id: fb4d30d41d37
+  strings:
+    3dd1590776b630ff63aa85cee379049a/1: 'models are getting better:'
+    8f75e299cb3505175d62a2d7154af013/1: Way lower factual error rates across selected challenging prompt
+      sets, graded by an LLM with web access.
+    cf61787b6c88be9add1e29b6494c87d6/1: the question shifts to ⟦1⟧what supports these answers⟦/1⟧
+    cf61787b6c88be9add1e29b6494c87d6/2: '(aside: what supports human answers?)'
+    7a046e886401356616d09cac0351b9d2/1: ⟦1⟧GPT-5.6 August update, section 6, 2026-08⟦/1⟧
+    949a70bff917/1: Provider-run, on selected prompts, relative rates, and judged by an LLM.
+    949a70bff917/2: But aligns with my impression.
+- number: 4
+  id: 05f96d0ccdfa
+  strings:
+    6ddcadd3a3567bc58ad0772d1a408826/1: 'Back to Lab 1: how convinced are we, and what supports that?'
+    22092da3701b3d9f8ed3f3a8e77c6c2c/1: ⟦1⟧Efficient Attention, arXiv 1812.01243 v10, pp. 4, 5, 7⟦/1⟧
+- number: 5
+  id: fb40b7f388b6
+  strings:
+    f452a573a71531961e1b002cd99cd04e/1: Is the model's own rating evidence?
+    1231219e89a33b20855fa8c318e05ab1/1: we can measure whether the rating tracks accuracy, model by model
+      and task by task.
+    5bcc3e9a87591f88807858713452a62d/1: ⟦1⟧GPT-5.6 Sol reading of Efficient Attention, 2026-09-10⟦/1⟧
+- number: 6
+  id: 6443f0ce49a4
+  strings:
+    ad95fda7f310e561f0a2926ce333904a/1: Confidence needs calibration for `this` task
+    2175073f54ae32368d42852b26008a4d/1: Training can improve calibration on its target task, but the gain
+      is uneven outside it and reverses on one dataset.
+    56ea7b626017b2089db49006a4123023/1: How well a rating tracks correctness depends on the ⟦1⟧model,
+      task, and prompt⟦/1⟧.
+    6aa74a0618d68fe335a014fc98ec7a73/1: ⟦1⟧Beyond binary rewards, ICLR 2026⟦/1⟧
+- number: 7
+  id: 85e4e99a5843
+  strings:
+    7bbb41b85ed6aeddd80bb8f77400d63f/1: Consistency across samples is a second kind of evidence
+    2bfb836d8be701b413f8dbce895194e2/1: Sample several answers, cluster them by meaning, measure how much
+      the clusters differ. Low entropy raises confidence against errors that vary from sample to sample.
+    202dc59388fbcb0a5fc17ecc82d22cc4/1: A consistent repetitive wrong answer looks the same as a right
+      one. (the paper acknowledged it.)
+    ac447698935ecd5f22f3bac4e14521d4/1: ⟦1⟧Semantic entropy, Nature 2024⟦/1⟧
+- number: 8
+  id: 318c22b2c7f9
+  strings:
+    8ade95e75d3435ebe6a7eeec08dd4b27/1: Agreement between providers, to the extent they are independent
+    c87d47046e07c3f904199b1c79665a49/1: Across 130 open-weight models, the more capable ones shared mistakes
+      more often than chance would predict, and the overlap grew with capability.
+    d826ebe3527060c0a35b42b0350f301e/1: ⟦1⟧Model similarity and AI oversight, ICML 2025⟦/1⟧
+- number: 9
+  id: b3db8a724fc8
+  strings:
+    eae55d9d234c13d5f1b1245e6dba7d90/1: A written argument is evidence we can check directly
+    ff98d084069d9d5bcab62afa28552b28/1: Both readings distinguish the exact scaling case from the softmax
+      approximation claim, and our reassociation check confirms the first.
+    2c440efebe872daf2af09cfdedc4f9cb/1: ⟦1⟧Claude Opus 5 reading of Efficient Attention, 2026-09-10⟦/1⟧
+- number: 10
+  id: 76d30e43defd
+  strings:
+    f458c3e057ae00d8d58a591f7f9dc822/1: Then check a premise
+    f949a84ac182655fd9a2dda3b9438d04/1: Table 4 reports both normalizations. One premise was wrong. The
+      reading's conclusion about the softmax approximation does not rest on it, and its own page 1 already
+      cited this ablation.
+    17f98452e558fc4d96d4944cf94dfa2e/1: ⟦1⟧Claude reading, p. 2⟦/1⟧  ·  ⟦2⟧Efficient Attention, Table
+      4, p. 7⟦/2⟧
+- number: 11
+  id: e08a2915c1c6
+  strings:
+    424ea8bd20cc/1: Validity and faithfulness are two questions
+    ceea588195da/1: The question predates LLMs.
+    ceea588195da/2: Reporting our reasoning is one thing; inferring if our reported reasoning is what
+      led us to a conclusion is another.
+    894954b08f71/1: ⟦1⟧Telling more than we can know, Psychological Review 1977⟦/1⟧  ·  ⟦2⟧Verbal reports
+      as data, Psychological Review 1980⟦/2⟧
+- number: 12
+  id: f047acea2090
+  strings:
+    5f7bef0d93e3/1: Validity and faithfulness are two questions
+    df052976521e/1: ⟦1⟧Telling more than we can know, Psychological Review 1977⟦/1⟧  ·  ⟦2⟧Verbal reports
+      as data, Psychological Review 1980⟦/2⟧
+    866877a5175a/1: The question predates LLMs.
+    866877a5175a/2: Reporting our reasoning is one thing; inferring if our reported reasoning is what
+      led us to a conclusion is another.
+- number: 13
+  id: 3c7716dafd85
+  strings:
+    49ec96e5369b2ab78c6aa9b45070a763/1: Plausible arguments for contradictory answers
+    37202455703966e2931d1858e89d6be9/1: Asked whether X is bigger than Y and then whether Y is bigger
+      than X, models sometimes argued both ways, fluently each time; one production model did so in 13%
+      of question pairs.
+    37202455703966e2931d1858e89d6be9/2: The study reads this as unfaithfulness and leaves the cause unsettled.
+    899033f698c8684994569b4baaa456b3/1: ⟦1⟧Unfaithful reasoning on natural prompts, ICML 2026⟦/1⟧
+- number: 14
+  id: ae208996d9ae
+  strings:
+    566b1de197da1ef343cb5a2db9d58951/1: 'Before delegating: difficulty and checkability are separate'
+    5523daf3226b94eff5e9b5b351ca4224/1: LLM verifiers across 12 benchmarks. Easier questions made correct
+      answers easier to accept, and wrong answers no easier to reject. Wrong answers from stronger generators
+      were harder to reject. Nor is difficulty visible in the request. 
+    84fb6bb1d87f645eec677e7944498b1a/1: The split holds for ⟦1⟧machine checkers⟦/1⟧ too.
+    bbeea361ead79ed1dd2accd569b2b3dd/1: ⟦1⟧Variation in verification, ICLR 2026⟦/1⟧  ·  ⟦2⟧Why we deprecated
+      our LLM router, 2026⟦/2⟧
+    3bafe2974f89/1: A company ran an LLM router for four months and withdrew it, since what made a task
+      hard isn't in the context the router received; the difficulty only showed up later, in the tool
+      calls.
+- number: 15
+  id: w02-outline-2
+  strings:
+    051d9bac61d3fdd34d37bd3b90f4470d/1: Outline
+    6f57d13a95e2d9fe870eda9609af1635/1: A. what supports confidence in an AI answer?
+    6f57d13a95e2d9fe870eda9609af1635/2: B. checking claims beyond the literature
+    6f57d13a95e2d9fe870eda9609af1635/3: C. why still read?
+    6f57d13a95e2d9fe870eda9609af1635/4: D. reading with AI
+- number: 16
+  id: 5ae3e00209e9
+  strings:
+    68c8fb7071de1d93b874bfa9012a0a72/1: 'The research systems again: who does the checking?'
+    73ead922155e84e73f5c53dccff2a335/1: In both, the checks that ⟦1⟧count as evidence⟦/1⟧ are done by
+      people.
+    919e92b5005bf55b42f7d72f2bfb9306/1: ⟦1⟧Co-Scientist, Nature 2026⟦/1⟧  ·  ⟦2⟧Scientific computing in
+      the age of agentic AI, OpenAI field report 2026⟦/2⟧  ·  ⟦3⟧Can AI agents conduct open-ended AI research?,
+      2026⟦/3⟧
+- number: 17
+  id: 48ede86c1911
+  strings:
+    cb7a105a1d28d5cc192ba15196039bf3/1: A result can be new and still have a concrete check
+    898c6ad34e63724370cbe6e98ad406e7/1: Is this a counterexample, and how would we know? Eight routings
+      is a finite set to enumerate.
+    10f00a67067f70ca0644ea8adf61b45c/1: Looking up a credible source is one way to verify; ⟦1⟧running
+      a check ourselves⟦/1⟧ is another. 
+    d97e52c9dacbdeda11070602a4940888/1: ⟦1⟧Flow counterexample write-up, mathlab 2026⟦/1⟧  ·  ⟦2⟧vibemathed
+      tracker, Unreviewed⟦/2⟧
+- number: 18
+  id: 35024eb6b3fb
+  strings:
+    a5576918c164af9b5fff568e0f484d4b/1: A counterexample is not a success rate
+    a48aba978e1b656bf1a77d32daabed66/1: One valid counterexample refutes a universal claim.
+    a48aba978e1b656bf1a77d32daabed66/2: To judge how often a method works, we need observations across
+      relevant cases.
+    ed402649034d88784feb0212571bb0ac/1: The flow example leaves open how many prompts produced ⟦1⟧plausible
+      but invalid⟦/1⟧ candidates.
+    4c93d2c46a771ac15c2547ae40ec508f/1: ⟦1⟧Flow counterexample write-up, log of 2026-07-23⟦/1⟧
+- number: 19
+  id: 6abb23606465
+  strings:
+    82c543fabf5f51b41650f5b2c29c2a6b/1: AI-assisted mathematics in 2026
+    59abd522fe756d74b082f698bedd5606/1: May
+    280c715e47c4f9916725e075903c7b27/1: Unit distance
+    4b2201fea3b959c42996567ce16f968e/1: ⟦1⟧Human checks⟦/1⟧⟦2⟧⟦3⟧Later Lean proof⟦/3⟧
+    4543b44f9a5d4c16fbb57ee1d26f82a8/1: ⟦1⟧Companion paper · Formalization⟦/1⟧
+    79c13de3e94e45fda7e6d78fc7c792bd/1: July
+    a01ad2d471e9ea57a5ca70d5d94dca9b/1: Jacobian
+    2359632c5919343207d9930dbbbe1327/1: ⟦1⟧Counterexample⟦/1⟧⟦2⟧⟦3⟧Lean + Isabelle⟦/3⟧
+    70c0e8d3d0fa21405a049cf11f4f213d/1: ⟦1⟧Dimensions 3 and above⟦/1⟧
+    b2753dc5a0592178f1d58c89e07f0d9f/1: August
+    018e4aacbe782b715f8766df6f6f138b/1: HRT
+    c4ed5de0abc5796d06afd4fbbd3eb6db/1: ⟦1⟧Analytic proof⟦/1⟧⟦2⟧⟦3⟧One certified bound⟦/3⟧
+    1cdd5fd02a532dfb20b3400ddaf1e01d/1: ⟦1⟧Human–AI collaboration⟦/1⟧
+    b4613604ed627c69858accda3aef2ae6/1: September
+    70b5c75a73b4b0fd22b29db30bd323ac/1: k-server
+    53f4c25182a3665e1d0e67684faa8fa9/1: ⟦1⟧Proposed proof⟦/1⟧⟦2⟧⟦3⟧AI contribution disclosed⟦/3⟧
+    9507b96218665053b481092447d875ce/1: ⟦1⟧Preprint⟦/1⟧
+    9576e83ae232c64508ac4a9113eb3d7f/1: ⟦1⟧Unit distance, remarks on the disproof⟦/1⟧  ·  ⟦2⟧Jacobian
+      digestion⟦/2⟧  ·  ⟦3⟧HRT, arXiv 2608.05044⟦/3⟧  ·  ⟦4⟧k-server, arXiv 2609.15979⟦/4⟧
+- number: 20
+  id: c79b2b38a5bf
+  strings:
+    db831fd869d087d235553a03ab078950/1: A counterexample settles in a day; understanding takes longer
+    139ea3f648af52eee4a9f6b475be6ed5/1: ⟦1⟧Jul 19, evening⟦/1⟧
+    3fb95049827ddfa387b1aa9717bc1e97/1: 'one post on X: a degree-7 map, three points share an image, credit
+      to "fable"; no method, no paper'
+    669142e4e1ff7da894ea9803a1dce143/1: ⟦1⟧Jul 20⟦/1⟧
+    624744420eca5df52ac9d7b931b7e187/1: Lean and Isabelle verifications, both within a day; a blog post
+      titled "Human mathematicians are being outcounterexampled"
+    a85fe30a259b22bbb08ee1762da070d1/1: ⟦1⟧Jul 21 to 23⟦/1⟧
+    9cccb65f587a27099a70ecfe00f1ff89/1: digestion posts explain the mechanism; a geometric account follows
+    6d3e20a9ce11b0c42407fd8d42f98f2c/1: ⟦1⟧Jul 31⟦/1⟧
+    009ceeffdf3ea87a59bec536c60f17cf/1: a preprint with an infinite family and five new maps
+    6ff02b78018becd7ace0337df8e4a27b/1: ⟦1⟧Sep 15⟦/1⟧
+    086e90c5cdb06c619f9d3f4817519b98/1: a mathematician on the problem since 1985 shows the example is
+      findable by elementary means
+    83588b3f00f9d7374a476b970864c27a/1: ⟦1⟧A digestion of the Jacobian conjecture counterexample, 2026⟦/1⟧
+       ·  ⟦2⟧Lean PR 4474⟦/2⟧  ·  ⟦3⟧Isabelle AFP⟦/3⟧   ·  ⟦4⟧arXiv 2609.17795⟦/4⟧
+- number: 21
+  id: 81161d1dd5bf
+  strings:
+    0e4fc1e85822c1e7fc4b041d3d877b98/1: Correctness and novelty are separate checks
+    c7676fa4994b4b6832c128097098536e/1: The proof is correct. The novelty claim lost within hours, when
+      a commenter pointed to a 1977 theorem. Knowing the earlier work ⟦1⟧changes what we can claim⟦/1⟧ as
+      a contribution.
+    6abccbd4dec02647af76b550b900a14f/1: ⟦1⟧Erdős problem 333, forum thread⟦/1⟧  ·  ⟦2⟧Bases for sets of
+      integers, J. Number Theory 1977, Theorem 2⟦/2⟧
+- number: 22
+  id: 3508252bdab4
+  strings:
+    52f947367676/1: Similarity finds relevant text. It does not by itself check what a paper adds, and
+      a collection that lacks the earlier work cannot return it. Six models refilling 132,000 citation
+      slots wrote fewer contrasting citations than the human authors and rewrote "prior work fails at
+      X" as supportive far more often than the reverse, with or without web search (EMNLP 2026).
+    fd07c1706e0c/1: ⟦1⟧Vector space model, CACM 1975⟦/1⟧  ·  ⟦2⟧Term specificity, J. Doc. 1972⟦/2⟧  · 
+      ⟦3⟧Citing less critically, EMNLP 2026⟦/3⟧
+    b4275bfda03a/1: Finding related text and checking novelty are different tasks
+- number: 23
+  id: w02-outline-3
+  strings:
+    d77062cc873ed8e530b64a88e1b955a0/1: Outline
+    20b5bd54eaf5447774f5b63ec58e06b0/1: A. what supports confidence in an AI answer?
+    20b5bd54eaf5447774f5b63ec58e06b0/2: B. checking claims beyond the literature
+    20b5bd54eaf5447774f5b63ec58e06b0/3: C. why still read?
+    20b5bd54eaf5447774f5b63ec58e06b0/4: D. reading with AI
+- number: 24
+  id: f06fb93ee0ac
+  strings:
+    93a8ba163a0db86fdc8c4d56a040caf7/1: What background would make this explanation understandable?
+    93a8ba163a0db86fdc8c4d56a040caf7/2: What would then be needed to assess its claims?
+    a94d357bc6128579d004d3a007da9704/1: ⟦1⟧Spin-photon interfaces on a CMOS platform, Nature 2024⟦/1⟧
+       ·  ⟦2⟧ChatGPT reading⟦/2⟧  ·  ⟦3⟧Claude reading⟦/3⟧
+    19afc9e7f0ba/1: Reading helps us build contextualized map of a field 
+    00bf639309d7/1: We can follow the efficient attention paper's AI read, but may not be able to follow
+      this quantum-chip paper. 
+- number: 25
+  id: w02-recipe
+  strings:
+    af1478449068dc109a1926019b405971/1: Four-question recipe for engineering papers
+    12ceb03190a8970d01e29006e3301f7b/1: ⟦1⟧MOTIVATION  ⟦/1⟧why should we solve this problem
+    12ceb03190a8970d01e29006e3301f7b/2: ⟦1⟧SOLUTION  ⟦/1⟧how did we solve (method); how do we know it's
+      any good (eval)
+    12ceb03190a8970d01e29006e3301f7b/3: ⟦1⟧OLD IDEA  ⟦/1⟧how did people before us attempt to solve this
+      problem
+    12ceb03190a8970d01e29006e3301f7b/4: ⟦1⟧DELTA  ⟦/1⟧what have we done differently 
+    34a33cc9f74d9e98a4eedfea43e1ac7b/1: 'Typical exceptions:'
+    34a33cc9f74d9e98a4eedfea43e1ac7b/2: '- a phenomenon paper (no solution yet);'
+    34a33cc9f74d9e98a4eedfea43e1ac7b/3: '- a many-ancestor paper (placement is a graph, the recipe can
+      hold one edge);'
+    34a33cc9f74d9e98a4eedfea43e1ac7b/4: '- a survey paper (a whole concept graph, which we ultimately
+      want to build for ourselves for other fields, the recipe for every edge);'
+- number: 26
+  id: ebfc1d9aa5a8
+  strings:
+    b956954c3a7652751da1cce2ab245280/1: The four questions have a lineage
+    e7061b566f58b2107bf8a9cd25e06c7a/1: A proposal-writing tool, repurposed for ⟦1⟧claim auditing⟦/1⟧.
+    e7061b566f58b2107bf8a9cd25e06c7a/2: (this repurposing is our delta.)
+    350d810a76d65fc8765b15a5ff73247b/1: ⟦1⟧The Heilmeier Catechism, DARPA⟦/1⟧
+- number: 27
+  id: 1a2ad31a144f
+  strings:
+    0e1f67c3e5d980eb8730c2c5829349be/1: Reading earlier work also helps us choose a question
+    93bf846b0dff49de8549c7523ef70036/1: Which step carries the contribution, and how does it depend on
+      earlier results?
+    363e012243262e101b46008a19d091e9/1: ⟦1⟧Mathematics in the age of AI, ICM public lecture 2026, pp.
+      30 to 33⟦/1⟧
+- number: 28
+  id: 916f00fa072c
+  strings:
+    6b122e7bb20c058906191faf9b3e0eb5/1: What we generate, we remember
+    0247adda3fd6ade3a5970692694bc6b1/1: Words we generate are remembered better than words we read (1978).
+      Single-word recognition, not paper reading; it supplies a hypothesis for writing our own explanation
+      before asking the model.
+    85a5d21b9ff3f27868026e9b682e126a/1: Distinguish the ease of producing a note from ⟦1⟧what we can explain
+      later⟦/1⟧.
+    c80a239a565ad71ec838a3e3715fe94e/1: ⟦1⟧The generation effect, JEP:HLM 1978⟦/1⟧
+    bf5d7be74447/1: Why we borrow "lab checkoff' idea from 6.390 and sister courses
+- number: 29
+  id: 13a113517604
+  strings:
+    fdb5005c719f91d091437757f0ee1166/1: Outline
+    d51e6ce19aead772c3e8565d77a46855/1: A. what supports confidence in an AI answer?
+    d51e6ce19aead772c3e8565d77a46855/2: B. checking claims beyond the literature
+    d51e6ce19aead772c3e8565d77a46855/3: C. why still read?
+    d51e6ce19aead772c3e8565d77a46855/4: D. reading with AI
+- number: 30
+  id: 4c62902332e5
+  strings:
+    2a84a642d8808e3f98bcea3502a69016/1: 'What seems to work well:'
+    cb0a049615f08f187ebedcd224bdf477/1: 1. Skim, for an ⟦1⟧initial impression and explanation⟦/1⟧ without
+      AI.
+    c0483002b94dfdf048106a4f4b5088f8/1: 2. Ask AI to challenge our answer, or help with the step we cannot
+      follow.
+    c0483002b94dfdf048106a4f4b5088f8/2: ⟦1⟧Check AI response against the paper, the field, the code, etc.⟦/1⟧
+    500ebcdd8734be07560b82f85bd56378/1: 3. Explain the result to a partner (or your good old rubber duck)
+      ⟦1⟧with AI closed⟦/1⟧.
+    b5d98e75c07b/1: we will practice this in lab2
+- number: 31
+  id: 3904c0c10d51
+  strings:
+    8a605aaede05228b503641b1df7ea6e1/1: Student Reading Examples (of individual papers)
+    38c7191fd29555cc1624679c1d93c7de/1: 1. asks for details and explanations; fact check each round and
+      redirect AI when it drifts.
+    60e7a40ac8be0441a935b9d78a42cd26/1: ⟦1⟧A student's paper-reading conversation, 2026⟦/1⟧  ·  ⟦2⟧Peer
+      notes on InstructPix2Pix, 2026⟦/2⟧  ·  ⟦3⟧arXiv 2211.09800, Appendix B⟦/3⟧
+    a94336ae178d/1: 2. Write your summary of the paper and let AI read your summary and critique
+    a3477dfb4380/1: 3. Ask AI to quiz you on the paper you read
+- number: 32
+  id: 0e737c4cfec3
+  strings:
+    2e522fd21b0629d5d7f8abbb4c04019c/1: As we read more papers, keep connections
+    8dcfd1af8b14bbaf9416c4981b09725f/1: people dreamed of a research machine that stores links between
+      documents so a reader could (re)follow a useful path as they read.
+    10f873fd52103015a2836b66c14dbd88/1: The connection graph is still ⟦1⟧the reader’s own artifact⟦/1⟧.
+      Our lineage map is one.
+    e77539d3118ee2aed40ac93f416d97d9/1: ⟦1⟧As We May Think, The Atlantic, July 1945⟦/1⟧
+- number: 33
+  id: 134dc9e4f66f
+  strings:
+    b128407409ff16ace8de2ce2b6101b4a/1: 'Trails, by hand: 90,000 slips over four decades'
+    7ba40dd6ea72835e87af6d5e86c294de/1: 1952 to early 1997; roughly 45,000 cross-references between them.
+    7ba40dd6ea72835e87af6d5e86c294de/2: What would making, linking, and following these require from the
+      reader?
+    05858aee96a63917a3943acc56b3f74f/1: ⟦1⟧Niklas Luhmann-Archiv, Zettelkasten (CC BY-NC-SA 4.0)⟦/1⟧
+- number: 34
+  id: d9bd49fb6f3b
+  strings:
+    d4e610de1d5fc9caa3ae0e0de14170b9/1: A wiki maintained by an LLM
+    0f07f394be2908b1f1f5179a1c63f594/1: 'Incorporate sources into pages, flag contradictions, file answers
+      back. Connections compile into pages that later questions can reuse. A workflow proposal; nothing
+      about accuracy or learning is measured. When a tool uses saved notes as memory, check what it actually
+      receives: in an audit of donated ChatGPT histories, 96% of memory entries were written by the system
+      rather than asked for (WWW 2026).'
+    4ca6dc87c637d2e0327f10f29b51afba/1: ⟦1⟧LLM Wiki gist, 2026-04-04⟦/1⟧  ·  ⟦2⟧The algorithmic self-portrait,
+      WWW 2026⟦/2⟧
+- number: 35
+  id: 5ea49fabbfa6
+  strings:
+    450677822aaf/1: A wiki maintained by an LLM
+    9f39b2b2c700/1: The gist says the LLM owns the wiki layer and the human curates sources. It also cites
+      the memex, "the part he couldn't solve was who does the maintenance."
+    5ec17c8c7003/1: ⟦1⟧LLM Wiki gist, 2026-04-04⟦/1⟧  ·  ⟦2⟧The algorithmic self-portrait, WWW 2026⟦/2⟧

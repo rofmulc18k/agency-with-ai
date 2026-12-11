@@ -1,0 +1,975 @@
+{
+  "b98cd9cb4af4/f4c109902249d626305a8dde6249960e/4": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/agency-with-ai/materials\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "b98cd9cb4af4/bcb75f18211452556b96005c2a1e8f92/1": {
+    "tokens": {
+      "⟦1⟧": "<em>",
+      "⟦/1⟧": "</em>"
+    },
+    "attribute": false
+  },
+  "4f5d68769f3c/d070b1c78864/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦2⟧": "<em>",
+      "⟦/2⟧": "</em>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "3d7ade34fa98/22607b7700aed1701ecba39598f544bc/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/agency-with-ai/baby-anigans\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://introml.mit.edu/fall26/info/grading\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "d68aa61c3e88/55f21410caa85f15492151cb0648d8c6/1": {
+    "tokens": {
+      "⟦1⟧": "<code>agent.py</code>"
+    },
+    "attribute": false
+  },
+  "d68aa61c3e88/9252245642e28561143f89add6981ae3/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"font-size: 17px; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(90, 90, 90);\">",
+      "⟦/1⟧": "</span>",
+      "⟦2⟧": "<span style=\"font-size: 18px; color: rgb(136, 136, 136);\">",
+      "⟦/2⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "d68aa61c3e88/9252245642e28561143f89add6981ae3/2": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/agency-with-ai/baby-anigans/blob/627385f0454630f8611acaa3678e0bb2147b03f9/agent.py#L10-L28\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦2⟧": "<span style=\"font-family: Menlo, Consolas, monospace; font-size: 20px; color: rgb(70, 70, 70); background: rgb(238, 238, 238); padding: 3px 10px; border-radius: 6px; white-space: nowrap;\">",
+      "⟦/2⟧": "</span>",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "d68aa61c3e88/9252245642e28561143f89add6981ae3/4": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/agency-with-ai/baby-anigans/blob/627385f0454630f8611acaa3678e0bb2147b03f9/agent.py#L30-L60\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦2⟧": "<span style=\"font-family: Menlo, Consolas, monospace; font-size: 20px; color: rgb(70, 70, 70); background: rgb(238, 238, 238); padding: 3px 10px; border-radius: 6px; white-space: nowrap;\">",
+      "⟦/2⟧": "</span>",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "d68aa61c3e88/9252245642e28561143f89add6981ae3/5": {
+    "tokens": {
+      "⟦1⟧": "<code style=\"font-family: Menlo, Consolas, monospace; font-size: 19px;\">search</code>",
+      "⟦2⟧": "<code style=\"font-family: Menlo, Consolas, monospace; font-size: 19px;\">read_lines</code>"
+    },
+    "attribute": false
+  },
+  "d68aa61c3e88/9252245642e28561143f89add6981ae3/6": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"font-size: 17px; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(103, 78, 167);\">",
+      "⟦/1⟧": "</span>",
+      "⟦2⟧": "<span style=\"font-size: 18px; color: rgb(136, 136, 136);\">",
+      "⟦/2⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "d68aa61c3e88/9252245642e28561143f89add6981ae3/7": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/agency-with-ai/baby-anigans/blob/627385f0454630f8611acaa3678e0bb2147b03f9/agent.py#L179-L249\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦2⟧": "<span style=\"font-family: Menlo, Consolas, monospace; font-size: 20px; color: rgb(103, 78, 167); background: rgb(243, 240, 250); padding: 3px 10px; border-radius: 6px; white-space: nowrap;\">",
+      "⟦/2⟧": "</span>",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "d68aa61c3e88/9252245642e28561143f89add6981ae3/9": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/agency-with-ai/baby-anigans/blob/627385f0454630f8611acaa3678e0bb2147b03f9/agent.py#L73-L128\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦2⟧": "<span style=\"font-family: Menlo, Consolas, monospace; font-size: 20px; color: rgb(103, 78, 167); background: rgb(243, 240, 250); padding: 3px 10px; border-radius: 6px; white-space: nowrap;\">",
+      "⟦/2⟧": "</span>",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "d68aa61c3e88/9252245642e28561143f89add6981ae3/11": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/agency-with-ai/baby-anigans/blob/627385f0454630f8611acaa3678e0bb2147b03f9/agent.py#L139-L176\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦2⟧": "<span style=\"font-family: Menlo, Consolas, monospace; font-size: 20px; color: rgb(103, 78, 167); background: rgb(243, 240, 250); padding: 3px 10px; border-radius: 6px; white-space: nowrap;\">",
+      "⟦/2⟧": "</span>",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "d68aa61c3e88/2f27bd60c6a40c269df8719cdbdaf569/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://ollama.com\" style=\"color: inherit; text-decoration: underline;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "2b85c242c79a/60d1e67bd119d12c3cd032ae0ff65336/1": {
+    "tokens": {
+      "⟦1⟧": "<code>run_agent</code>"
+    },
+    "attribute": false
+  },
+  "738a852653b7/a059cc19d2bce9239fc726ce74fc2c29/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "738a852653b7/a059cc19d2bce9239fc726ce74fc2c29/2": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "738a852653b7/a059cc19d2bce9239fc726ce74fc2c29/3": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "738a852653b7/a059cc19d2bce9239fc726ce74fc2c29/4": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "738a852653b7/a059cc19d2bce9239fc726ce74fc2c29/5": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "738a852653b7/a059cc19d2bce9239fc726ce74fc2c29/6": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "738a852653b7/a059cc19d2bce9239fc726ce74fc2c29/7": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "738a852653b7/a059cc19d2bce9239fc726ce74fc2c29/8": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "738a852653b7/a059cc19d2bce9239fc726ce74fc2c29/9": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "738a852653b7/a059cc19d2bce9239fc726ce74fc2c29/10": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "738a852653b7/a059cc19d2bce9239fc726ce74fc2c29/11": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "0394d1638f82/b4f48991af364f4b30dc7e76c8f2abdf/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "0394d1638f82/b4f48991af364f4b30dc7e76c8f2abdf/2": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "0394d1638f82/b4f48991af364f4b30dc7e76c8f2abdf/3": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "0394d1638f82/b4f48991af364f4b30dc7e76c8f2abdf/4": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "0394d1638f82/b4f48991af364f4b30dc7e76c8f2abdf/5": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "0394d1638f82/b4f48991af364f4b30dc7e76c8f2abdf/6": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "0394d1638f82/b4f48991af364f4b30dc7e76c8f2abdf/7": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "0394d1638f82/b4f48991af364f4b30dc7e76c8f2abdf/8": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "0394d1638f82/b4f48991af364f4b30dc7e76c8f2abdf/9": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "0394d1638f82/b4f48991af364f4b30dc7e76c8f2abdf/10": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "0394d1638f82/b4f48991af364f4b30dc7e76c8f2abdf/11": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "670fec8bb742/5d9a7a1b528912cd317ba15abe20ecc5/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://mini-swe-agent.com/v1/advanced/control_flow/\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "670fec8bb742/288c7cbcaa13431122827342d23652e4/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2210.03629\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "ae3d1177fb6d/b164bfaf55f4a389865034fef35426f7/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://code.claude.com/docs/en/how-claude-code-works\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "293ef801bafa/83e6566ba374/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "293ef801bafa/9e6e556f6bfc/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "293ef801bafa/9e6e556f6bfc/2": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "293ef801bafa/9e6e556f6bfc/3": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "293ef801bafa/9e6e556f6bfc/4": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "293ef801bafa/9140313acf21/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "293ef801bafa/097cba8721a8/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "293ef801bafa/097cba8721a8/2": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "293ef801bafa/097cba8721a8/3": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "293ef801bafa/097cba8721a8/4": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "07d5c9ac5ddc/bdbaa8ee48f6ac3b5bfa1c46a608457e/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "07d5c9ac5ddc/280cea727c876a46886a876b14a69e12/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "07d5c9ac5ddc/369b73640e6d45b57699ec545868eda1/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/agency-with-ai/baby-anigans/tree/main/example\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "72d9f1b33244/b8b96aa36359a2eb5e9a3fac2edf17d2/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/agency-with-ai/baby-anigans#where-the-pieces-are\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "72d9f1b33244/cec6987f454e6dba5d1ba0f86d6a96fc/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/agency-with-ai/baby-anigans/tree/main/example\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "6ca4b7bd1a65/2454b370e24ed8e73796fb5669ee633a/6": {
+    "tokens": {
+      "⟦1⟧": "<code style=\"font-family: Menlo, Consolas, monospace; font-size: 20px;\">--trace</code>"
+    },
+    "attribute": false
+  },
+  "6ca4b7bd1a65/2454b370e24ed8e73796fb5669ee633a/7": {
+    "tokens": {
+      "⟦1⟧": "<code style=\"font-family: Menlo, Consolas, monospace; font-size: 20px;\">/context</code>"
+    },
+    "attribute": false
+  },
+  "6ca4b7bd1a65/2454b370e24ed8e73796fb5669ee633a/11": {
+    "tokens": {
+      "⟦1⟧": "<code style=\"font-family: Menlo, Consolas, monospace; font-size: 20px;\">Ctrl+O</code>"
+    },
+    "attribute": false
+  },
+  "6ca4b7bd1a65/8e4ec4792e0a33e19f688802940cd79b/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://code.claude.com/docs/en/interactive-mode#transcript-viewer\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://code.claude.com/docs/en/sub-agents\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>",
+      "⟦3⟧": "<a href=\"https://git-scm.com/docs/git-diff\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/3⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "33be87d0229b/3e6ab22968cc9a719c0f1d2123b3ea3d/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "33be87d0229b/92840c69dfdc89e7da458ac97bbdc0c9/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>",
+      "⟦2⟧": "<code>encrypted_content</code>"
+    },
+    "attribute": false
+  },
+  "33be87d0229b/46f1b48623d4b6ff35e86af23f11609b/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://openai.com/index/unrolling-the-codex-agent-loop/\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "da32a70e0c33/a7bb4e55fb69120eb9d77b30c0ba653a/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "da32a70e0c33/a13d38b467ef5857e1ef36c7bbcec3d7/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "da32a70e0c33/a3f2e026a101adb122b3825a69debd4d/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://platform.claude.com/docs/en/build-with-claude/thinking\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "da32a70e0c33/d3afa7bb0a064def44073fd36d748b49/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://platform.claude.com/docs/en/build-with-claude/compaction-on-demand\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "bad7e39741e2/1d9adf3fe40c40c37be33ea9fbb2e4d3/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores/\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "ac7322007bcb/5fc4bc5fcd106477f80bb62f4d303422/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://code.claude.com/docs/en/features-overview\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "ac7322007bcb/a538a15d804f3c1d6625df73143331e4/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.cl.cam.ac.uk/teaching/2425/P56/files/wilkes1965cache.pdf\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://doi.org/10.1145/363095.363141\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "ac7322007bcb/041d78c79032e90c810e6d0524cad358/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://csrc.nist.gov/files/pubs/conference/1998/10/08/proceedings-of-the-21st-nissc-1998/final/docs/early-cs-papers/ande72.pdf\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "ac7322007bcb/4c91417cc99b004912a1bfc9ab67dcaf/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://web.mit.edu/Saltzer/www/publications/protection/\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "de3629775dc1/4f1dff3c3982b0c7e2c6b954afd9714c/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/agency-with-ai/baby-anigans\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "de3629775dc1/af9ec6e97612c5ec5c59100b7e4e3ce3/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://proceedings.neurips.cc/paper_files/paper/2024/file/5a7c947568c1b1328ccc5230172e1e7c-Paper-Conference.pdf\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://research.trychroma.com/context-rot\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "67c206fca24f/cc77ea9dc1bff7db0fb25be71c0a453a/1": {
+    "tokens": {
+      "⟦1⟧": "<code>CLAUDE.md</code>"
+    },
+    "attribute": false
+  },
+  "67c206fca24f/cc77ea9dc1bff7db0fb25be71c0a453a/2": {
+    "tokens": {
+      "⟦1⟧": "<code>settings.json</code>"
+    },
+    "attribute": false
+  },
+  "67c206fca24f/cc77ea9dc1bff7db0fb25be71c0a453a/3": {
+    "tokens": {
+      "⟦1⟧": "<code>skills/</code>"
+    },
+    "attribute": false
+  },
+  "67c206fca24f/cc77ea9dc1bff7db0fb25be71c0a453a/4": {
+    "tokens": {
+      "⟦1⟧": "<code>agents/</code>"
+    },
+    "attribute": false
+  },
+  "67c206fca24f/ee2c7af67bccfefe089dd6bc00e45341/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://code.claude.com/docs/en/claude-directory\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "47666472a8ef/6204e9ce6878/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://harnesstax.github.io/\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "47666472a8ef/5f3c127a4068/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://code.claude.com/docs/en/how-claude-code-works\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "47666472a8ef/e13daeda4422/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://claude.com/blog/lessons-from-building-claude-code-prompt-caching-is-everything\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "b1b430353156/470ad820d4d2dd53fb132b12d8d1b3a9/2": {
+    "tokens": {
+      "⟦1⟧": "<code>/clear</code>",
+      "⟦2⟧": "<code>/compact</code>"
+    },
+    "attribute": false
+  },
+  "b1b430353156/c6d0ee76c4175b04e8c80ddc27081e4f/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://code.claude.com/docs/en/memory#agentsmd\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "b1b430353156/cf8e1f8bac70afbc8501e768274d98f3/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://openai.com/index/harness-engineering/\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "b1b430353156/7e26ca26d5b3b7a4af4b7f27957b6350/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2602.11988\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "b024eb9efe75/37eac0b38c74ea2903a9a75ebb1bf1cc/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(3, 148, 38);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "b024eb9efe75/37eac0b38c74ea2903a9a75ebb1bf1cc/2": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(200, 60, 40);\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "b024eb9efe75/a554227d39d3b5eee57bd7b965da0742/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://agentskills.io/specification\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "b024eb9efe75/63714580543ce0c72f0cde7709f510d0/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://agentskills.io/specification\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "b024eb9efe75/54decb6b7b7958f7927546d3a71b382d/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://danluu.com/agentic-testing/\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "6ccd1492f21c/ff6ff312acf2acd80add0fd023dc31ad/1": {
+    "tokens": {
+      "⟦1⟧": "<code>tools/list</code>",
+      "⟦2⟧": "<code>tools/call</code>"
+    },
+    "attribute": false
+  },
+  "6ccd1492f21c/0e5346e5740fa3337ab9f41c97b83e0f/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://modelcontextprotocol.io/docs/learn/architecture\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "6ccd1492f21c/02a5e1db0ff7daf46f5ead7d5ab2fba6/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://modelcontextprotocol.io/specification/2025-06-18\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "6ccd1492f21c/7ce4f42929bae4ab1bb5404232908d8c/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://data-apis.org/array-api/latest/purpose_and_scope.html\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "a8b4f359424d/6608b0408b5b5039f7e6bbf349936e5e/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://modelcontextprotocol.io/docs/getting-started/intro\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "a8b4f359424d/40220ddc79ad74d29bdf35dfc8b26983/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://code.claude.com/docs/en/features-overview\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "a8b4f359424d/a84048bffe4cf8fc22a000c02b719bda/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://mariozechner.at/posts/2025-11-30-pi-coding-agent/\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://code.claude.com/docs/en/sandboxing\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "a8b4f359424d/5e61bebbd469c42beb81c532721b7ee9/2": {
+    "tokens": {
+      "⟦1⟧": "<code>.mcp.json</code>"
+    },
+    "attribute": false
+  },
+  "2098398a4f14/a4b561e15808f5c34830ae0c5b1dc149/3": {
+    "tokens": {
+      "⟦1⟧": "<br>",
+      "⟦2⟧": "<code>/compact</code>"
+    },
+    "attribute": false
+  },
+  "2098398a4f14/5a31fab8eb490268e500ccc5aaceea03/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://code.claude.com/docs/en/context-window#what-survives-compaction\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "2098398a4f14/8e811899cb70774dddeddba068584664/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://code.claude.com/docs/en/best-practices\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://mariozechner.at/posts/2025-11-30-pi-coding-agent/\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "2098398a4f14/9420133a5f179773d20ab1f5aeae8b33/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://code.claude.com/docs/en/context-window\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://arxiv.org/abs/2609.11024\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "7352ed3f9992/d2a933b01806f175a1834d04b37f7b57/2": {
+    "tokens": {
+      "⟦1⟧": "<code>.claude/agents/</code>"
+    },
+    "attribute": false
+  },
+  "7352ed3f9992/b790a02ba19b6f0b82b3292f2a0b563c/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://code.claude.com/docs/en/context-window\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "7352ed3f9992/06b471e4accbee5bd8166352e5a20c7a/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://code.claude.com/docs/en/sub-agents\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "7352ed3f9992/d97f70a4ebf77cac410f7f75f91bde4d/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://code.claude.com/docs/en/agent-teams\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "18c8709b36b5/66142944ec6b2be53127d8d47b53aec4/2": {
+    "tokens": {
+      "⟦1⟧": "<code>settings.json</code>"
+    },
+    "attribute": false
+  },
+  "18c8709b36b5/9cae6566c47f5a0938899791e48005ed/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://code.claude.com/docs/en/claude-directory\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "18c8709b36b5/0313a243f9bb62ae6892864942e850cc/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://code.claude.com/docs/en/hooks\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "18c8709b36b5/8d4539153d9c220b5ab08754ba36c543/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://csrc.nist.gov/files/pubs/conference/1998/10/08/proceedings-of-the-21st-nissc-1998/final/docs/early-cs-papers/ande72.pdf\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://arxiv.org/abs/2606.05647\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "18c8709b36b5/105417fb5cc289ef8ba03b2327ff7a84/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://code.claude.com/docs/en/hooks\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "c0d3ec5b320f/fcd06e822ad4bfe1ab1973a25223e708/2": {
+    "tokens": {
+      "⟦1⟧": "<code>settings.json</code>"
+    },
+    "attribute": false
+  },
+  "c0d3ec5b320f/c5061369566649b1d71db3ed10609fdf/2": {
+    "tokens": {
+      "⟦1⟧": "<code>Bash(git push *)</code>",
+      "⟦2⟧": "<code>git -C . push</code>"
+    },
+    "attribute": false
+  },
+  "c0d3ec5b320f/9475925830c92cc26aa50167be40c225/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://code.claude.com/docs/en/permissions\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "c0d3ec5b320f/801879b4682192c0ab0360353343099d/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://web.mit.edu/Saltzer/www/publications/protection/\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "c0d3ec5b320f/7bd87547674432642aa741cce9159602/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://code.claude.com/docs/en/sandboxing\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "c0d3ec5b320f/e8cce653ef2cca779d773411db6e208c/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "c0d3ec5b320f/bdc8dc2615b2/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"font-size:24px\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "67f44db0f95d/7d9b2de8f90d08e067ec5ae39929a9d8/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "67f44db0f95d/6276073c4ed314c356dfd207fd9b9aa2/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://cognition.com/blog/multi-agents-working\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "67f44db0f95d/c5008d284b64fa6ca58fb77dc33c72b7/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://web.mit.edu/Saltzer/www/publications/protection/\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "e57a035c7dbf/cc9d63033e7d345573aaeac961e099e6/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.reddit.com/r/MachineLearning/comments/1uv1xb3/promptengineering_paper_accepted_to_icml_r/\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "b8cd1e34d534/b5d97dd09fb9/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "b8cd1e34d534/ef0e55a51e88/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "b8cd1e34d534/5c3bee9c0b8a/1": {
+    "tokens": {
+      "⟦1⟧": "<b>",
+      "⟦/1⟧": "</b>"
+    },
+    "attribute": false
+  },
+  "b8cd1e34d534/85d3a0b6ad6d/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2310.08560\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "b8cd1e34d534/6b7697753776/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2510.04618\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "b8cd1e34d534/c8069fb26015/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2603.28052\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "e5f475fe135e/868077ecb644c58df0c52c60cf50ce9c/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://harnesstax.github.io/\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "e5f475fe135e/17846366d7768d6511ae5085f7490f97/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2512.24601\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "1ff715eaf9a1/4b95fc0435ace5f0694d116c0a05e1af/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.anthropic.com/engineering/harness-design-long-running-apps\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "1ff715eaf9a1/785d65e7e6bbae477ad3694804c8b020/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2610.00917\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "1ff715eaf9a1/1390b14627dc70d3e356c8cf7e9f3153/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2609.20804\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "a230292f09cc/47ce9f1c22e1beea567f1f069075061f/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "a230292f09cc/200eea8e2178ffbec62916e5cd6c9610/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://mariozechner.at/posts/2025-11-30-pi-coding-agent/\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://www.theregister.com/ai-and-ml/2026/10/02/pi-coding-agent-pulls-a-180-and-adds-mcp-support/5300678\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  }
+}

@@ -1,0 +1,573 @@
+{
+  "d5d3dc3f295f/f4c109902249d626305a8dde6249960e/4": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/agency-with-ai/materials\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "d5d3dc3f295f/bcb75f18211452556b96005c2a1e8f92/1": {
+    "tokens": {
+      "⟦1⟧": "<em>",
+      "⟦/1⟧": "</em>"
+    },
+    "attribute": false
+  },
+  "9b03740cbef2/c8c875b42e20/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.softwarepreservation.org/projects/FORTRAN/paper/BackusEtAl-FortranAutomaticCodingSystem-1957.pdf\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "9b03740cbef2/0cc4860ec2228a9baa889848ffe50c03/1": {
+    "tokens": {
+      "⟦1⟧": "<s style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</s>",
+      "⟦2⟧": "<span style=\"color: #b14152;\">",
+      "⟦/2⟧": "</span>",
+      "⟦3⟧": "<s style=\"color: rgb(136, 136, 136);\">",
+      "⟦/3⟧": "</s>",
+      "⟦4⟧": "<span style=\"color: #b14152;\">",
+      "⟦/4⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "9b03740cbef2/90bf40cf03ccdbd8ad40a89f35f8736d/1": {
+    "tokens": {
+      "⟦1⟧": "<s style=\"color: rgb(136, 136, 136);\">",
+      "⟦/1⟧": "</s>",
+      "⟦2⟧": "<span style=\"color: #b14152;\">",
+      "⟦/2⟧": "</span>",
+      "⟦3⟧": "<s style=\"color: rgb(136, 136, 136);\">",
+      "⟦/3⟧": "</s>",
+      "⟦4⟧": "<span style=\"color: #b14152;\">",
+      "⟦/4⟧": "</span>",
+      "⟦5⟧": "<s style=\"color: rgb(136, 136, 136);\">",
+      "⟦/5⟧": "</s>",
+      "⟦6⟧": "<span style=\"color: #b14152;\">",
+      "⟦/6⟧": "</span>",
+      "⟦7⟧": "<s style=\"color: rgb(136, 136, 136);\">",
+      "⟦/7⟧": "</s>",
+      "⟦8⟧": "<span style=\"color: #b14152;\">",
+      "⟦/8⟧": "</span>",
+      "⟦9⟧": "<s style=\"color: rgb(136, 136, 136);\">",
+      "⟦/9⟧": "</s>",
+      "⟦10⟧": "<span style=\"color: #b14152;\">",
+      "⟦/10⟧": "</span>",
+      "⟦11⟧": "<s style=\"color: rgb(136, 136, 136);\">",
+      "⟦/11⟧": "</s>",
+      "⟦12⟧": "<span style=\"color: #b14152;\">",
+      "⟦/12⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "096550cf31aa/0aad6a0a7ca664ce7da22ccd8ba6358e/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.softwarepreservation.org/projects/FORTRAN/paper/BackusEtAl-FortranAutomaticCodingSystem-1957.pdf\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "46fdf29288f0/5c430b903be69a69c49b6a25cc53776a/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "46fdf29288f0/8f85106595309bf0b29babeb84378e90/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "46fdf29288f0/2f5764bcaf9885fb1e95a0ad4b38787b/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "46fdf29288f0/e72305ff9412a861517b53289ed18c8f/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "46fdf29288f0/81041605f92e590eb0e9a01f58dcb563/1": {
+    "tokens": {
+      "⟦1⟧": "<code>fmov d3, #0.5</code>",
+      "⟦2⟧": "<br>",
+      "⟦3⟧": "<code>fmul d1, d1, d3</code>"
+    },
+    "attribute": false
+  },
+  "46fdf29288f0/77237507d5e748e669ab9cab8d3067e4/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "46fdf29288f0/8e076acb6b08e0a7ac82d8b772dbea03/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "46fdf29288f0/dcf5a5af96a1083b407f2a61d61a3c54/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "46fdf29288f0/eb0e0109bf8c529efe13d3bb77747dc6/1": {
+    "tokens": {
+      "⟦1⟧": "\\(Ax^2+Bx+C=0\\)"
+    },
+    "attribute": false
+  },
+  "46fdf29288f0/992d2f0de3f1a795620539b2bcae9f0c/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.softwarepreservation.org/projects/FORTRAN/paper/BackusEtAl-FortranAutomaticCodingSystem-1957.pdf\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "9c6de68fc748/cecc4e62ebb89fe42ff74068640c811c/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1145/609784.609818\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "7dee31087fbd/e67f22b28b3df7539bc2298056822a29/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://archive.org/details/philosophicaless00lapluoft\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "5424b27076ce/494110987a6ed6a0fb1d888909bd9856/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.softwarepreservation.org/projects/FORTRAN/paper/BackusEtAl-FortranAutomaticCodingSystem-1957.pdf\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "c6085057315b/bc1271f05934635c0fdd16fecec47420/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "c6085057315b/3e27a7211ba45155a4b04165a4f96958/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://xavierleroy.org/publi/compcert-CACM.pdf\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://doi.org/10.1007/BFb0054170\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "843938cbb365/0d6bc31d317494b3ac8781533b7c5904/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://numpy.org/doc/stable/reference/routines.linalg.html\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://www.netlib.org/lapack/\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "6b1752176a77/20a5fff2d646535876ecd874214d459a/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "4f36113bf96f/def23089f51bcec248bcaadca7910912/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>",
+      "⟦2⟧": "<code>random.seed()</code>"
+    },
+    "attribute": false
+  },
+  "4f36113bf96f/2dd1dd65e04d03e9bfcfc5ca49369f07/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://docs.python.org/3/reference/datamodel.html#object.__hash__\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "037c4fe41758/54b294bbc4d78e74fda2d0a2a2a2bdff/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "037c4fe41758/efd3b6cd3373d3637d066bd83175352c/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "037c4fe41758/efd3b6cd3373d3637d066bd83175352c/2": {
+    "tokens": {
+      "⟦1⟧": "<br>"
+    },
+    "attribute": false
+  },
+  "037c4fe41758/0ebd57838e412047a590288eb52b65eb/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://docs.python.org/3/tutorial/floatingpoint.html\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "cac694fcb239/d84f5362caf23fb14a2c88f58439197b/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2506.09501\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "cac694fcb239/ce7fa663c857a52762e738e938c4d672/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "c7ef551c3049/ecd026a112bad3433375bacd13aba9df/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "c7ef551c3049/b86c9b1c5970ae1cd7191dd395b1eeb5/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "c7ef551c3049/c71bc6ca97169cb18121c281564a4708/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "c7ef551c3049/5a038687e6cffc333cc38120d880fd46/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "c7ef551c3049/ab5428a7518d586c5a36717b27d4ae8b/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "c7ef551c3049/503693cfdc216c8e7620852307eee512/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "c7ef551c3049/73e3526c2993670d5ccf3fb8c17ec8e1/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.softwarepreservation.org/projects/FORTRAN/paper/BackusEtAl-FortranAutomaticCodingSystem-1957.pdf\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://docs.python.org/3/tutorial/floatingpoint.html\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>",
+      "⟦3⟧": "<a href=\"https://web.archive.org/web/20060209005434/http://www.byte.com/art/9503/sec13/art1.htm\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/3⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "084f88ac73eb/cc7e5037a3c3dfa8f9b2c19d6237ebdc/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1145/355604.361591\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "084f88ac73eb/3c096cc53c04f91d6ee4f146f3866466/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "084f88ac73eb/7b492f434f49ce4adc092dd6c786b9d1/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "084f88ac73eb/64fcf498eb51bedbb05d07c2a0407b3d/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "084f88ac73eb/c4ad53dc8307e5e443438c53922d965b/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "084f88ac73eb/265c21bc77460e9187c2bf59ca4e2450/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "a329d49e2103/663099a4c1e6/1": {
+    "tokens": {
+      "⟦1⟧": "<em>",
+      "⟦/1⟧": "</em>"
+    },
+    "attribute": false
+  },
+  "a329d49e2103/d7f1f6166cee/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"http://www-formal.stanford.edu/jmc/mcc59.pdf\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "a329d49e2103/35ea9d2feed1/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>",
+      "⟦2⟧": "<strong>",
+      "⟦/2⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "a329d49e2103/11d7746e9b0e/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.cs.utexas.edu/~EWD/ewd06xx/EWD667.PDF\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "a329d49e2103/8789446b1063/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "a329d49e2103/e784f000da8c/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "85eb3f36be6e/f9774f3aa43835f55a4d3a3c2ff6d2ba/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://martinfowler.com/articles/2025-nature-abstraction.html\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "f396ce8b82cc/5638682c2dd81b4591c66702734402b1/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2607.25398\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "ef55ff31575b/98d2164f7f99dab58a0389c0e0d4850f/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2607.25398\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "2962b8bf9d0c/be0b61f06827/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://code.claude.com/docs/en/features-overview\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "8ece1e051778/1632328a8e8fc738c88e3f89a3975b95/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2510.20270\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "a5a9c4afb385/24c83ae5eeacd151a5f5e1fec3138a9e/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1016/0304-405X(76)90026-X\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "cb6bfebabee9/95fca3f3d965/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1016/0304-405X(76)90026-X\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "ffecaa7e5635/fe0d4147c52e54fdd3173e9025c97631/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://jessitron.com/2026/08/30/who-are-we-now/\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://en.wikipedia.org/wiki/The_Unaccountability_Machine\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "c86e5cc2805a/38950be6e2a70290f089687b83bfa607/1": {
+    "tokens": {
+      "⟦1⟧": "<br>",
+      "⟦2⟧": "<span style=\"color: rgb(136, 136, 136); font-size: 70%;\">",
+      "⟦/2⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "c86e5cc2805a/38950be6e2a70290f089687b83bfa607/2": {
+    "tokens": {
+      "⟦1⟧": "<br>",
+      "⟦2⟧": "<span style=\"color: rgb(136, 136, 136); font-size: 70%;\">",
+      "⟦/2⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "c86e5cc2805a/38950be6e2a70290f089687b83bfa607/3": {
+    "tokens": {
+      "⟦1⟧": "<br>",
+      "⟦2⟧": "<span style=\"color: rgb(136, 136, 136); font-size: 70%;\">",
+      "⟦/2⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "41fba8c00c07/187678f04c556d952c0d50fa06ec5693/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://missing.csail.mit.edu/\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "18a311fe7ff1/57e494f6eaa492db33279df7486db928/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://missing.csail.mit.edu/2019/\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://missing.csail.mit.edu/\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "162ec0f8ea48/195edcc4d73b050828a84511e99862b7/1": {
+    "tokens": {
+      "⟦1⟧": "<em>",
+      "⟦2⟧": "<strong>",
+      "⟦/2⟧": "</strong>",
+      "⟦/1⟧": "</em>"
+    },
+    "attribute": false
+  },
+  "162ec0f8ea48/c961230392b197c82e85991ac0c8da95/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "162ec0f8ea48/ac57a3fa5737cdff291592b3056ba350/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>",
+      "⟦2⟧": "<strong>",
+      "⟦/2⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "906e5e79432c/b22874f030c42b27f609440dd8fe2348/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://drive.google.com/file/d/1pxx_ZI7O-Nwl7ZLNk5hI3WzAsTLwvNU7/view\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "467c41278639/a378a2449ebb313c849909aaea0d8fa5/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://drive.google.com/file/d/1pxx_ZI7O-Nwl7ZLNk5hI3WzAsTLwvNU7/view\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "41d5c11a5dde/b12f695695d2ef216c23e6a1efc565b3/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2604.20779\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "c49863610a20/2d9791dbc5dd/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://code.claude.com/docs/en/best-practices\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "bdfce2ace12c/c7e078f40171/1": {
+    "tokens": {
+      "⟦1⟧": "<em>",
+      "⟦2⟧": "<strong>",
+      "⟦/2⟧": "</strong>",
+      "⟦/1⟧": "</em>"
+    },
+    "attribute": false
+  },
+  "1198aad01c12/75913c803b8db76cfd36ef33c1227c2d/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "1198aad01c12/14da6796b43498226eb38d19d689337d/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/agency-with-ai/cli-survey/blob/main/summary.md\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "1198aad01c12/70597b7dc02c/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/agency-with-ai/cli-survey/blob/main/session.md\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  }
+}

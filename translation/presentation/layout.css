@@ -1,0 +1,88 @@
+/* Lecture 1 has several translated labels drawn over full-size captures. */
+.reveal .sl-block[data-block-id="4952569bde15"] {
+  width: 320px !important;
+}
+
+.reveal .sl-block[data-block-id="6006703bf8e5"] {
+  display: none;
+}
+
+.reveal .sl-block[data-block-id="60f29b302089"] {
+  width: 730px !important;
+}
+
+/* Use the blank area beside the charts for their captions. */
+.reveal .sl-block:is([data-block-id="e06feaba1258"], [data-block-id="9cad8f8be189"], [data-block-id="10ee7e253f2d"]) {
+  left: 15px !important;
+  width: 196px !important;
+}
+
+.reveal .sl-block:is([data-block-id="e06feaba1258"], [data-block-id="10ee7e253f2d"]) {
+  top: 328px !important;
+}
+
+.reveal .sl-block[data-block-id="9cad8f8be189"] {
+  top: 415px !important;
+}
+
+.reveal :is([data-block-id="e06feaba1258"], [data-block-id="9cad8f8be189"], [data-block-id="10ee7e253f2d"]) .sl-block-content {
+  font-size: 78%;
+}
+
+.reveal .sl-block[data-block-id="eb4c1cc20059"] {
+  width: 330px !important;
+}
+
+/* Balance the Chinese lines in blocks with short, isolated endings. */
+.reveal :is(
+  [data-block-id="f236942ae568"],
+  [data-block-id="9cad8f8be189"],
+  [data-block-id="10ee7e253f2d"],
+  [data-block-id="f70ce84b7b36"],
+  [data-block-id="c1cae31dc181"],
+  [data-block-id="c62d4da3cae9"],
+  [data-block-id="6534fc53ba0656cd815c4cd9c8b641fe"],
+  [data-block-id="ad95fda7f310e561f0a2926ce333904a"],
+  [data-block-id="ceea588195da"],
+  [data-block-id="866877a5175a"],
+  [data-block-id="37202455703966e2931d1858e89d6be9"],
+  [data-block-id="624744420eca5df52ac9d7b931b7e187"],
+  [data-block-id="009ceeffdf3ea87a59bec536c60f17cf"],
+  [data-block-id="19afc9e7f0ba"],
+  [data-block-id="25aac1f2e4a799bcf27ca55497e47ef1"],
+  [data-block-id="929e5d1146cc4f4b9bee98f85c22d704"],
+  [data-block-id="7352f2f66174a0344c768e2d4b659771"],
+  [data-block-id="15f22ba4609b"],
+  [data-block-id="0b384780a206"],
+  [data-block-id="ab79b17ceef0e79e30f676aae6b27719"],
+  [data-block-id="02d814cd45093e935b2d2484038bb156"],
+  [data-block-id="a36c0a9f36185ad30ddb1aa075af1938"],
+  [data-block-id="cc77ea9dc1bff7db0fb25be71c0a453a"],
+  [data-block-id="4b09a2b622b491fd8dca8940668abea4"],
+  [data-block-id="9a07ad6c3e9e953118512b085c62a65e"],
+  [data-block-id="2fb63b8ca784d17e492a9be2857163c0"],
+  [data-block-id="ee71e7559a53feca63d5585a202ea1c7"],
+  [data-block-id="a4e8601802e15a947b0bad654b589c02"],
+  [data-block-id="ec2670f4a536ee0c4072639500eaa39f"],
+  [data-block-id="de0c9944bb5c1d97f3b48106de9e804c"],
+  [data-block-id="7f79f814146bd0450a9e7dda6e7d53c8"],
+  [data-block-id="a670c02e2431cd414f80e021eeb94a8e"],
+  [data-block-id="56808a7400a34c22aa4afe9ccd8cd8ea"],
+  [data-block-id="25b7c580fb6fe37f6728f77a6c43fc60"],
+  [data-block-id="32566fc95d754fa2ae580c3d57ad4455"],
+  [data-block-id="45348dfe859e3931f1353bf51ddbeb5c"],
+  [data-block-id="3b46cec6d41c2f564c9934e248801464"],
+  [data-block-id="912a93f8428f42f5b62fbdce64db69fc"],
+  [data-block-id="f37ef4ce3332e48864ff9fb09facf904"],
+  [data-block-id="bf77207010e7488d80be7469d7d0e614"],
+  [data-block-id="e347b0637e5a1ab1064cef7cd90ebc34"],
+  [data-block-id="22d5b96c897e418a364529736e42f0ce"],
+  [data-block-id="4fcbde0cb867589c6cb75a68df8f4ea9"],
+  [data-block-id="5ceaadad656bbb0d440c73304679be51"],
+  [data-block-id="d66457eb8cd1afe39870cdc8f1368c35"],
+  [data-block-id="ebb60aa2e4741720a90cda0efe8dcb73"],
+  [data-block-id="dff2f535f878ab351e841022cc38799b"],
+  [data-block-id="67ce5eefa3aede8dffd709a80f4f3b93"]
+) :is(p, li, h2, h3) {
+  text-wrap: balance;
+}

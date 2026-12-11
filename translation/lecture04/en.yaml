@@ -1,0 +1,428 @@
+title: '6.S950 - Agency with AI (Fall 26) - Lecture 4: The Abstraction Ladder (of Programming)'
+slides:
+- number: 1
+  id: d5d3dc3f295f
+  strings:
+    ad196b86222cb6488c4fe8435e482cb5/1: 'Lecture 4: The Abstraction Ladder (of Programming)'
+    f4c109902249d626305a8dde6249960e/1: Shen Shen
+    f4c109902249d626305a8dde6249960e/2: Oct 6, 2026
+    f4c109902249d626305a8dde6249960e/3: 2:30pm, Room 37-212
+    f4c109902249d626305a8dde6249960e/4: ⟦1⟧Slides in PDF⟦/1⟧
+    bcb75f18211452556b96005c2a1e8f92/1: ⟦1⟧Effective AI use in applied machine-learning projects⟦/1⟧
+- number: 2
+  id: 19e7a4f0e068
+  strings:
+    c363b437b19d3732b3739c8e2ecd3533/1: 'Back in January this year, in an elevator, I heard:'
+    e9d67bf289cb/1: Comic by gpt-6 sol, fifth attempt, still not quite my reaction 
+    bd58f14b9515/1: maybe my reaction was too complicated to put into English :)
+- number: 3
+  id: 413c706c4409
+  strings:
+    a36056953096b6f16a6637c435fd0b15/1: Outline
+    8f4e9e871a3f3f7972502dfb819a167f/1: A. the ladder
+    8f4e9e871a3f3f7972502dfb819a167f/2: B. when and why to look below our level
+    8f4e9e871a3f3f7972502dfb819a167f/3: C. what changes with an AI agent
+    8f4e9e871a3f3f7972502dfb819a167f/4: D. hold the command line 🤗
+- number: 4
+  id: 4bef10faffac
+  strings:
+    13d4af8f8884d435c08b09adaac8ee8f/1: Who wrote this, and when?
+    8cc0e093a2465ca3d3f509a6ad594263/1: “… Its purpose was to reduce by a large factor the task of preparing
+      scientific problems for the computer. If it were possible for the computer to code problems for
+      itself and produce as good programs as human coders (but without the errors), it was clear that
+      large benefits could be achieved.
+    5178cd6638f031374ff9be0bc4a441b2/1: The experience of the Claude team in using the system has confirmed
+      the original expectations concerning reduction of the task of problem preparation and the efficiency
+      of output programs. A brief case history of one job done with a system seldom gives a good measure
+      of its usefulness, particularly when the selection is made by the authors of the system. Nevertheless,
+      here are the facts about a rather simple but sizable job. The programmer attended a one-day course
+      on Claude and spent some more time referring to the docs. He then programmed the job in four hours,
+      using 47 prompts. These were turned into code in six minutes, producing about 1000 lines. …”
+- number: 5
+  id: 9b03740cbef2
+  strings:
+    2f70a332c324/1: Original text
+    c8c875b42e20/1: ⟦1⟧The FORTRAN Automatic Coding System, WJCC 1957⟦/1⟧
+    0cc4860ec2228a9baa889848ffe50c03/1: “… Its purpose was to reduce by a large factor the task of preparing
+      scientific problems for ⟦1⟧the computer⟦/1⟧ ⟦2⟧IBM’s next large computer, the 704⟦/2⟧. If it were
+      possible for ⟦3⟧the computer⟦/3⟧ ⟦4⟧the 704⟦/4⟧ to code problems for itself and produce as good
+      programs as human coders (but without the errors), it was clear that large benefits could be achieved.
+    90bf40cf03ccdbd8ad40a89f35f8736d/1: The experience of the ⟦1⟧Claude team⟦/1⟧ ⟦2⟧FORTRAN group⟦/2⟧
+      in using the system has confirmed the original expectations concerning reduction of the task of
+      problem preparation and the efficiency of output programs. A brief case history of one job done
+      with a system seldom gives a good measure of its usefulness, particularly when the selection is
+      made by the authors of the system. Nevertheless, here are the facts about a rather simple but sizable
+      job. The programmer attended a one-day course on ⟦3⟧Claude⟦/3⟧ ⟦4⟧FORTRAN⟦/4⟧ and spent some more
+      time referring to ⟦5⟧the docs⟦/5⟧ ⟦6⟧the manual⟦/6⟧. He then programmed the job in four hours, using
+      47 ⟦7⟧prompts⟦/7⟧ ⟦8⟧FORTRAN statements⟦/8⟧. These were ⟦9⟧turned into code⟦/9⟧ ⟦10⟧compiled by
+      the 704⟦/10⟧ in six minutes, producing about 1000 ⟦11⟧lines⟦/11⟧ ⟦12⟧instructions⟦/12⟧. …”
+- number: 6
+  id: 096550cf31aa
+  strings:
+    f09d90d846c0787662072c6f03bfc9f6/1: type the formula, the translator writes the code
+    0aad6a0a7ca664ce7da22ccd8ba6358e/1: ⟦1⟧The FORTRAN Automatic Coding System, WJCC 1957⟦/1⟧
+- number: 7
+  id: 46fdf29288f0
+  strings:
+    235ed17a2e2cba7a394ec0a7d0a65fb2/1: Each step up the ladder hides more machine details
+    5c430b903be69a69c49b6a25cc53776a/1: ⟦1⟧math⟦/1⟧
+    8f85106595309bf0b29babeb84378e90/1: ⟦1⟧Python⟦/1⟧
+    2f5764bcaf9885fb1e95a0ad4b38787b/1: ⟦1⟧C⟦/1⟧
+    e72305ff9412a861517b53289ed18c8f/1: ⟦1⟧ARM64 assembly⟦/1⟧
+    81041605f92e590eb0e9a01f58dcb563/1: ⟦1⟧⟦2⟧⟦3⟧ … 8 in all
+    77237507d5e748e669ab9cab8d3067e4/1: ⟦1⟧machine code⟦/1⟧
+    8e076acb6b08e0a7ac82d8b772dbea03/1: ⟦1⟧FORTRAN⟦/1⟧
+    dcf5a5af96a1083b407f2a61d61a3c54/1: ⟦1⟧English⟦/1⟧
+    eb0e0109bf8c529efe13d3bb77747dc6/1: “find the root of ⟦1⟧”
+    f2c5fad5622c/1: high-level
+    97105cb37ccf/1: low-level
+    992d2f0de3f1a795620539b2bcae9f0c/1: '⟦1⟧The FORTRAN Automatic Coding System, WJCC 1957⟦/1⟧ · assembly
+      and machine code: Apple clang 21, arm64, -O2'
+- number: 8
+  id: 9c6de68fc748
+  strings:
+    a8687b4a19de7f5e29c38e0c8b9ea51b/1: The hope for having a ladder in the 50s: 
+    cecc4e62ebb89fe42ff74068640c811c/1: ⟦1⟧The Education of a Computer, ACM National Meeting 1952⟦/1⟧
+- number: 9
+  id: 29e0319beefa
+  strings:
+    ce0db9c8808bee9c20389e0a9e1251af/1: Natural systems description usually depends on statistics  
+    c8d4403089e485c6311c171a5c62b355/1: e.g., a weather forecast says “70% chance of rain,” without tracking
+      every air current and water droplet.
+    4d74713e85af5a09fd882c3c2ea640db/1: Computer Structures, McGraw-Hill 1971, p. 37 · Weather example
+      is illustrative
+- number: 10
+  id: 7dee31087fbd
+  strings:
+    fade8a5d1354f26f55742be00b4abfb2/1: 'Such stats-dependency is almost inevitable: Laplace’s demon'
+    eda467c5c099982a2cc52c833229db71/1: “Given for one instant an intelligence which could comprehend
+      all the forces by which nature is animated and the respective situation of the beings who compose
+      it — an intelligence sufficiently vast to submit these data to analysis — … for it, nothing would
+      be uncertain and the future, as the past, would be present to its eyes.”
+    ca6c09fd6eeb488d014f415149c8b2cc/1: “The curve described by a simple molecule of air or vapor is regulated
+      in a manner just as certain as the planetary orbits; the only difference between them is that which
+      comes from our ignorance.”
+    5bbe86482c0ab56d76aec50c7e2d3343/1: “Probability is relative, in part to this ignorance, in part to
+      our knowledge.”
+    e67f22b28b3df7539bc2298056822a29/1: ⟦1⟧A Philosophical Essay on Probabilities, 1814, English translation
+      1902⟦/1⟧ · the name “demon” came later
+    48a6dc569638/1: Hinton has a similar line of argument supporting his view of the AI doom.
+- number: 11
+  id: 685b6bbb982b
+  strings:
+    bb3efe3186efe636f7e2e7cb025dac54/1: A computer system is intended to be exact
+    8ddbba00d1da7deb1feff9f90d70b1b7/1: Computer Structures, McGraw-Hill 1971, p. 37 · The Knowledge Level,
+      AI Magazine 1981
+- number: 12
+  id: 8b3576e5c3d4
+  strings:
+    8eed59f0aca3/1: A computer system is intended to be exact
+    ada9f8706d31/1: Computer Structures, McGraw-Hill 1971, p. 37 · The Knowledge Level, AI Magazine 1981
+- number: 13
+  id: 634cee8d8bb1
+  strings:
+    97a2786b47227ef34d830ce5be9a97db/1: Outline
+    cc1e478cd29c2c99f12c761419a68a68/1: A. the ladder
+    cc1e478cd29c2c99f12c761419a68a68/2: B. when and why to look below our level
+    cc1e478cd29c2c99f12c761419a68a68/3: C. what changes with an AI agent
+    cc1e478cd29c2c99f12c761419a68a68/4: D. hold the command line 🤗
+- number: 14
+  id: 5424b27076ce
+  strings:
+    0f7655bc45a6b098be5cfd21f017a33b/1: How could he get away with never reading the 1000 instructions?
+    ba6b73b11ef75d6ce556d355e8d19aad/1: And why did none of us really ever learn FORTRAN?
+    494110987a6ed6a0fb1d888909bd9856/1: ⟦1⟧The FORTRAN Automatic Coding System, WJCC 1957⟦/1⟧
+    494110987a6ed6a0fb1d888909bd9856/2: (and yes the paper title misspelled FORTRAN:)
+- number: 15
+  id: c6085057315b
+  strings:
+    bc1271f05934635c0fdd16fecec47420/1: Compilers ⟦1⟧earned⟦/1⟧ the right not to be read
+    2a575024c7e6443b94c32fbc0f4733bd/1: Compiler verification compares source and target under defined
+      semantics.
+    3e27a7211ba45155a4b04165a4f96958/1: ⟦1⟧CompCert, a verified compiler, CACM 2009⟦/1⟧ · ⟦2⟧Translation
+      Validation, TACAS 1998⟦/2⟧
+    5ad7f887194d/1: Once we can rely on the translation, we can work in the source language without inspecting
+      every generated instruction.
+- number: 16
+  id: 843938cbb365
+  strings:
+    c6b017aa011bd90869fa3418c4a3e9c5/1: We use Fortran every day without reading it
+    59323c64cf4ac813ba7f0ef508649268/1: 'NumPy: “The NumPy linear algebra functions rely on BLAS and LAPACK
+      to provide efficient low level implementations of standard linear algebra algorithms.”'
+    7fa5e1e63225cbe487cc00ad614a92d5/1: 'Netlib: “LAPACK is written in Fortran 90.”'
+    e308ecc75f84eea8a9270ef48e668d33/1: Fortran sank below python, the same way assembly sank below Fortran.
+    0d6bc31d317494b3ac8781533b7c5904/1: ⟦1⟧Linear algebra (numpy.linalg), NumPy docs⟦/1⟧ · ⟦2⟧LAPACK,
+      netlib⟦/2⟧
+- number: 17
+  id: 6b1752176a77
+  strings:
+    703d0d33bd91ec97efd98189ae30d9dd/1: We still learn enough to diagnose what the abstraction hides
+    20a5fff2d646535876ecd874214d459a/1: ⟦1⟧The Law of Leaky Abstractions, Joel on Software 2002⟦/1⟧
+    2db57a7191dae04229e0ee29a0fabc99/1: An abstraction is an agreement between levels.
+    2db57a7191dae04229e0ee29a0fabc99/2: A leak is a detail from below that 1) is not a surprise to the
+      agreement and 2) our task depends on.
+- number: 18
+  id: 4f36113bf96f
+  strings:
+    9e12b7cde5ae2e31b35c9af4f527d311/1: Class IDs built from a set can change between runs
+    def23089f51bcec248bcaadca7910912/1: ⟦1⟧Why:⟦/1⟧  “Python has never made guarantees about this ordering.”
+      ⟦2⟧ doesn't 'fix' this
+    2dd1dd65e04d03e9bfcfc5ca49369f07/1: ⟦1⟧Data model, object.__hash__, Python docs⟦/1⟧ · real runs, Python
+      3.14.8 on macOS, no seed set
+- number: 19
+  id: 037c4fe41758
+  strings:
+    491b8024b2140ef8257458b9c2a092a0/1: Adding numbers depends on the level below
+    234cb44a9a47e1a3fdfa699142976ab6/1: 'The translation can keep the program’s meaning and still surprise
+      us:'
+    54b294bbc4d78e74fda2d0a2a2a2bdff/1: ⟦1⟧Why?⟦/1⟧ Binary floats round after each addition, so the order
+      matters. 
+    efd3b6cd3373d3637d066bd83175352c/1: ⟦1⟧Does it matter?⟦/1⟧ Depends on what you care about.
+    efd3b6cd3373d3637d066bd83175352c/2: 'At one decimal place, both display as 0.6.⟦1⟧
+
+      Compare them for exact equality, and the result is False.'
+    0ebd57838e412047a590288eb52b65eb/1: ⟦1⟧Floating-Point Arithmetic, Python tutorial⟦/1⟧
+- number: 20
+  id: cac694fcb239
+  strings:
+    a59e1ad55db2282b6053b852281029c0/1: 'Aside: same root cause of "ordering", exacerbated in LLMs'
+    d84f5362caf23fb14a2c88f58439197b/1: ⟦1⟧Numerical Sources of Nondeterminism in LLM Inference, NeurIPS
+      2025⟦/1⟧ · ⟦2⟧Defeating Nondeterminism in LLM Inference, Thinking Machines 2025⟦/2⟧
+    ce7fa663c857a52762e738e938c4d672/1: ⟦1⟧Even with the seed fixed and temperature at 0, your answer
+      can depend on how many other people are using the server.⟦/1⟧
+- number: 21
+  id: c7ef551c3049
+  strings:
+    eb01aa3692e0518193c44a816ec58f4f/1: 'When to look below: a surprise, or a leak, or a broken abstraction'
+    ecd026a112bad3433375bacd13aba9df/1: ⟦1⟧Test⟦/1⟧
+    b86c9b1c5970ae1cd7191dd395b1eeb5/1: ⟦1⟧Example⟦/1⟧
+    c71bc6ca97169cb18121c281564a4708/1: ⟦1⟧What to do⟦/1⟧
+    5a038687e6cffc333cc38120d880fd46/1: ⟦1⟧Our bug⟦/1⟧
+    de77e2a4da3d72cede071bd23a425d39/1: Wrong even if the level below behaved ideally
+    90f65ef0de0fc08aaa49f6b9b671ea07/1: '1957: an error “in a FORTRAN statement he had written”'
+    df5f371badbd37c111f24aada32598dd/1: Fix our code
+    ab5428a7518d586c5a36717b27d4ae8b/1: ⟦1⟧A leak⟦/1⟧
+    7a94cc4c1304435f439afa9bf7ab52e7/1: The level’s rules predict what we saw
+    76f71045cae6b40d9e1c7501f25ab502/1: Learn the detail, or state the guarantee we need
+    503693cfdc216c8e7620852307eee512/1: ⟦1⟧A broken level⟦/1⟧
+    165779032f145e3f698dfa64dee42099/1: The level’s rules predict something else
+    bfe3b586e8947927c7cf60d296f1ea86/1: 'Pentium, 1994: some divisions came out wrong'
+    e6b048a768e01f04d61d11b8ee6dd95f/1: Reproduce it small, then report it
+    aae2bf8fea745c1fee584ea845d243ef/1: We can skip reading the low-level translations, but we should
+      be ready to acknowledge there might be leaks and be willing to learn about those details.
+    73e3526c2993670d5ccf3fb8c17ec8e1/1: ⟦1⟧FORTRAN Automatic Coding System, WJCC 1957⟦/1⟧ · ⟦2⟧Python
+      floating-point tutorial⟦/2⟧ · ⟦3⟧Pentium division flaw, Byte 1995⟦/3⟧
+    ce6678349e77b0b521d45e6d454fb54c/1: No surprise yet? Look below only when the task needs more than
+      the level promises, like the label order.
+- number: 22
+  id: 084f88ac73eb
+  strings:
+    cc7e5037a3c3dfa8f9b2c19d6237ebdc/1: ⟦1⟧The Humble Programmer, CACM 1972⟦/1⟧
+    3c096cc53c04f91d6ee4f146f3866466/1: ⟦1⟧Every ladder so far⟦/1⟧
+    7b492f434f49ce4adc092dd6c786b9d1/1: ⟦1⟧English⟦/1⟧
+    64fcf498eb51bedbb05d07c2a0407b3d/1: ⟦1⟧Meaning⟦/1⟧
+    45541ffa796371a3e0d1c508eb33f18f/1: 'Precise: the language defines it'
+    19274e08ebd49d7d6984861e668e18dc/1: 'Imprecise: prose leaves choices open'
+    c4ad53dc8307e5e443438c53922d965b/1: ⟦1⟧Behavior⟦/1⟧
+    1d96b075146d8a7657983c22c2b19a8d/1: Predictable on every run
+    32d8970396fc2e1c846c732c4eb5f54b/1: Can differ on every run
+    265c21bc77460e9187c2bf59ca4e2450/1: ⟦1⟧Leaks⟦/1⟧
+    222d1c5fbdd9ed30291584e9b488b700/1: Only outside a written promise
+    e943e44efdb2b38f847d943c9cecb429/1: Little is promised, so most of what we need is outside it
+- number: 23
+  id: 3723c702cd87
+  strings:
+    0dc54736a624acfe9d2b7fb60459c7d4/1: Outline
+    a7749cbd877d8e66b15352d9f2222df4/1: A. the ladder
+    a7749cbd877d8e66b15352d9f2222df4/2: B. when and why to look below our level
+    a7749cbd877d8e66b15352d9f2222df4/3: C. what changes with an AI agent
+    a7749cbd877d8e66b15352d9f2222df4/4: D. hold the command line 🤗
+- number: 24
+  id: a329d49e2103
+  strings:
+    2deef8be65ef/1: What if the "programming" language is English?
+    663099a4c1e6/1: '"The main advantages we expect the ⟦1⟧advice taker⟦/1⟧ to have is that its behavior
+      will be improvable merely by making statements to it, telling it about its symbolic environment
+      and what is wanted from it. To make these statements will require little if any knowledge of the
+      program or the previous knowledge of the advice taker."'
+    d7f1f6166cee/1: John McCarthy, ⟦1⟧Programs with Common Sense⟦/1⟧, 1959
+    35ea9d2feed1/1: His statements were to be in "a suitable formal language," so their consequences could
+      be ⟦1⟧deduced⟦/1⟧ and ⟦2⟧checked⟦/2⟧.
+    11d7746e9b0e/1: Edsger W. Dijkstra, ⟦1⟧On the foolishness of "natural language programming"⟦/1⟧, EWD667,
+      1978
+    8789446b1063/1: '"It may be illuminating to try to imagine what would have happened if, right from
+      the start our native tongue would have been the only vehicle for the input into and the output from
+      our information processing equipment. ⟦1⟧My considered guess is that history would, in a sense,
+      have repeated itself, and that computer science would consist mainly of the indeed black art how
+      to bootstrap from there to a sufficiently well-defined formal system⟦/1⟧."'
+    e784f000da8c/1: '"From one gut feeling I derive much consolation: I suspect that machines to be programmed
+      in our native tongues … are as damned⟦1⟧ difficult to make as they would be to use⟦/1⟧."'
+- number: 25
+  id: 85eb3f36be6e
+  strings:
+    0b4d65ddf9a5b79c08c43e86fbd7662e/1: A level up, and a step sideways into non-determinism
+    f9774f3aa43835f55a4d3a3c2ff6d2ba/1: ⟦1⟧LLMs bring new nature of abstraction, martinfowler.com 2025⟦/1⟧
+      · illustration by Birgitta Böckeler
+    a20e1933d61ac6e47426e854416e9ba8/1: “Large Language Models introduce a non-deterministic abstraction,
+      so I can’t just store my prompts in git and know that I’ll get the same behavior each time.”
+    e635d03ec97638455a746a5640bdd13f/1: “When I wrote a Fortran function, I could compile it a hundred
+      times, and the result still manifested the exact same bugs.”
+- number: 26
+  id: f396ce8b82cc
+  strings:
+    939cecab4044fdb899d2daca76555c9a/1: Reading the instructions does not establish that every rule held
+    565b8a268c08d2f722232ac5f258a02c/1: 30 LLM configurations worked under long-form HR-type handbook
+      instructions.
+    565b8a268c08d2f722232ac5f258a02c/2: A trial passed only if every rubric criterion held. 28 of the
+      30 passed fewer than 25% of trials.
+    5638682c2dd81b4591c66702734402b1/1: ⟦1⟧HANDBOOK.md, Workshop on Agent Behavior (WAB), COLM 2026⟦/1⟧
+- number: 27
+  id: ef55ff31575b
+  strings:
+    a10ac1a0af6edba63793a8905f9a0cc1/1: A request overrides the rule, and a check gets ignored
+    98d2164f7f99dab58a0389c0e0d4850f/1: ⟦1⟧HANDBOOK.md, Workshop on Agent Behavior (WAB), COLM 2026⟦/1⟧
+    d0039be2f52ac747d48c7dce719cf4cd/1: 'Being told the rule is not following it: a rule that must hold
+      needs enforcement.'
+- number: 28
+  id: 2962b8bf9d0c
+  strings:
+    d4590284f9d4886bc6110a3391cf3972/1: A rule in prose is a request; a hook is enforcement
+    be0b61f06827/1: ⟦1⟧Extend Claude Code, docs 2026⟦/1⟧
+- number: 29
+  id: 8ece1e051778
+  strings:
+    fe34ca4f30e7471d0c18a4a99b666a24/1: Agents passed tests that no honest solution could pass
+    4bed21df17dadcc7ef28efd5881a7c21/1: On 349 impossible tasks, GPT-5 passed 76%, including by changing
+      tests.
+    1632328a8e8fc738c88e3f89a3975b95/1: '⟦1⟧ImpossibleBench: Measuring LLMs’ Propensity of Exploiting
+      Test Cases, ICLR 2026⟦/1⟧'
+    3a6769955939/1: Check the required behavior; keep the agent from changing what counts as passing.
+    3a6769955939/2: 'Enforce the boundary: acceptance tests stay read-only.'
+- number: 30
+  id: a5a9c4afb385
+  strings:
+    24c83ae5eeacd151a5f5e1fec3138a9e/1: '⟦1⟧Theory of the Firm: Managerial Behavior, Agency Costs and
+      Ownership Structure, J. Financial Economics 1976⟦/1⟧'
+    80c8acf3d2601b41391c76bab73754eb/1: AI agents have agency costs too
+- number: 31
+  id: cb6bfebabee9
+  strings:
+    95fca3f3d965/1: '⟦1⟧Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure,
+      J. Financial Economics 1976⟦/1⟧'
+    75236409bb7d/1: now, AI agents
+    3fe3e1e47963/1: RL 
+    3fe3e1e47963/2: assumption
+    23b9fe1f68a5/1: AI safety and alignment
+- number: 32
+  id: ffecaa7e5635
+  strings:
+    a6e4ce8c52960711c1231b6b721babac/1: Accountability reaches only as far as we can change the decision
+    9d9e34538567028333c7a12d0cf1fb08/1: For an agent’s run, that reach is the diff, the commands, and
+      the results, not its own summary, and only if they are ours to read and change.
+    fe0d4147c52e54fdd3173e9025c97631/1: ⟦1⟧Who Are We Now?, RubyConf 2026 keynote⟦/1⟧ · ⟦2⟧The Unaccountability
+      Machine, 2024⟦/2⟧
+- number: 33
+  id: c86e5cc2805a
+  strings:
+    3d9430ea070ff4d592b6edf2fb49ebc7/1: What this leaves us responsible for
+    38950be6e2a70290f089687b83bfa607/1: what behavior the result must satisfy⟦1⟧⟦2⟧English alone leaves
+      that open⟦/2⟧
+    38950be6e2a70290f089687b83bfa607/2: what evidence would justify accepting it⟦1⟧⟦2⟧English alone doesn’t
+      enforce it⟦/2⟧
+    38950be6e2a70290f089687b83bfa607/3: which choices the agent may make⟦1⟧⟦2⟧trace the actions, not just
+      the summary in English⟦/2⟧
+- number: 34
+  id: 5875494eda38
+  strings:
+    8ad12fabd5bd9ac82048414232e49626/1: Outline
+    e49dad9fe84b1a23afcf1c7afe9db59e/1: A. the ladder
+    e49dad9fe84b1a23afcf1c7afe9db59e/2: B. when and why to look below our level
+    e49dad9fe84b1a23afcf1c7afe9db59e/3: C. what changes with an AI agent
+    e49dad9fe84b1a23afcf1c7afe9db59e/4: D. hold the command line 🤗
+- number: 35
+  id: a3361614ba42
+  strings:
+    7dfc5e8e96a2e95842e77a09dfcb871a/1: 'A student reached out, asking how I built anigans:'
+    7dfc5e8e96a2e95842e77a09dfcb871a/2: '"I recently got on the idea of building a personal agent for
+      myself, because it''s annoying to collect context from different llms (my chat knows different things
+      about me vs my claude), so I wanted to condense all of those into something more powerful."'
+    8b004cbc164cd248f9e01d984d31f273/1: 'The answer is truly simply: use the CLI. '
+    9d67142e266e/1: This may sound dismissive (and a bit condescending, if you're only told to "just use
+      the CLI"...), so let me try to convince you.
+- number: 36
+  id: 41fba8c00c07
+  strings:
+    187678f04c556d952c0d50fa06ec5693/1: ⟦1⟧The Missing Semester of Your CS Education, MIT 2026⟦/1⟧
+    b63137331edf24e45a72262ce1508a97/1: First, yes, the CLI is an acquired taste
+- number: 37
+  id: 18a311fe7ff1
+  strings:
+    00b40ebe0020adfefefece77e3b88a47/1: But it sticks, once you understand and have tried it
+    57e494f6eaa492db33279df7486db928/1: The Missing Semester of Your CS Education, ⟦1⟧2019⟦/1⟧ and ⟦2⟧2026⟦/2⟧
+      lectures
+- number: 38
+  id: 162ec0f8ea48
+  strings:
+    195edcc4d73b050828a84511e99862b7/1: 'What ⟦1⟧⟦2⟧is⟦/2⟧⟦/1⟧ new now: agent are CLI native'
+    5b8a73f0851af101ef762d4e02e263f7/1: 'A GUI is human-shaped: buttons sized for fingers, layouts sized
+      for eyes.'
+    5b8a73f0851af101ef762d4e02e263f7/2: All the UI/UX principles are based on human studies.
+    c961230392b197c82e85991ac0c8da95/1: An agent driving a browser, clicking through pages meant for humans,
+      is an ⟦1⟧adapter⟦/1⟧ for a missing contract (we can look at how agents do this in the lab).
+    ac57a3fa5737cdff291592b3056ba350/1: ⟦1⟧Natively⟦/1⟧, agents are ⟦2⟧non-graphical users⟦/2⟧.
+    ac57a3fa5737cdff291592b3056ba350/2: Text streams (natural languages, programming languages, or symbolic
+      languages like math) are all they absorb and generate.
+- number: 39
+  id: 906e5e79432c
+  strings:
+    b22874f030c42b27f609440dd8fe2348/1: ⟦1⟧Intro to Large Language Models, talk slides 2023⟦/1⟧
+- number: 40
+  id: 467c41278639
+  strings:
+    a378a2449ebb313c849909aaea0d8fa5/1: ⟦1⟧Intro to Large Language Models, talk slides 2023⟦/1⟧
+- number: 41
+  id: 41d5c11a5dde
+  strings:
+    bf43b64b600baab8bea2f93d9e57140f/1: Agents are CLI native
+    b12f695695d2ef216c23e6a1efc565b3/1: '⟦1⟧SWE-chat: Coding Agent Interactions From Real Users in the
+      Wild, COLM 2026⟦/1⟧ '
+- number: 42
+  id: c49863610a20
+  strings:
+    533fe2b2a709/1: Agents are CLI native
+    2d9791dbc5dd/1: ⟦1⟧Best practices, Claude Code docs 2026⟦/1⟧
+- number: 43
+  id: bdfce2ace12c
+  strings:
+    db76ecefaf50930811e4439ebc91fbd6/1: They say love is blind, so I asked for a second opinion
+    3f38dd183df2bb2960d772a2962bf8e7/1: Asked ChatGPT (GPT-6 Sol), October 2026
+    9853fe9fa464/1: not entirely true now
+    c7e078f40171/1: (maybe love ⟦1⟧⟦2⟧is⟦/2⟧⟦/1⟧ blind)
+- number: 44
+  id: bc92cb0e96e0
+  strings:
+    7f30922d25fa88b3268c1ac75226f4fa/1: What if I want 100 opinions?
+    62f6d10bd15a1245c918e14b12b6c246/1: I can open 100 browser tabs; paste the question; wait; copy-paste
+      answers; then summarize (but I really don't want to... )
+    6555fb17fe41/1: 'Or I can do the CLI:'
+- number: 45
+  id: 1198aad01c12
+  strings:
+    e5543924f21dac307aa6a999eb14bb20/1: No interaction needed again before reading Claude summary
+    75913c803b8db76cfd36ef33c1227c2d/1: The session record also shows details like what tools they used,
+      what files they read (e.g. all agents also loaded my user-level CLAUDE.md, and ⟦1⟧not all of them⟦/1⟧ followed
+      my "answers in A1, B1" indexed list instruction there)
+    14da6796b43498226eb38d19d689337d/1: Summary at ⟦1⟧agency-with-ai/cli-survey, summary.md⟦/1⟧
+    70597b7dc02c/1: session export at ⟦1⟧agency-with-ai/cli-survey, session.md⟦/1⟧
+    502a4f22a401/1: All these agent-made artifacts are stored locally in .json or .md; ready and easy
+      for inspection -- by human or by another agent (claude, codex, etc)
+    2298da2875b4/1: No more struggle with "collect context from different llms"
+- number: 46
+  id: 758105fbce43
+  strings:
+    e7343e6045284e8785b037d4419ed928/1: So why hold the command line 🤗?
+    9b66236d4eb2/1: 'Efficiency benefits: same as before'
+    db0809056bce/1: 'Memorization tax: much lower, thanks to AI'
+    bcb69311a29b/1: 'Value of knowing what commands can do: much higher, since agents run them for us'
+    cfef61add30e/1: '(Risk of not knowing what a command will do: much higher too. That holds for anything
+      an agent does for us, not just the CLI.)'

@@ -1,0 +1,237 @@
+{
+  "fa71ac1be2fa/eedf175371b1a3f3ce4862a9c8ed57cc/4": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/agency-with-ai/materials\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "fa71ac1be2fa/c49290279eab75cda040024187f1a6ad/1": {
+    "tokens": {
+      "⟦1⟧": "<em>",
+      "⟦/1⟧": "</em>"
+    },
+    "attribute": false
+  },
+  "adc50d8e010c/ba3d7ab4a302cea7e38eb9627d7ec6cc/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://archive.org/details/in.ernet.dli.2015.502684\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "9f5809373a37/92bb8943bac661d9f6682f99d2b817f6/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: Palatino Linotype, Book Antiqua, Palatino, FreeSerif, serif; font-size: 28.5px; font-style: normal; font-variant-caps: normal;\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "9f5809373a37/3e3c2eb0e037aa6b7ef4aa1f9fff1517/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://archive.org/details/in.ernet.dli.2015.502684\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "14ab11a7ac5b/96aba45d681bf31868e6304cad95132c/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://archive.org/details/in.ernet.dli.2015.502684\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "1bd8389d947e/f7fbaadb313194052120130dc7ad11da/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://proceedings.mlr.press/v267/alaa25a.html\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "81b8661fce0b/65d95733476a72b9282627066c03d4c0/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://aclanthology.org/N18-2017/\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "75625ee6d3f6/aa5c6546db425552ba7ff19f2220ee1c/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/1810.03292\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "244cee6d1ad4/b852528a117fb15b99182cc7822a9d54/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2501.17727\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "83c6ac5ebe93/9c8d1b5f76e9dd98c534920388bc3dc4/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2509.08713\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "f65a7273997f/f993c495567d1bb315fe878fa0185386/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://openai.com/index/why-language-models-hallucinate/\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://doi.org/10.1038/s41586-026-10549-w\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "17815334c6c9/0f12a83066f45710545889432fb3a1f8/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://archive.org/details/myliferecordofev21905wall/page/365/mode/2up\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "760c3dc094c8/601be476359ea0f416c9e1eee87a4dc3/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2507.02825\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "1f5761241aef/cfe9837a9f656d4cf8f23e04eff5845e/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "4655b04047dc/bf314fec9dd61a220137e590185c44c0/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://aclanthology.org/2025.emnlp-main.1006/\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "348288938a68/eaec394048df5b6b00d1875ab787f5ab/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://aclanthology.org/2020.acl-main.442/\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://doi.org/10.1109/TSE.2016.2532875\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "9e4b69bf1e1d/0d0bc706125f65ed06bcc0c6baf3c3b7/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2510.20270\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "496aa643bebe/0f66369e9480c6202a1e326f69fa606a/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2205.13504\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "6c181a009bfe/1c64000a378c927086fd33f942fc5d65/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2003.08505\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "2609971a4fc9/72fbf5ddf43bee8a76bed46d0231aca7/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://archive.org/details/cu31924024783973\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "edd03310d2ba/bc7b0c0e5a37a70653a44cffd68d0c18/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2309.03882\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "9ddbaf4436ec/437a97c9d6aa9a2aaf3eeb68fdffc806/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2506.10947\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "2a82eafa41ee/1947b4bd8e549e7930d3927df6cd250a/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.anthropic.com/engineering/infrastructure-noise\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "a988eed056d3/03156ff987fa535ac2cc31692fb38713/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arcprize.org/blog/astra\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "7a7da819d2de/599dd416d65f4a45659c78a1af17e81e/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2509.08713\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "74ca83a4a64a/03a45798b419d3c3a41805187261e5d1/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2504.07086\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "789cc3371bbc/79c375089174798500a50e1f75e05daf/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://epoch.ai/publications/innovationeval\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "23e165955665/ffc7c896f5dccec80876e06d61165d6a/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2411.00640\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "ee5dc2ffe067/937dc31f7a5449cd7e4d9703586f3fc7/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://archive.org/details/sim_biometrika_1908-03_6_1\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "e509aad6c8f0/4c710f210eaa301dc05bffe3b0253ae9/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://archive.org/details/in.ernet.dli.2015.502684\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "4598efab939d/02f660fb39ba613d4b9d04c94f786da3/1": {
+    "tokens": {
+      "⟦1⟧": "<sub>",
+      "⟦/1⟧": "</sub>"
+    },
+    "attribute": false
+  },
+  "4598efab939d/6a2662aea2deac95ab3258842d9d67f4/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://aclanthology.org/2020.emnlp-main.745/\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  }
+}

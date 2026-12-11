@@ -1,0 +1,790 @@
+{
+  "12d050a90741/efab235616c804c6e922e1ad06c4e268/4": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/agency-with-ai/materials\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "12d050a90741/126c639de82667f2bfa95e4126a8ac40/1": {
+    "tokens": {
+      "⟦1⟧": "<em>",
+      "⟦/1⟧": "</em>"
+    },
+    "attribute": false
+  },
+  "b7a71366992c/c4fc5c76f9ad4751a16ca1acfc732452/1": {
+    "tokens": {
+      "⟦1⟧": "\\(x\\)",
+      "⟦2⟧": "\\(z\\)"
+    },
+    "attribute": false
+  },
+  "b7a71366992c/c4fc5c76f9ad4751a16ca1acfc732452/2": {
+    "tokens": {
+      "⟦1⟧": "<em>",
+      "⟦2⟧": "<strong>",
+      "⟦/2⟧": "</strong>",
+      "⟦/1⟧": "</em>"
+    },
+    "attribute": false
+  },
+  "1646bd2f1527/4593a8951fd9/1": {
+    "tokens": {
+      "⟦1⟧": "\\(d_k\\)"
+    },
+    "attribute": false
+  },
+  "1646bd2f1527/01ac2a9d61a0/1": {
+    "tokens": {
+      "⟦1⟧": "\\((1, 2, 3, 4) \\approx (0.03, 0.09, 0.24, 0.64)\\)",
+      "⟦2⟧": "\\((10, 20, 30, 40) \\approx (0, 0, 0, 1)\\)"
+    },
+    "attribute": false
+  },
+  "ab274bd7a84e/10859ab9da28/2": {
+    "tokens": {
+      "⟦1⟧": "\\(a_{12}\\)",
+      "⟦2⟧": "\\(x_1\\)",
+      "⟦3⟧": "\\(x_2\\)",
+      "⟦4⟧": "\\(x_1\\)"
+    },
+    "attribute": false
+  },
+  "7c1c7f3a4e56/6e04d136f45a4a46a3ef330d2102d55b/1": {
+    "tokens": {
+      "⟦1⟧": "\\(M\\)"
+    },
+    "attribute": false
+  },
+  "7c1c7f3a4e56/1c817d410d6d47eeb390957d5b2ea6c4/1": {
+    "tokens": {
+      "⟦1⟧": "<br>",
+      "⟦2⟧": "\\(A\\)"
+    },
+    "attribute": false
+  },
+  "7c1c7f3a4e56/d2feb90b2d90490098bfb179ca7f6287/1": {
+    "tokens": {
+      "⟦1⟧": "\\(Z = AV\\)"
+    },
+    "attribute": false
+  },
+  "7c1c7f3a4e56/d2feb90b2d90490098bfb179ca7f6287/2": {
+    "tokens": {
+      "⟦1⟧": "\\(z_i\\)",
+      "⟦2⟧": "\\(v_1, \\dots, v_i\\)"
+    },
+    "attribute": false
+  },
+  "dc166b8d06a2/97ad0e6bb4984e7db5f062b2b0c0fbba/2": {
+    "tokens": {
+      "⟦1⟧": "\\(i\\)",
+      "⟦2⟧": "\\(i\\)"
+    },
+    "attribute": false
+  },
+  "dc166b8d06a2/b285aa75c5bb4556b686f278e464bf8b/1": {
+    "tokens": {
+      "⟦1⟧": "\\(t\\)",
+      "⟦2⟧": "\\(t \\times t\\)",
+      "⟦3⟧": "\\(T\\)",
+      "⟦4⟧": "\\(T^3\\)"
+    },
+    "attribute": false
+  },
+  "b50727904b8d/58bd674d5648483f928bfbe29c6c6e43/1": {
+    "tokens": {
+      "⟦1⟧": "\\(K\\)",
+      "⟦2⟧": "\\(V\\)"
+    },
+    "attribute": false
+  },
+  "b50727904b8d/2dd128454e444135a7cbcfa1b9ec96c6/1": {
+    "tokens": {
+      "⟦1⟧": "\\(i\\)",
+      "⟦2⟧": "\\(i+1\\)"
+    },
+    "attribute": false
+  },
+  "b50727904b8d/7274e4959a6146c6b6e78e50a6c32e46/1": {
+    "tokens": {
+      "⟦1⟧": "\\(t\\)",
+      "⟦2⟧": "\\(q_t\\)",
+      "⟦3⟧": "\\(k_t\\)",
+      "⟦4⟧": "\\(v_t\\)",
+      "⟦5⟧": "\\(t\\)",
+      "⟦6⟧": "\\(T\\)",
+      "⟦7⟧": "\\(T^2\\)"
+    },
+    "attribute": false
+  },
+  "b50727904b8d/19bf0b7e04e14f908803e344dd8c441d/1": {
+    "tokens": {
+      "⟦1⟧": "\\(K\\)",
+      "⟦2⟧": "\\(V\\)"
+    },
+    "attribute": false
+  },
+  "7ca3629c4b6a/dd428765cafb4e21a501ff95441271b9/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://developer.nvidia.com/blog/accelerate-large-scale-llm-inference-and-kv-cache-offload-with-cpu-gpu-memory-sharing/\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "5c75c29bd35f/9720fc21da7141e89f80fb4e4302e558/1": {
+    "tokens": {
+      "⟦1⟧": "\\(\\exp(q^\\top k)\\)",
+      "⟦2⟧": "\\(\\phi(q)^\\top \\phi(k)\\)",
+      "⟦3⟧": "\\(\\phi\\)"
+    },
+    "attribute": false
+  },
+  "5c75c29bd35f/dac6f24fca634656a1b1b3a6b8128153/1": {
+    "tokens": {
+      "⟦1⟧": "\\(\\phi(q_4)\\)",
+      "⟦2⟧": "\\(i\\)"
+    },
+    "attribute": false
+  },
+  "5c75c29bd35f/019a3ed653444ba29402e504a47e1c6e/1": {
+    "tokens": {
+      "⟦1⟧": "\\(k\\)",
+      "⟦2⟧": "\\(v\\)",
+      "⟦3⟧": "\\(S\\)",
+      "⟦4⟧": "\\(c\\)"
+    },
+    "attribute": false
+  },
+  "5c75c29bd35f/019a3ed653444ba29402e504a47e1c6e/2": {
+    "tokens": {
+      "⟦1⟧": "\\(S\\)"
+    },
+    "attribute": false
+  },
+  "5c75c29bd35f/60d998bc61d8498b94fa1ab1a2659bda/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2006.16236\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "f2714cced293/639c4b6b58694d66b165aa4f02b6541f/2": {
+    "tokens": {
+      "⟦1⟧": "\\(i\\)",
+      "⟦2⟧": "\\(K\\)",
+      "⟦3⟧": "\\(V\\)"
+    },
+    "attribute": false
+  },
+  "f2714cced293/daaf674e490e4807b13965cdfabb7768/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://code.claude.com/docs/en/prompt-caching\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "0d045d078fc2/5554d0892ab143eebe1c4a114abed7e9/1": {
+    "tokens": {
+      "⟦1⟧": "\\(B\\)",
+      "⟦2⟧": "\\(N\\)"
+    },
+    "attribute": false
+  },
+  "0d045d078fc2/a3db3531f16c44fdb6a66673e6fe8a60/1": {
+    "tokens": {
+      "⟦1⟧": "\\(275 \\times 10^{12}\\)",
+      "⟦2⟧": "\\(1200 \\times 10^{9}\\)"
+    },
+    "attribute": false
+  },
+  "0d045d078fc2/a3db3531f16c44fdb6a66673e6fe8a60/2": {
+    "tokens": {
+      "⟦1⟧": "\\(B \\approx 229\\)",
+      "⟦2⟧": "\\(B\\)"
+    },
+    "attribute": false
+  },
+  "0d045d078fc2/1868921a56f14fba9eda8626ae1de53a/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://proceedings.mlsys.org/paper_files/paper/2023/hash/c4be71ab8d24cdfb45e3d06dbfca2780-Abstract-mlsys2023.html\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "f69422d572f5/887f66b6bff047a9af57f8086fbbfad8/1": {
+    "tokens": {
+      "⟦1⟧": "\\(C\\)",
+      "⟦2⟧": "\\(B\\)",
+      "⟦3⟧": "\\(t\\)"
+    },
+    "attribute": false
+  },
+  "f69422d572f5/6a4b80cbdf1f414287579847823fa51d/1": {
+    "tokens": {
+      "⟦1⟧": "\\(t\\)",
+      "⟦2⟧": "\\(1/B\\)"
+    },
+    "attribute": false
+  },
+  "f69422d572f5/7afebf83663746b5bc07b76f188da1fd/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://proceedings.mlsys.org/paper_files/paper/2023/hash/c4be71ab8d24cdfb45e3d06dbfca2780-Abstract-mlsys2023.html\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "d4ad4f915834/0e3fadf3b4fa47de81e9d1d8d565bb3e/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "d4ad4f915834/f6d9b08e7fc34f90b48f9acaa0a776b4/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "d4ad4f915834/3c8a957562f2475eb8f2356d7e5a4d30/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "d4ad4f915834/76ebce51b6e14daf88eed6e8da0aefb0/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://platform.claude.com/docs/en/about-claude/pricing\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "e76b1b8dddf8/650bdee5fb9743c4a098e38bd1eb6705/1": {
+    "tokens": {
+      "⟦1⟧": "\\(x\\)"
+    },
+    "attribute": false
+  },
+  "e76b1b8dddf8/650bdee5fb9743c4a098e38bd1eb6705/2": {
+    "tokens": {
+      "⟦1⟧": "\\(W_g\\)"
+    },
+    "attribute": false
+  },
+  "e76b1b8dddf8/07a06b0c217b4350abbf3124b6d02358/1": {
+    "tokens": {
+      "⟦1⟧": "\\(-\\infty\\)",
+      "⟦2⟧": "\\(n = 8\\)"
+    },
+    "attribute": false
+  },
+  "e76b1b8dddf8/a12afb774134496dbef8c0b8d3e73249/1": {
+    "tokens": {
+      "⟦1⟧": "\\(\\mathrm{SwiGLU}_i\\)",
+      "⟦2⟧": "\\(i\\)"
+    },
+    "attribute": false
+  },
+  "e76b1b8dddf8/60ae128e76f142708267323d2fa713ce/2": {
+    "tokens": {
+      "⟦1⟧": "\\(B/4\\)"
+    },
+    "attribute": false
+  },
+  "e76b1b8dddf8/3b7f5a8634b944afa7ada3bc9ffd1925/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2401.04088\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "25f4ee272a8a/4a00887fb1204e3bb0b095b0229b918f/1": {
+    "tokens": {
+      "⟦1⟧": "\\(W\\)",
+      "⟦2⟧": "\\(X\\)",
+      "⟦3⟧": "\\(\\widehat{W}\\)"
+    },
+    "attribute": false
+  },
+  "25f4ee272a8a/6bf24b21494e4b5382e32d96f538de6d/1": {
+    "tokens": {
+      "⟦1⟧": "\\(X\\)"
+    },
+    "attribute": false
+  },
+  "25f4ee272a8a/6d56f9a939a945179bd56b1b8f59c271/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2210.17323\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://arxiv.org/abs/2508.10925\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "3eaa4bed92b2/24ab7b2097384ef8969829c7010d733f/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://proceedings.mlsys.org/paper_files/paper/2023/hash/c4be71ab8d24cdfb45e3d06dbfca2780-Abstract-mlsys2023.html\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "517f656af44c/36561bbf01064b9d965300cc32ec128f/1": {
+    "tokens": {
+      "⟦1⟧": "<b>",
+      "⟦/1⟧": "</b>"
+    },
+    "attribute": false
+  },
+  "517f656af44c/58273328449f4787bb5d0e58877a1d9f/1": {
+    "tokens": {
+      "⟦1⟧": "<b>",
+      "⟦/1⟧": "</b>"
+    },
+    "attribute": false
+  },
+  "517f656af44c/d2ecf02923834e9992b3dcce16638e6b/1": {
+    "tokens": {
+      "⟦1⟧": "<b>",
+      "⟦/1⟧": "</b>"
+    },
+    "attribute": false
+  },
+  "517f656af44c/f7c6a4d43dbc429da371353d71bdf045/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2607.24653\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "428225c5f449/b2c2125e9b2a43f9b9669769796fd4bc/1": {
+    "tokens": {
+      "⟦1⟧": "\\(g=\\text{softmax}(\\cdot)\\)"
+    },
+    "attribute": false
+  },
+  "428225c5f449/280065e0ef7a4f38a6cf3e8d6814bd3e/1": {
+    "tokens": {
+      "⟦1⟧": "\\(\\theta\\)",
+      "⟦2⟧": "\\(g_{\\text{hotdog}}\\)"
+    },
+    "attribute": false
+  },
+  "428225c5f449/280065e0ef7a4f38a6cf3e8d6814bd3e/2": {
+    "tokens": {
+      "⟦1⟧": "\\(y\\)",
+      "⟦2⟧": "\\(\\theta\\)",
+      "⟦3⟧": "\\(-\\!\\log\\)"
+    },
+    "attribute": false
+  },
+  "569675461139/fc766b7c34ce44a7b2200fd32ceb9209/1": {
+    "tokens": {
+      "⟦1⟧": "\\(\\theta\\)"
+    },
+    "attribute": false
+  },
+  "cf4b0696c788/b997571c47ab47f598e4590d6f496f9b/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"http://karpathy.github.io/2016/05/31/rl/\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "cf4b0696c788/b2f2d2ef91694ceeb6a1346165867701/1": {
+    "tokens": {
+      "⟦1⟧": "\\(\\pi_\\theta\\)"
+    },
+    "attribute": false
+  },
+  "cf4b0696c788/361ab42e04e44a88a042bcc1ee93faea/1": {
+    "tokens": {
+      "⟦1⟧": "\\(\\pi\\)",
+      "⟦2⟧": "\\(\\theta.\\)"
+    },
+    "attribute": false
+  },
+  "cf4b0696c788/554260d7f49c41609d4d299874ef9034/1": {
+    "tokens": {
+      "⟦1⟧": "\\(\\theta\\)"
+    },
+    "attribute": false
+  },
+  "474873272eb4/610f50aac3394393832503a199867de0/1": {
+    "tokens": {
+      "⟦1⟧": "\\(\\theta\\)",
+      "⟦2⟧": "\\(\\pi_\\theta = \\mathrm{softmax}(\\theta)\\)",
+      "⟦3⟧": "\\(g\\)"
+    },
+    "attribute": false
+  },
+  "474873272eb4/610f50aac3394393832503a199867de0/2": {
+    "tokens": {
+      "⟦1⟧": "\\(\\pi_\\theta = [\\tfrac{1}{3}, \\tfrac{1}{3}, \\tfrac{1}{3}]\\)"
+    },
+    "attribute": false
+  },
+  "474873272eb4/d9745846423b45a7860f4efeca78dc09/1": {
+    "tokens": {
+      "⟦1⟧": "\\(\\pi_\\theta\\)",
+      "⟦2⟧": "\\(r\\)",
+      "⟦3⟧": "\\(r = 1\\)"
+    },
+    "attribute": false
+  },
+  "f24b0df60ad5/e8dca58238a24a2d9f66fc135d5d1fe3/1": {
+    "tokens": {
+      "⟦1⟧": "\\(\\theta\\)"
+    },
+    "attribute": false
+  },
+  "f24b0df60ad5/38aff145ba5f4534bbf46c6e49715eaa/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "f24b0df60ad5/47f39e2e857b468f93cdd350c0f1e0e2/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "f24b0df60ad5/9a52d6dd2f2428ec294c04f788bceb16/1": {
+    "tokens": {
+      "⟦1⟧": "\\(\\colorbox{transparent}{$r$}\\)",
+      "⟦2⟧": "\\(\\colorbox{transparent}{$\\nabla_\\theta \\log \\pi_\\theta$}\\)",
+      "⟦3⟧": "\\(\\colorbox{transparent}{label}\\)"
+    },
+    "attribute": false
+  },
+  "f24b0df60ad5/26750daff8b44acbba9504d26834f393/1": {
+    "tokens": {
+      "⟦1⟧": "\\(r = 1\\)",
+      "⟦2⟧": "\\(\\theta\\)"
+    },
+    "attribute": false
+  },
+  "f24b0df60ad5/d16d975032504afbbac1af67f3715458/1": {
+    "tokens": {
+      "⟦1⟧": "\\(r = 0\\)"
+    },
+    "attribute": false
+  },
+  "f24b0df60ad5/3ad12457c87e4557a33774b632f314f6/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1007/BF00992696\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "700d9121d85c/40e7e68d0e95724e05fcf13f0cc0347d/1": {
+    "tokens": {
+      "⟦1⟧": "\\(\\theta\\)"
+    },
+    "attribute": false
+  },
+  "700d9121d85c/29f41c946ea4c0bb3b68fde3aa7ec41b/1": {
+    "tokens": {
+      "⟦1⟧": "\\(y\\)",
+      "⟦2⟧": "\\(\\pi_\\theta(y)\\)",
+      "⟦3⟧": "\\(\\colorbox{transparent}{$r(y)$}\\)"
+    },
+    "attribute": false
+  },
+  "700d9121d85c/85feab67ca134ae5a0f9242c3b6feac1/1": {
+    "tokens": {
+      "⟦1⟧": "\\(\\nabla_\\theta \\pi_\\theta(y) = \\pi_\\theta(y)\\, \\nabla_\\theta \\log \\pi_\\theta(y)\\)"
+    },
+    "attribute": false
+  },
+  "700d9121d85c/57897332fb0b4dcea97a8fb739003d92/1": {
+    "tokens": {
+      "⟦1⟧": "\\(r\\)"
+    },
+    "attribute": false
+  },
+  "700d9121d85c/69a9e46a44cc4e68954e54aa6435fe87/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://papers.nips.cc/paper/1713-policy-gradient-methods-for-reinforcement-learning-with-function-approximation\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "633a00d85447/1624fe8b9e354f8d9cf1340fd222ec57/1": {
+    "tokens": {
+      "⟦1⟧": "\\(r = 0\\)"
+    },
+    "attribute": false
+  },
+  "633a00d85447/263f6fe30ca546d9989ee7321a99e4d4/1": {
+    "tokens": {
+      "⟦1⟧": "\\(b\\)"
+    },
+    "attribute": false
+  },
+  "633a00d85447/c6b9fa4f267c41ba8fb8ed8f00b26755/1": {
+    "tokens": {
+      "⟦1⟧": "\\(\\colorbox{transparent}{$r - b$} &lt; 0\\)",
+      "⟦2⟧": "\\(A = r - b\\)"
+    },
+    "attribute": false
+  },
+  "633a00d85447/5782236d8b1e7a364951784879457563/1": {
+    "tokens": {
+      "⟦1⟧": "\\(b = 9.5\\)",
+      "⟦2⟧": "\\(\\pm 0.5\\)"
+    },
+    "attribute": false
+  },
+  "6805adcdaa5f/40a4f21422bf45d79044ac4b49430bfe/1": {
+    "tokens": {
+      "⟦1⟧": "\\(x\\)",
+      "⟦2⟧": "\\(y\\)",
+      "⟦3⟧": "\\(y\\)"
+    },
+    "attribute": false
+  },
+  "6805adcdaa5f/bf2bf442bafc4b7bb65b6d655e8a1cb3/1": {
+    "tokens": {
+      "⟦1⟧": "\\(r(x, y) - b\\)",
+      "⟦2⟧": "\\(r(x, y)\\)"
+    },
+    "attribute": false
+  },
+  "f3669848d9bf/ddf5b424cf614d0fce86b8cdc9e66bb1/1": {
+    "tokens": {
+      "⟦1⟧": "\\( \\pi_{\\mathrm{ref}} \\)",
+      "⟦2⟧": "\\( \\beta \\)"
+    },
+    "attribute": false
+  },
+  "f3669848d9bf/91b5d778774c111721273e005d662671/1": {
+    "tokens": {
+      "⟦1⟧": "\\( r^\\prime \\)",
+      "⟦2⟧": "\\(y\\)"
+    },
+    "attribute": false
+  },
+  "f3669848d9bf/592f18f5b54c5ae76a9b774bf73eccdf/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2203.02155\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "7d83157fcf49/931f1ae0007b4b39b44a0346e69fba3b/1": {
+    "tokens": {
+      "⟦1⟧": "\\(\\pi_{\\mathrm{old}}\\)"
+    },
+    "attribute": false
+  },
+  "7d83157fcf49/c85b0e2d7f314a69b1d4e3a6092f7c18/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2203.02155\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "554adef0d312/bac342f2c82b4307aab8f8a8a328b12e/1": {
+    "tokens": {
+      "⟦1⟧": "\\(\\pi_{\\mathrm{old}}\\)",
+      "⟦2⟧": "\\(\\rho\\)",
+      "⟦3⟧": "\\(\\pi_{\\mathrm{old}}\\)",
+      "⟦4⟧": "\\(\\pi_{\\mathrm{ref}}\\)",
+      "⟦5⟧": "\\(\\pi_\\theta\\)"
+    },
+    "attribute": false
+  },
+  "554adef0d312/08436b10205e447ab8ca1f6a34bfb345/1": {
+    "tokens": {
+      "⟦1⟧": "\\(\\pi_\\theta\\)"
+    },
+    "attribute": false
+  },
+  "554adef0d312/2cd016701ae7470f9a2b2040360537ea/1": {
+    "tokens": {
+      "⟦1⟧": "\\(\\rho = 1\\)",
+      "⟦2⟧": "\\(\\rho A\\)",
+      "⟦3⟧": "\\(A\\, \\nabla_\\theta \\log \\pi_\\theta(y)\\)"
+    },
+    "attribute": false
+  },
+  "554adef0d312/b4bbca51b5ca47f7a80abac7c72f6082/1": {
+    "tokens": {
+      "⟦1⟧": "\\(-\\beta\\, D_{\\mathrm{KL}}\\)",
+      "⟦2⟧": "\\(\\rho\\)"
+    },
+    "attribute": false
+  },
+  "554adef0d312/583cfd7d708e42ddb2b27e9013a1fc31/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://proceedings.mlr.press/v37/schulman15.html\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://arxiv.org/abs/1707.06347\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "1bbe8683e120/c100603798d9418382c0939e2ee066b2/1": {
+    "tokens": {
+      "⟦1⟧": "\\(r\\)",
+      "⟦2⟧": "\\(\\rho\\)",
+      "⟦3⟧": "\\(\\rho = 1\\)"
+    },
+    "attribute": false
+  },
+  "1bbe8683e120/c100603798d9418382c0939e2ee066b2/2": {
+    "tokens": {
+      "⟦1⟧": "\\(A &gt; 0\\)",
+      "⟦2⟧": "\\(\\rho\\)",
+      "⟦3⟧": "\\(1 + \\epsilon\\)"
+    },
+    "attribute": false
+  },
+  "1bbe8683e120/c100603798d9418382c0939e2ee066b2/3": {
+    "tokens": {
+      "⟦1⟧": "\\(A &lt; 0\\)",
+      "⟦2⟧": "\\(\\rho\\)",
+      "⟦3⟧": "\\(1 - \\epsilon\\)"
+    },
+    "attribute": false
+  },
+  "1bbe8683e120/b17dfb376ebc4f7e96ad9a216daf7027/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/1707.06347\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "278a5461807c/7e036891a14443c382708a89ca330b0d/1": {
+    "tokens": {
+      "⟦1⟧": "\\(q\\)",
+      "⟦2⟧": "\\(o_1 \\dots o_G\\)",
+      "⟦3⟧": "\\(r_i\\)"
+    },
+    "attribute": false
+  },
+  "278a5461807c/1834054e4e174c559c7eb553d84797d1/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2402.03300\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "b26a7f0de769/df7f8cff51bd45b0beedf1922f52d936/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2411.15124\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "0b1b57828c1f/9816256c354310dba25053326567c316/1": {
+    "tokens": {
+      "⟦1⟧": "\\(\\nabla_\\theta \\log \\pi_\\theta\\)"
+    },
+    "attribute": false
+  },
+  "0b1b57828c1f/0c0eca5f937b83a0507a3293f409a79a/1": {
+    "tokens": {
+      "⟦1⟧": "\\(\\pi_{\\mathrm{old}}\\)"
+    },
+    "attribute": false
+  },
+  "0b1b57828c1f/9ed08df1f5700ab16ba2549e8fb1e271/1": {
+    "tokens": {
+      "⟦1⟧": "\\(\\rho\\)"
+    },
+    "attribute": false
+  },
+  "0b1b57828c1f/9b592e80c6573f915f63122bf7895373/1": {
+    "tokens": {
+      "⟦1⟧": "\\(G\\)"
+    },
+    "attribute": false
+  },
+  "0b1b57828c1f/8505f6c33b639edf12757c71118cce91/1": {
+    "tokens": {
+      "⟦1⟧": "\\(r\\)"
+    },
+    "attribute": false
+  },
+  "0b1b57828c1f/497d7122bad88118331759d9c09f10c0/1": {
+    "tokens": {
+      "⟦1⟧": "\\(r\\)",
+      "⟦2⟧": "\\(\\pi_{\\mathrm{ref}}\\)"
+    },
+    "attribute": false
+  },
+  "ebb31ea681df/b9df0781bf9444b4869a40418dde0338/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2005.14165\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "227933b24f65/5343f56db79d767b1a35af5adb76d7c4/1": {
+    "tokens": {
+      "⟦1⟧": "\\(y\\)",
+      "⟦2⟧": "\\(x\\)",
+      "⟦3⟧": "\\((x, y)\\)"
+    },
+    "attribute": false
+  },
+  "227933b24f65/e3a11945e68af62a5b47862b78a2e783/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2212.07677\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<br>",
+      "⟦3⟧": "<a href=\"https://proceedings.mlr.press/v235/shen24d.html\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/3⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "e10b6e4465d7/4d7d3c3f13ae48839648bfc2bab5496b/1": {
+    "tokens": {
+      "⟦1⟧": "\\(K\\)",
+      "⟦2⟧": "\\(V\\)"
+    },
+    "attribute": false
+  },
+  "e10b6e4465d7/dd48da8d68e24c7cba9d005a63a9f34c/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2201.11903\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "bb8698d31ef2/a997dfeb4e5c42ac9b486e2adb0c70de/1": {
+    "tokens": {
+      "⟦1⟧": "\\(n\\)",
+      "⟦2⟧": "\\(n\\)",
+      "⟦3⟧": "\\(p\\)"
+    },
+    "attribute": false
+  },
+  "bb8698d31ef2/d738a9a7ece24c9db8e3286563865644/1": {
+    "tokens": {
+      "⟦1⟧": "\\(n\\)"
+    },
+    "attribute": false
+  },
+  "bb8698d31ef2/7342420d38b34ccfa00a3ddb79b071ab/1": {
+    "tokens": {
+      "⟦1⟧": "\\(p = 0.2\\)",
+      "⟦2⟧": "\\(n\\)"
+    },
+    "attribute": false
+  },
+  "bb8698d31ef2/4603c8611afa4baf9e873dd11e75fbb6/1": {
+    "tokens": {
+      "⟦1⟧": "\\(p\\)"
+    },
+    "attribute": false
+  }
+}

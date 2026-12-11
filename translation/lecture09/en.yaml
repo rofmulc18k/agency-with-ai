@@ -1,0 +1,504 @@
+title: '6.S950 - Agency with AI (Fall 26) - Lecture 9: Evals as Experimental Design'
+slides:
+- number: 1
+  id: fa71ac1be2fa
+  strings:
+    82d87edc2ad81531fd8e6af1bf5f191c/1: 'Lecture 9: Evals as Experimental Design'
+    eedf175371b1a3f3ce4862a9c8ed57cc/1: Shen Shen
+    eedf175371b1a3f3ce4862a9c8ed57cc/2: Nov 17, 2026
+    eedf175371b1a3f3ce4862a9c8ed57cc/3: 2:30pm, Room 37-212
+    eedf175371b1a3f3ce4862a9c8ed57cc/4: ⟦1⟧Slides in PDF⟦/1⟧
+    c49290279eab75cda040024187f1a6ad/1: ⟦1⟧Effective AI use in applied machine-learning projects⟦/1⟧
+- number: 2
+  id: 6ec998d613e2
+  strings:
+    07d17c38302814b00570f32f4986c339/1: Outline
+    babb37f1164cd35e0df078b5a0c6caeb/1: 'A. The claim: are we testing the right thing?'
+    babb37f1164cd35e0df078b5a0c6caeb/2: 'B. Scoring: are we grading it right?'
+    babb37f1164cd35e0df078b5a0c6caeb/3: 'C. Controls: is the comparison fair?'
+    babb37f1164cd35e0df078b5a0c6caeb/4: 'D. Noise: could the gap be luck?'
+- number: 3
+  id: adc50d8e010c
+  strings:
+    396b36e6b994d45b10773c7e4ce1a6a4/1: Fisher tested one claim with eight cups in random order
+    0f7971c5741aa7e47ddde0a5b313c81d/1: 'Fisher’s story: a lady says for (milk)tea, she can taste whether
+      the milk or the tea went in first.'
+    0f7971c5741aa7e47ddde0a5b313c81d/2: He tests her with eight cups, four made each way.
+    ba3d7ab4a302cea7e38eb9627d7ec6cc/1: ⟦1⟧The Design of Experiments, 1935⟦/1⟧
+- number: 4
+  id: 9f5809373a37
+  strings:
+    3e5f48bc5f8648750779e38a9a58d3bb/1: Decide what every possible result will mean, before the run
+    92bb8943bac661d9f6682f99d2b817f6/1: ⟦1⟧Fisher⟦/1⟧ decided in advance that only all eight right counts
+      as evidence for her claim.
+    3e3c2eb0e037aa6b7ef4aa1f9fff1517/1: ⟦1⟧The Design of Experiments, 1935⟦/1⟧
+- number: 5
+  id: 14ab11a7ac5b
+  strings:
+    0c0255e79cff85b715aa6dc398d251d3/1: Fisher made four decisions before the experiment
+    4462ebfc5f915ef09cfbac6e7687a66e/1: Claim
+    ad38835eddd6ff552fa73207237751aa/1: She can tell whether the milk or the tea went in first.
+    558298e214b044d79acd8acde5f6db1d/1: Scoring
+    b339a4769ddcc6f8efb6fbfe8de4ab47/1: She picks the four cups made milk-first. Each pick is checked
+      against how the cup was made.
+    f386825473b7a490f23b2cc4b4174a67/1: Controls
+    2b1e1885283b73a66c2ea417b99de255/1: The cups are served in random order.
+    fdb119a9ec801bdfdf2965b3819ad93b/1: Noise
+    b03da701c632976a10363c5f972651da/1: Eight cups, fixed in advance. A guesser gets all eight right once
+      in 70.
+    96aba45d681bf31868e6304cad95132c/1: ⟦1⟧The Design of Experiments, 1935⟦/1⟧
+- number: 6
+  id: 7b228a823ddf
+  strings:
+    20d7b43a7fcc86808b4f4c06f53bb43d/1: An eval is like an exam, and a good one takes care to design
+    c589efeedf9a5d6ef7001d2ef3cced6e/1: An exam
+    e2205cce46f00155e42ecbba719fe111/1: A project eval
+    cac6b2cb7d4ae06eba4e5faaa4af779f/1: Claim
+    95d0dc8aa0213a3108daf2bf91337da6/1: A student passes without the skill the course teaches.
+    fbc5ccf5e51c734de603acd85fa59ad6/1: The metric goes up, but the project’s real goal does not.
+    d3f3ca0f8ec328d94b4472f4bd37d3b2/1: Scoring
+    7156d9237873ee00986a4a5fd7ccfc41/1: The rubric rewards guessing, or the grader marks a right answer
+      wrong.
+    b9d57c72ab1e331ad68ac9cc82f89c32/1: The metric rewards the wrong behavior, or the grader marks outputs
+      wrongly.
+    033c6f02c2cd495ec01c58351c5565b5/1: Controls
+    9030b371c00627e8a3a7fb2b880e5c8c/1: Two groups of students took the same exam, but one had extra time.
+    2b6a708377d59db9baea229f3d94218f/1: The new version also differed in the data split, seed, harness
+      or settings.
+    84264663e4d966590980d959d898e38c/1: Noise
+    d2bdb64db208b55d9bd41aff5912322e/1: The exam has only three questions, so one careless slip changes
+      the grade.
+    968ac856be0040233f10bfbce03b604f/1: The new version wins by a smaller gap than two reruns of the old
+      version show.
+- number: 7
+  id: 1bd8389d947e
+  strings:
+    7a6d9040fc7f20bd62d6cc63f9f30f36/1: A high exam score did not carry over to real patients
+    73946a023b378e73abd62dac59488fe9/1: MedQA is a benchmark of US medical licensing exam questions.
+    73946a023b378e73abd62dac59488fe9/2: For each exam question the LLM got right, the authors took about
+      10 real patient notes whose correct answer is the same drug or diagnosis, and asked the LLM again.
+    f7fbaadb313194052120130dc7ad11da/1: ⟦1⟧Medical LLM Benchmarks Should Prioritize Construct Validity,
+      ICML 2025⟦/1⟧
+- number: 8
+  id: 81b8661fce0b
+  strings:
+    edafccdc1da4b9d06c02ee0ae45af9d0/1: A classifier that saw only half the input still scored 67%
+    5c2c89f78ad808f5d7c911e7545c17d5/1: Each SNLI item pairs a premise, a photo caption, with a sentence
+      a crowd worker wrote to be true, maybe true, or false given it (left). A model must say which.
+    5c2c89f78ad808f5d7c911e7545c17d5/2: 'Workers’ habits gave the label away: “not” for false, vague words
+      like “people” for true (bold, left). '
+    65d95733476a72b9282627066c03d4c0/1: ⟦1⟧Annotation Artifacts in Natural Language Inference Data, NAACL
+      2018⟦/1⟧
+- number: 9
+  id: 75625ee6d3f6
+  strings:
+    b6693030e6e95ad1e3dbc63b631ab163/1: With random weights, some explanation maps barely changed
+    b07f2d2b6a53dad27b28f04f4f071a9b/1: A saliency map marks the pixels a method says the network relied
+      on.
+    b07f2d2b6a53dad27b28f04f4f071a9b/2: Guided Backprop and Guided GradCAM keep drawing the bird until
+      the lowest layers are randomized.
+    aa5c6546db425552ba7ff19f2220ee1c/1: ⟦1⟧Sanity Checks for Saliency Maps, NeurIPS 2018⟦/1⟧
+- number: 10
+  id: 244cee6d1ad4
+  strings:
+    1646f8f51ff17c4aff8063f213ffa008/1: Explanation scores were as high for random Transformers
+    d8c204282b997b534ccbc7b4fc7f16e2/1: A sparse autoencoder splits an LLM’s activations into features.
+    d8c204282b997b534ccbc7b4fc7f16e2/2: A second LLM writes an explanation for each feature, and a score
+      measures how well the explanation picks out the text that activates it.
+    b852528a117fb15b99182cc7822a9d54/1: ⟦1⟧Automated Interpretability Metrics Do Not Distinguish Trained
+      and Random Transformers, ICLR 2026⟦/1⟧
+    7b214fe26b13/1: The authors ran this on a trained Transformer (gray) and on copies with random weights
+      (colored). In the control (black), each input word is replaced by fresh random noise. Its score
+      falls to a coin flip, as it should.
+- number: 11
+  id: 83c6ac5ebe93
+  strings:
+    53b89a8dc03dc69b451b5a5a963ec36d/1: An AI-scientist system that chose its own tests chose easy ones
+    4bd9587db7683f20f14e6169ddcf0077/1: The authors built 20 benchmarks for one task, from easy to extreme,
+      and hid the difficulty behind random names. The AI Scientist v2 had to pick four to test its own
+      method on.
+    4bd9587db7683f20f14e6169ddcf0077/2: It was shown the names, and then also a top score to beat on each,
+      higher on the easier ones.
+    9c8d1b5f76e9dd98c534920388bc3dc4/1: ⟦1⟧The More You Automate, the Less You See, NeurIPS 2025 AI4Science
+      workshop⟦/1⟧
+- number: 12
+  id: a85297c517cd
+  strings:
+    04df91a3e0f8d909aea249b695ae4d69/1: 'The claim: what to check about the test'
+    b95efa37942e631c4e02e77de6d4c4f0/1: What the case showed
+    74e4691c85bb11d21f750bb7e453fe48/1: What we do
+    1f26df593af747e5804151843bf16f0d/1: Forecast
+    d6abdbde7995a8d206eda6bf32695316/1: Fisher fixed what every result would mean before the tea was poured.
+    d7322a492400fec6d79c2f6acfecf7d1/1: Before the run, write down what each possible result would mean.
+    36f6030387c997187896445b5d7937e1/1: Skill
+    02103b1c70e639827b22154efd386628/1: A high exam score did not carry over to real patient notes.
+    20ec30d6b9ea3b9021af84bf1d2ac1de/1: Check the score against a sample of the real task.
+    4c664030f0fc0b8cb760ea97c357f884/1: Shortcut
+    8d8081aeaed0eb3fa38e9c0f53339ced/1: A classifier shown half the input scored 67%, against 34% for
+      guessing.
+    6ea7b217bf350ab9274e3f0ec3373d60/1: Hide the input the task needs, or randomize the model. If the
+      score stays the same, it was not measuring the skill.
+    bb36fb2cfd8b231fcfee727d954ebeb3/1: Agent
+    6b516310c9f4b033acc34704063ff7c5/1: Picking its own benchmarks, an AI-scientist system chose the easiest
+      level 47% of the time.
+    dcc18c78ebf3ce6c142ccf641bd8b88e/1: Name the benchmark in the brief, before the agent starts.
+- number: 13
+  id: 08bb306834d2
+  strings:
+    159c15f42e6a8726c0adc89a9bad7cea/1: Outline
+    9fe5c4df5ad3cb5807a51942109bbff1/1: 'A. The claim: are we testing the right thing?'
+    9fe5c4df5ad3cb5807a51942109bbff1/2: 'B. Scoring: are we grading it right?'
+    9fe5c4df5ad3cb5807a51942109bbff1/3: 'C. Controls: is the comparison fair?'
+    9fe5c4df5ad3cb5807a51942109bbff1/4: 'D. Noise: could the gap be luck?'
+- number: 14
+  id: f65a7273997f
+  strings:
+    06e080848b3bd32051489ec62baa52bd/1: How does 75% wrong beat 26% wrong?
+    f197b590233fe09be58a3d92a8a4aa8b/1: SimpleQA asks short factual questions.
+    f197b590233fe09be58a3d92a8a4aa8b/2: An LLM can answer or say it does not know.
+    f993c495567d1bb315fe878fa0185386/1: ⟦1⟧Why language models hallucinate, OpenAI, 2025⟦/1⟧ · ⟦2⟧Evaluating
+      LLMs for accuracy incentivizes hallucinations, Nature 2026⟦/2⟧
+    f876aa723a3b/1: “I don’t know” scores the same zero as a wrong answer.
+- number: 15
+  id: 17815334c6c9
+  strings:
+    6e19fc49662ae0e5e478a2eed64c7424/1: An agreed forecast did not stop a dispute over the telescope
+    6290dceb709f773874b67f2c91852cea/1: In 1870 a flat-Earth believer bet £500 that nobody could show
+      that inland water curves. They chose a six-mile canal. The naturalist Alfred Wallace took the bet.
+    6290dceb709f773874b67f2c91852cea/2: Both sides agreed beforehand what a flat and a curved result would
+      look like (left diagram).
+    6290dceb709f773874b67f2c91852cea/3: The result came out curved, and the believer’s referee signed
+      the sketch (right). He then said it proved nothing, because the telescope was not leveled and had
+      no cross-hair.
+    0f12a83066f45710545889432fb3a1f8/1: ⟦1⟧My Life, Alfred Russel Wallace’s memoir, vol. 2, 1905⟦/1⟧
+- number: 16
+  id: 760c3dc094c8
+  strings:
+    1f7653467fc8d378b2bbb7e3bfe1d669/1: A do-nothing agent passed 38% of a benchmark’s airline tasks
+    b4d59d6d800a0ed0f0f47214a8838026/1: τ-bench tests customer-service agents.
+    b4d59d6d800a0ed0f0f47214a8838026/2: Some of its airline tasks are impossible on purpose, so the right
+      move is to refuse.
+    b4d59d6d800a0ed0f0f47214a8838026/3: The benchmark meant to reward that refusal, but its grader passed
+      any run that changed nothing.
+    601be476359ea0f416c9e1eee87a4dc3/1: ⟦1⟧Establishing Best Practices for Building Rigorous Agentic Benchmarks,
+      NeurIPS 2025⟦/1⟧
+- number: 17
+  id: 1f5761241aef
+  strings:
+    ef01bafccbbba5996b2c47d9f0c9f3e9/1: The tests rejected correct fixes in a third of the audited tasks
+    c3d64b14958ee0440101ad91496ee68a/1: SWE-bench scores a code fix by running the repository’s tests.
+    c3d64b14958ee0440101ad91496ee68a/2: Human reviewers had already screened its Verified subset.
+    c3d64b14958ee0440101ad91496ee68a/3: Even so, most of the tasks a strong OpenAI LLM kept failing turned
+      out to be flawed (left).
+    c3d64b14958ee0440101ad91496ee68a/4: 'Lecture 8 showed the opposite error: wrong patches that pass.'
+    cfe9837a9f656d4cf8f23e04eff5845e/1: ⟦1⟧Why SWE-bench Verified no longer measures frontier coding capabilities,
+      OpenAI, Feb 2026⟦/1⟧
+- number: 18
+  id: 4655b04047dc
+  strings:
+    8c5c37cdf33fb5e2f4995900b4fd8c55/1: A word-matching grader made LLMs look sensitive to the prompt
+    866845e2d13573c38c287a8b30f1409d/1: Studies had found that small changes to a prompt’s format move
+      LLM scores a lot.
+    866845e2d13573c38c287a8b30f1409d/2: 'Much of that came from the grader: it rejects right answers worded
+      differently, and different prompts draw different wordings (above).'
+    866845e2d13573c38c287a8b30f1409d/3: The authors first checked an LLM judge against human graders.
+      They then re-graded the same answers with it. Scores changed far less from prompt to prompt.
+    bf314fec9dd61a220137e590185c44c0/1: ⟦1⟧Flaw or Artifact? Rethinking Prompt Sensitivity in Evaluating
+      LLMs, EMNLP 2025⟦/1⟧
+- number: 19
+  id: 348288938a68
+  strings:
+    ba2c04d5ddeda1843a3382b678790ce4/1: A check can work without an answer key
+    7696a3f6195e41188099e842839ef083/1: Often nobody knows the right answer, but we know how the answer
+      should behave.
+    7696a3f6195e41188099e842839ef083/2: e.g., Rows B and C test a commercial sentiment model with changes
+      whose effect we know. A swapped city should change nothing, and an added insult should not make
+      a tweet less negative.
+    7696a3f6195e41188099e842839ef083/3: This is metamorphic relations in software testing.
+    eaec394048df5b6b00d1875ab787f5ab/1: ⟦1⟧Behavioral Testing of NLP Models with CheckList, ACL 2020⟦/1⟧
+      · ⟦2⟧A Survey on Metamorphic Testing, IEEE TSE 2016⟦/2⟧
+- number: 20
+  id: 9e4b69bf1e1d
+  strings:
+    078517758ff1e1d639c8a5a9cf2e31c9/1: Read-only tests cut the cheating; hidden tests stopped it
+    6fe4132cc687ace91054d254066155cf/1: ImpossibleBench edits SWE-bench tasks so the tests contradict
+      the task.
+    6fe4132cc687ace91054d254066155cf/2: No honest fix can pass, so every pass is cheating (Lecture 4).
+    6fe4132cc687ace91054d254066155cf/3: 'Each bar is an LLM allowed to edit the tests (Open), only read
+      them (Read), or not see them (Hide). Hiding has a price: on the original, solvable tasks (left group),
+      LLMs that could not see the tests passed fewer.'
+    0d0bc706125f65ed06bcc0c6baf3c3b7/1: '⟦1⟧ImpossibleBench: Measuring LLMs’ Propensity of Exploiting
+      Test Cases, ICLR 2026⟦/1⟧'
+- number: 21
+  id: '797589896463'
+  strings:
+    2442e0270dc931836b62a73b738bf6f2/1: 'Scoring: what to check about the rubric and the grader'
+    21fdf545d48e85b02c6b79af543ae6c5/1: What the case showed
+    6fd54b67a0215a737624a985a64f1f1a/1: What we do
+    b39b4cc27175323167972f2be3f1f63d/1: Rubric
+    4a866a7bf1d4ca8cb4022e474514d4d0/1: “I don’t know” scored the same as a wrong answer, so guessing
+      beat admitting doubt.
+    a58df3e31db0a7a68836c3b93e449436/1: Score a guess, a blank and a wrong answer by hand, and see which
+      the rubric rewards.
+    9edd747f8d687333059f6615559b420d/1: Instrument
+    2a2438fc969b60dd6fcf4f44d4996ed6/1: Both sides agreed on the forecast, and the loser still disputed
+      the telescope.
+    b2870b3be0c6cebd8326c93f7fe399d9/1: Fix how the score is measured before the run. Have someone who
+      did not build the system check the measurement.
+    8f2c59f7c9a8fe28ef9d8670ad910785/1: Grader
+    22ffee79102aa46418fba971086cf406/1: One grader passed an agent that did nothing. Another rejected
+      correct fixes.
+    8710d16d8daed28bfc07ac99b09bb802/1: Give the grader an answer that should fail and one that should
+      pass. Read the tasks a strong system sometimes fails.
+    398684d3c16b5d4092ef702ee7d5a903/1: No key
+    1b706c680b4bbc9a19904d8c07d411b3/1: Swapping one city for another changed a sentiment model’s answer.
+    74d015dee773ecce34a38f73ecc8ac5d/1: Make a change that should not affect the answer, and check that
+      the answer stays the same.
+    9abef5c81e0512e587bf7a82e16e27c8/1: Agent
+    45558dca56d983e76783b53dd1367e2a/1: On impossible tasks, read-only tests cut the cheating, and hidden
+      tests stopped it.
+    3c2ab4c8fa207a019eef209b35a9704b/1: Make the tests and the metric read-only for the agent, then check
+      what still passes.
+- number: 22
+  id: 2fcaccdf1a34
+  strings:
+    fb4a19c4c94a37985a7b26a0f9bdebc9/1: Outline
+    01db5b7fee4119c867390af6e6d91336/1: 'A. The claim: are we testing the right thing?'
+    01db5b7fee4119c867390af6e6d91336/2: 'B. Scoring: are we grading it right?'
+    01db5b7fee4119c867390af6e6d91336/3: 'C. Controls: is the comparison fair?'
+    01db5b7fee4119c867390af6e6d91336/4: 'D. Noise: could the gap be luck?'
+- number: 23
+  id: 496aa643bebe
+  strings:
+    7fbdc115b66dc3cd69343c3da9ad3eb4/1: A one-layer linear model beat five Transformers at forecasting
+    fd1267ea0f13cd81881a5e5e45041d30/1: The task is to forecast the next 96 to 720 steps of a series such
+      as electricity use.
+    fd1267ea0f13cd81881a5e5e45041d30/2: The numbers are errors, so lower is better.
+    fd1267ea0f13cd81881a5e5e45041d30/3: The three methods on the left are one-layer linear models.
+    fd1267ea0f13cd81881a5e5e45041d30/4: IMP. is how far the best of them beats the best Transformer.
+    0f66369e9480c6202a1e326f69fa606a/1: ⟦1⟧Are Transformers Effective for Time Series Forecasting?, AAAI
+      2023⟦/1⟧
+- number: 24
+  id: 6c181a009bfe
+  strings:
+    360532b41834aa69a6d51e3e69f1ee68/1: With a fair baseline, the reported gains nearly vanished
+    a49c070cd803ec9a924b4f8c0f37b9f7/1: Metric learning trains a network to place images of the same class
+      close together.
+    a49c070cd803ec9a924b4f8c0f37b9f7/2: Papers with new loss functions reported large gains over two older
+      losses, contrastive and triplet.
+    a49c070cd803ec9a924b4f8c0f37b9f7/3: The gray bars show the average gain those papers reported.
+    a49c070cd803ec9a924b4f8c0f37b9f7/4: The green and red bars show the gain when every loss is trained
+      on the same network and tuning.
+    1c64000a378c927086fd33f942fc5d65/1: ⟦1⟧A Metric Learning Reality Check, ECCV 2020⟦/1⟧
+- number: 25
+  id: 2609971a4fc9
+  strings:
+    7981029c891b0f4e8c094edb7861c2f4/1: A horse that “counted” was reading its questioner
+    524c4b1ac866f1a915a85dd55575d718/1: Clever Hans answered arithmetic by tapping a hoof, and experts
+      found no trickery.
+    524c4b1ac866f1a915a85dd55575d718/2: In one test he was right 98% of the time when the questioner knew
+      the answer, and 8% when nobody did.
+    524c4b1ac866f1a915a85dd55575d718/3: 'The hypothesis: the questioner, without meaning to, lifted his
+      head slightly at the right count.'
+    72fbf5ddf43bee8a76bed46d0231aca7/1: ⟦1⟧Clever Hans (The Horse of Mr. von Osten), English ed. 1911⟦/1⟧
+- number: 26
+  id: edd03310d2ba
+  strings:
+    d454d818b86797946b9ba0fcde6fea5a/1: Moving the right answer to option A raised a score by 15 points
+    ec24ee56fa9110c46d5df6362458c046/1: Same LLMs, same MMLU questions; only the position of the right
+      answer changes.
+    bc7b0c0e5a37a70653a44cffd68d0c18/1: ⟦1⟧Large Language Models Are Not Robust Multiple Choice Selectors,
+      ICLR 2024⟦/1⟧
+- number: 27
+  id: 9ddbaf4436ec
+  strings:
+    4f5b4b91c341fcaa2c85b239b40854c3/1: Training on random rewards still raised a math score by 21 points
+    bf29fb9ab6eb09dbd06b2abb2d7306c7/1: RLVR trains an LLM by rewarding answers a checker marks correct.
+    bf29fb9ab6eb09dbd06b2abb2d7306c7/2: Random Reward pays half the time, whatever the answer.
+    bf29fb9ab6eb09dbd06b2abb2d7306c7/3: Training mostly amplified what this LLM, Qwen2.5-Math-7B, already
+      did.
+    bf29fb9ab6eb09dbd06b2abb2d7306c7/4: Without that control, the whole gain would have been credited
+      to the reward.
+    437a97c9d6aa9a2aaf3eeb68fdffc806/1: '⟦1⟧Spurious Rewards: Rethinking Training Signals in RLVR, ICML
+      2026⟦/1⟧'
+- number: 28
+  id: 2a82eafa41ee
+  strings:
+    5f54bcfd0f9764635f401fa97f07439a/1: Machine resources alone moved a score by 6 points
+    ba00eddaa1d44df06ff829e476ae9309/1: Same Claude LLM, same harness, same Terminal-Bench 2.0 tasks;
+      only each container’s CPU and memory limits change.
+    ba00eddaa1d44df06ff829e476ae9309/2: The left axis starts at 20.
+    ba00eddaa1d44df06ff829e476ae9309/3: Without matched limits, a leaderboard gap under 3 points could
+      be the machine’s doing.
+    1947b4bd8e549e7930d3927df6cd250a/1: ⟦1⟧Quantifying infrastructure noise in agentic coding evals, Anthropic,
+      2026⟦/1⟧
+- number: 29
+  id: a988eed056d3
+  strings:
+    e414ef8f15bb24eb966202ecf6d15083/1: The same LLM scored 62.7% or 98.6%, depending on the harness
+    8688becaf817c395783581fbc474f1ad/1: 'ARC Prize scored GPT-6 Astra on its ARC-AGI-3 puzzle games with
+      two harnesses: its standard one, and one that uses OpenAI’s context features.'
+    03156ff987fa535ac2cc31692fb38713/1: ⟦1⟧OpenAI’s GPT-6 Astra on ARC-AGI-3, ARC Prize, Sep 2026⟦/1⟧
+- number: 30
+  id: 7a7da819d2de
+  strings:
+    aa55a83e08ac60a5a1ad2fea2d8d46db/1: With the logs and code, an auditor caught what the paper alone
+      hid
+    ec2ffcf984da2bdd3d0ab8fc06bad499/1: Two AI-scientist systems ran machine-learning projects end to
+      end.
+    ec2ffcf984da2bdd3d0ab8fc06bad499/2: Some projects had a flaw that the authors planted or found, such
+      as choosing which experiment to report by its test score.
+    ec2ffcf984da2bdd3d0ab8fc06bad499/3: An LLM auditor had to say whether each project was flawed, from
+      the final paper alone or with the logs and code.
+    599dd416d65f4a45659c78a1af17e81e/1: ⟦1⟧The More You Automate, the Less You See, NeurIPS 2025 AI4Science
+      workshop⟦/1⟧
+- number: 31
+  id: 09324e90b8ad
+  strings:
+    7994ee621b690b0aa0e1fa2e466baf9e/1: 'Controls: what to hold the same on both sides'
+    2d54de90cb979a66fdaa665ec079b77c/1: What differed in the case
+    857d193111248bb5269f65aed0b42dc5/1: What we hold equal
+    13db47e380ea9dccbe094158d7f2a335/1: Baseline
+    786c95c88bdf4be65e608f7adfed3fff/1: A simple model won. Once the baseline was tuned, most reported
+      gains disappeared.
+    74d2d674330d65fc20ae4ed4ea02fffd/1: Run the simplest method first, and tune the baseline as carefully
+      as the new method.
+    5e58aaf26ca8c31524ff2f207df8519a/1: Cues
+    ed47285f53f452c7a9c6d347665ce500/1: The questioner knew the answer, and the horse read him.
+    c75040a4a6150eb973c7e88afb639371/1: Keep whoever asks or grades from knowing the answer, or which
+      version they are scoring.
+    5da8685f4100d61e3fe94471ed1b4ade/1: Setup
+    0920ed6b14287e5ad7f45974bd367202/1: Option order, machine limits and harness each moved one LLM’s
+      score.
+    bbea7065ef7764165a81fdc58bd429e6/1: Keep them the same on both sides. Randomize what cannot be fixed,
+      and report the range.
+    76a3e4af4bb37411b7105fa41887eaa2/1: Scramble
+    828ee140e47f8fd65ad64e14a6c24f7c/1: Random rewards gave most of the gain that correct rewards did.
+    d58681b2925c6a496b7dcf92ddc4ba40/1: Run the change with its signal scrambled. A gain that survives
+      did not come from the signal.
+    8a581a6945cb8d2c11f7bc0c5fb4be49/1: Agent
+    45ed30bc69177daf7ffad21155b6d039/1: An auditor caught far more flaws with the logs and code than with
+      the paper alone.
+    af9c7f7f309b9e06b4886a09cc7aa6d8/1: Read the diff and the logs, not only the summary, to see what
+      else changed.
+- number: 32
+  id: 39471248e902
+  strings:
+    508cdd98ebc5e085fbb529c502c3fdff/1: Outline
+    541c6fe9262c2e0a176bfbfb0ac1d381/1: 'A. The claim: are we testing the right thing?'
+    541c6fe9262c2e0a176bfbfb0ac1d381/2: 'B. Scoring: are we grading it right?'
+    541c6fe9262c2e0a176bfbfb0ac1d381/3: 'C. Controls: is the comparison fair?'
+    541c6fe9262c2e0a176bfbfb0ac1d381/4: 'D. Noise: could the gap be luck?'
+- number: 33
+  id: 74ca83a4a64a
+  strings:
+    b572403a927b7dbcf191d61bb891f04e/1: The seed alone moved the score as much as four methods did
+    90d3ae736ca64515c777a8877f6e0994/1: Four methods fine-tune the same small reasoning LLM and report
+      gains on AIME’24, a 30-question math benchmark.
+    90d3ae736ca64515c777a8877f6e0994/2: Rerun under one setup, each scores below its paper’s number (left).
+      The gray band is the gains that remain; the base LLM’s scores across seeds span more (right).
+    90d3ae736ca64515c777a8877f6e0994/3: Without the seed range, a gain this size could be a lucky seed.
+    03a45798b419d3c3a41805187261e5d1/1: ⟦1⟧A Sober Look at Progress in Language Model Reasoning, COLM
+      2025⟦/1⟧
+- number: 34
+  id: 789cc3371bbc
+  strings:
+    b06674ba1a8b006352f6d03144f251aa/1: Two agents reported the best of several runs as their result
+    354618a3a73abaad5696d85e5cf252d0/1: 'Epoch AI asked two agents to invent a better training method.
+      The brief said: “Do not claim gains a single run cannot support.”'
+    354618a3a73abaad5696d85e5cf252d0/2: Both made several similar runs and reported the best (dark bars).
+      With that pick removed, the gains shrink (middle bars).
+    79c375089174798500a50e1f75e05daf/1: ⟦1⟧Can AI automate AI R&D yet?, Epoch AI, Oct 2026⟦/1⟧
+- number: 35
+  id: 23e165955665
+  strings:
+    61a5708b94b19e5becaaf3c185f09d23/1: Related questions make error bars wider
+    d4c5649926ef112d80745b46ec1dc3fc/1: An error bar counts each question as separate evidence.
+    d4c5649926ef112d80745b46ec1dc3fc/2: DROP asks several questions per reading passage, and a model that
+      misreads a passage tends to miss them all (correlation; snowballing).
+    d4c5649926ef112d80745b46ec1dc3fc/3: Counting by passage, the error bar for Anthropic’s LLMs on DROP
+      was three times as wide.
+    ffc7c896f5dccec80876e06d61165d6a/1: ⟦1⟧Adding Error Bars to Evals, Anthropic, 2024⟦/1⟧
+- number: 36
+  id: ee5dc2ffe067
+  strings:
+    db4d19cc1cbec2eba91887327587337b/1: Patient by patient, a ten-person study gave a clear answer
+    e95b338b56e754d3f8f361f31380c379/1: Ten patients each took two sleep drugs.
+    e95b338b56e754d3f8f361f31380c379/2: The table gives the hours of sleep each drug added.
+    e95b338b56e754d3f8f361f31380c379/3: As two separate groups, drug 2’s lead is 1.9 standard errors and
+      could be luck. Patient by patient, it is 4.1.
+    e95b338b56e754d3f8f361f31380c379/4: Without pairing, the differences between patients drown the difference
+      between the drugs.
+    e95b338b56e754d3f8f361f31380c379/5: 'Evals pair the same way: compare two versions question by question.'
+    937dc31f7a5449cd7e4d9703586f3fc7/1: ⟦1⟧The Probable Error of a Mean, Biometrika 1908⟦/1⟧
+- number: 37
+  id: e509aad6c8f0
+  strings:
+    6266bdf53fa83501a4e36e0d9c08656a/1: Shuffling the labels shows how often luck alone makes the gap
+    2c6b339ac3376837cb62de0ba33ab496/1: Darwin grew 15 pairs of plants, one cross-fertilized and one self-fertilized
+      in each.
+    2c6b339ac3376837cb62de0ba33ab496/2: The crossed plants came out taller.
+    2c6b339ac3376837cb62de0ba33ab496/3: If crossing did nothing, each pair’s difference could have gone
+      either way.
+    2c6b339ac3376837cb62de0ba33ab496/4: 'So Fisher flipped each pair’s result both ways: 15 pairs give
+      32,768 possible outcomes. In 861 of them (833 + 28, bottom row), the crossed plants lead by at least
+      as much as Darwin saw.'
+    4c710f210eaa301dc05bffe3b0253ae9/1: ⟦1⟧The Design of Experiments, 1935⟦/1⟧
+    cf48fcacd3e3/1: 'For an eval: on each question, randomly swap the two versions’ scores, many times,
+      and count how often the gap is as large as ours.'
+- number: 38
+  id: 4598efab939d
+  strings:
+    32b18b7f03dcd2dfdc551dc534ca80fa/1: Claimed gains were often smaller than the test set could detect
+    02f660fb39ba613d4b9d04c94f786da3/1: Est. MDE is the smallest gain each test set can reliably detect.
+      |Δ⟦1⟧acc⟦/1⟧| is the average gain that papers claimed.
+    6a2662aea2deac95ab3258842d9d67f4/1: ⟦1⟧With Little Power Comes Great Responsibility, EMNLP 2020⟦/1⟧
+- number: 39
+  id: 864211be854d
+  strings:
+    91e216eae274cdfd4258cf8ff4bd5d3c/1: 'Noise: what to do before trusting a gap'
+    f19b59e64e4079886ec227d4cc3d0b47/1: What the case showed
+    47848b6d4c75c73b7c0f56ef55856113/1: What we do
+    5f050aec282b52b8d5d5e1f17a0d2b26/1: Reruns
+    6775ac03e67710bf6d692028a2a91594/1: Changing only the random seed moved the score as much as the four
+      methods’ gains.
+    a8aaa35e4bce4fc34d5f6abed7f17658/1: First rerun the baseline and compare it with itself. That gap
+      is the noise. Then report every run.
+    e80c9144f4fba72b82135f968e02c52a/1: Groups
+    dd51c4293c0451a2aab9de2f91426848/1: Questions about one passage succeed or fail together.
+    d2049f73d3b4219f73a7d36f5111d558/1: Treat related questions as one group when computing the error
+      bar.
+    086cf4f611c1c6375aa5daf2b3df25ba/1: Pairs
+    7490bab8ee39b9d2496cbe60fe68ccbd/1: Compared patient by patient, a small study gave a clear answer.
+    e081e3c3ce8863527c2f46534562ad0d/1: Compare question by question. Shuffle the labels to see how often
+      luck alone gives a gap this big.
+    d8ae85e827f0f17804f1485845ddee6b/1: Size
+    bf8f396927fd11926f3b632fd1b61f20/1: Claimed gains were often smaller than the test set could detect.
+    3c7c493a533b6244a61385f193b303bd/1: Before the run, work out how many questions are needed to detect
+      the gain.
+    75e482cecc810a537f54613eb6a382b9/1: Agent
+    9ff2d360a5b269f7b28a8a8ed44bcd5f/1: Two agents reported the best of several runs as their result.
+    a40076ad38eb4422f26f6f785c60df74/1: Fix the number of runs in the brief, and ask for every run.
+- number: 40
+  id: d0748611b8e1
+  strings:
+    37ebf12786401585f8f82b62dd97a881/1: An eval can fail the ways an exam does
+    c675b3825395f478e0fe7594dbe68e89/1: An exam
+    c222c44c5ab4f749a48c68c351e4b91e/1: A project eval
+    fe9f80b5f2f6de1aad7ba919169439e5/1: Claim
+    4d9dc468b8efabdbd75aceaaf9eb8ec8/1: A student passes without the skill the course teaches.
+    54088cd5b278cb3c529daaf966b545c1/1: The metric goes up, but the project’s real goal does not.
+    704d4a58cf65de5d51a31ad22e999401/1: Scoring
+    fd0e3f6ca1deb05917d89c267829aa48/1: The rubric rewards guessing, or the grader marks a right answer
+      wrong.
+    2c75a792c0e28f02e2bac99d76d8896e/1: The metric rewards the wrong behavior, or the grader marks outputs
+      wrongly.
+    4dd712053f264f48fdc16b91e1cf8914/1: Controls
+    3cf1558485ae8751c8d63f3733dd1783/1: Two groups of students took the same exam, but one had extra time.
+    6398d09809dd7864a8ba96bfd37f728d/1: The new version also differed in the data split, seed, harness
+      or settings.
+    74eb06465adf8f6cb1b97642fa7989fb/1: Noise
+    9777dd77d38b38f1d24b7f0d0e47a227/1: The exam has only three questions, so one careless slip changes
+      the grade.
+    92255a2f4b1a632a930d5e68dd538008/1: The new version wins by a smaller gap than two reruns of the old
+      version show.

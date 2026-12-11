@@ -1,0 +1,329 @@
+{
+  "ce31fe1a513b/b73b7e0a251d5c219b559cc0e3b83d80/4": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/agency-with-ai/materials\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "ce31fe1a513b/2b825a059a825019a7d045dc5ae126db/1": {
+    "tokens": {
+      "⟦1⟧": "<em>",
+      "⟦/1⟧": "</em>"
+    },
+    "attribute": false
+  },
+  "37fbce308382/60ce17fd5341d07d25710b8e57eab5c2/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "37fbce308382/72d52ff28da1397642a773cc5c14ae53/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "37fbce308382/80dab7fd45e897c3ff523af964e55316/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "37fbce308382/3e63db7c9e51b1e8e2845ab610763b33/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "335a58cc52e8/4678e44ef8720721d972efd54468b9ee/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1207/s15516709cog2605_1\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "8876d84aac0a/f9992e3f4b2fb5756fdc144525a936f8/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://plato.stanford.edu/archives/fall2025/entries/understanding/\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://doi.org/10.1111/nous.12092\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "57cac079c327/d25f006bb1eda467f649a3e670be921c/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1037/xge0000070\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "83c8fa5ed025/38cfce495df5cb4dff23b41c21072694/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1073/pnas.1821936116\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "ac06b6cbc696/bda1f14621fba05b0b5f633d3f738b04/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1111/j.1467-9280.2006.01693.x\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "6c5073f9aab2/4bd54849388ecde4b03d2f85b1d1d15b/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://digital.archives.caltech.edu/collections/Images/1.10-29/\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "07227f8fcd44/64e41490c21d7de96c87441d526824a3/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1017/S0140525X00005756\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "07227f8fcd44/8f482100a6543bc8c9747d57f7b28d1b/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1073/pnas.0904433106\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "8b3b7f5da3c4/f243c0cf0670ae8b7a6f783eaa5f7193/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://alpo.ge/remark.pdf\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "9f1d439cdd07/490ba3c95cde717043ef5368cfcea6f0/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "4f8473c81506/a84ac4bab793e571b101ec0c73590455/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "1f5aea455360/99a11c4696ca38578b6a5a2e92e2a399/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2610.06783\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://arxiv.org/abs/2610.15663\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/2⟧": "</a>",
+      "⟦3⟧": "<a href=\"https://arxiv.org/abs/2610.42012\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/3⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "0ba7863c2a21/bcf391ceda4747f1c3f95f52f677d7b7/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://blog.computationalcomplexity.org/2026/11/why-read-proofs-anymore.html\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "905082ec953d/c35881d347d3e30a70efedf288bd8b6a/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/math/9404236\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "9ca66c15d0b3/91b1ee29fabe064be5f1fff30aec2e8d/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2608.16753\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "acb3c53354ea/a874e0b0c1fb04b03427b4dbc70f7f9c/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1126/science.1248506\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "cd13c584f622/1163c231af6570a1da1b4a42d8add46a/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1145/2783258.2788613\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "1c94c600476e/06663df15fb09bbf6a437a1169726eab/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1079/pns19530050\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "cb99db25c61c/dd772d2b79053675573564ce9ee97368/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://bea.aero/fileadmin/documents/docspa/2009/f-cp090601.en/pdf/f-cp090601.en.pdf\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "1cef3ef21569/237110987f130cf187d2a4f7a46084d1/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.gao.gov/products/gao-09-385\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "ccb90a75b698/efafa79bca82bcb43493dea45854456d/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1016/0165-6074(85)90032-8\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "5f8919ceb7f4/ca2d06e7fd4dc866796c04307d06284c/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://openai.com/index/scientific-computing-agentic-ai/\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "6e5dfddccf67/187cd1ad57bf93af8bc892e64429630e/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://openai.com/index/scientific-computing-agentic-ai/\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "524505c5fba5/ab26bc9320b4713e0f5f56d9d0fec01c/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://blog.computationalcomplexity.org/2026/11/how-will-we-judge.html\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://njbergam.github.io/tcs-hiring-statement/\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "0ede05e8cb57/3f9a1c27b84e4d06a5c2e7190bd46f58/1": {
+    "tokens": {
+      "⟦1⟧": "<em>",
+      "⟦/1⟧": "</em>",
+      "⟦2⟧": "<mark style=\"background-color: #ffef99; color: inherit;\">",
+      "⟦/2⟧": "</mark>"
+    },
+    "attribute": false
+  },
+  "0ede05e8cb57/6c406471bff9/4": {
+    "tokens": {
+      "⟦1⟧": "<em>",
+      "⟦/1⟧": "</em>"
+    },
+    "attribute": false
+  },
+  "0ede05e8cb57/d3589dd76ca2a4d1e0ecd99891c13d33/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://en.wikipedia.org/wiki/Zen_and_the_Art_of_Motorcycle_Maintenance\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "303730b2a16c/4d6dc873db4e74a0634ea575ef83af0b/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.thenewatlantis.com/publications/shop-class-as-soulcraft\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "0ecd8e8bf836/62804129fd3e7b216c4ebe7a6d06d8bf/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1016/0005-1098(83)90046-8\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "ee667ec78b76/84c0ec36f2db4b3696dea1f11bb6a580/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1111/j.1467-9280.1992.tb00029.x\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "4957a40d6216/d7fcbbe1f13ead50c2052b78d1efbdbd/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1109/TSE.2026.3679627\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "501e7ab9e65b/341b372c8db39f1ca7ae37d888cb12dd/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1073/pnas.2422633122\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "87f1855581fd/03efb08cbcc13406641ec7e338b1d217/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2601.20245\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "f0477adc3b9b/0a24d1c6c36d99f922ddad03d2110e20/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1007/978-3-031-98459-4_5\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "b9d869533bfb/e8b1c0746cfefbcbb711735dd8f95565/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://antirez.com/news/159\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://antirez.com/news/169\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "d6b4721e5a9d/542f61327d17d6cdb59703a1bab2fb42/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.18653/v1/2025.acl-industry.60\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "90f968d3f379/c34fe81b3ab86c8e38bacc957847b47a/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1126/science.1165919\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "be8be2dfec61/23666facf73791a84a91bb013fa856d7/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1145/1145287.1145293\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "9eb2ba7294a1/bc12bb27311137b699555d7018c94186/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1177/0956797616662271\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  }
+}

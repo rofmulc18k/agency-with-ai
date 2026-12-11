@@ -1,0 +1,409 @@
+title: '6.S950 - Agency with AI (Fall 26) - Lecture 1: What This Course Is'
+slides:
+- number: 1
+  id: w01-title
+  strings:
+    7352ad4a9bad5e54ff0e8c18199e9828/1: 'Lecture 1: What This Course Is'
+    4adae2185a3b6d0b98db39f2a92b2672/1: Shen Shen
+    4adae2185a3b6d0b98db39f2a92b2672/2: Sep 15, 2026
+    4adae2185a3b6d0b98db39f2a92b2672/3: 2:30pm, Room 37-212
+    4adae2185a3b6d0b98db39f2a92b2672/4: ⟦1⟧Slides in PDF⟦/1⟧
+    dade95a88b18/1: ⟦1⟧Effective AI use in applied machine-learning projects⟦/1⟧
+- number: 2
+  id: e858e4857ee4
+  strings:
+    4141242bcb61/1: What motivated this course
+    b871f396362d/1: 'Over the years, recurring questions we get about 6.390:'
+    b871f396362d/2: why so nitty-gritty, so much math, so "bashy" assignments
+    b871f396362d/3: why not more applied ML (a few of our own staff agree)
+    d94046ae294f/1: 'For a long time, our reasoning:'
+    d94046ae294f/2: 6.390 is about the fundamentals
+    d94046ae294f/3: without the nitty-gritty math, we can't understand the system
+    d94046ae294f/4: without coding and knowing the bashy gotchas, we can't spin up a proper test
+    d94046ae294f/5: (not to mention math and coding are fun!)
+    84140c9851fd/1: 'Now, I think AI fluency and agency with AI are increasingly fundamental too:'
+    84140c9851fd/2: from my own AI use, and what I see in students, staff, and colleagues
+    84140c9851fd/3: from how the field has been moving
+- number: 3
+  id: 1d39116ab491
+  strings:
+    36789e17e8b5/1: 6.390 internal Who-Has-Felt-What feedback
+    fe843aa59c3c/1: When I first started using agentic AI, it was for routine tasks
+- number: 4
+  id: 15c5252c0be7
+  strings:
+    ec307303eac0/1: TA asks, bot ships quickly
+- number: 5
+  id: 27f366bcdd6d
+  strings:
+    66e31dc7e545/1: Brainstorm for analogies
+    dcf8b0ca2927/1: 'Routine usage:'
+    dcf8b0ca2927/2: strategize for story arc
+- number: 6
+  id: 2e8af67d6d80
+  strings:
+    0c05719e60e3/1: A local LLM +RAG
+    0c05719e60e3/2: helps analyze, diagnose common mistakes, and format
+    0c05719e60e3/3: materials
+    1e80fa49535d/1: Notation guide
+- number: 7
+  id: 240b44054393
+  strings:
+    6282e05b8a93/1: Policy clarifications for staff
+- number: 8
+  id: c32e56e4a757
+  strings:
+    4952569bde15/1: bot points to wiki
+- number: 9
+  id: 6727f5db8c1b
+  strings:
+    833e78e8512a/1: Same concept, but I could afford to explore more because iteration was cheap.
+    05c51134ff2b/1: 2024, manually coded in 4 nights
+    39d484e09dda/1: 2026, vibe coded in 30min, over 10 designs
+    39d484e09dda/2: (and I verified correctness)
+- number: 10
+  id: 2e1ba46b8bef
+  strings:
+    58dd80b58b8a/1: Inspiration from podcast
+    58dd80b58b8a/2: Generate a podcast from my notes and slides
+    58dd80b58b8a/3: The back-and-forth surfaced ⟦1⟧hand-off moments⟦/1⟧ I wouldn't have thought of alone
+    58dd80b58b8a/4: to change tones
+    58dd80b58b8a/5: to invite questions or reflection, or
+    58dd80b58b8a/6: to go on quick tangents
+    6006703bf8e5/1: Text
+    60f29b302089/1: gradually, AI became more deeply integrated in the creative and managing work
+- number: 11
+  id: 659619fa6c3e
+  strings:
+    d2d41ed524a9/1: 'Delivery coach: automatically critiques how I delivered, not just what I said.'
+    9e9c38865901/1: A feedback loop no colleague or TA could ⟦1⟧practically⟦/1⟧ provide.
+    35a95cb5ef21/1: s26-lec5
+    35a95cb5ef21/2: s26-lec6
+    35a95cb5ef21/3: Change
+    35a95cb5ef21/4: uh + um
+    35a95cb5ef21/5: '"um" alone'
+    7271f06400ab/1: 'e.g. diagnose when and why I use filler words, give personalized tips, and continue
+      to auto-monitor Panopto recordings on schedule:'
+    b841c370dcba/1: similarly for accent and grammar fixes (e.g. I never knew I used to pronounce `error`
+      wrong...) 
+- number: 12
+  id: d0633a19b3f6
+  strings: {}
+- number: 13
+  id: c3661abfed95
+  strings:
+    8a71a54a6e4b/1: 'Anigans: my (very virtuous) horcrux '
+    5aa7e9464d06/1: private, secure distillation of my knowledge
+    4cb06e618411/1: logistics
+    e6b9cc614012/1: notation, formatting
+    0bc02feaf1a6/1: data analysis
+- number: 14
+  id: a16466761592
+  strings:
+    9b0d4fafbbef/1: A skill to keep me informed, and help me navigate the field
+    9b0d4fafbbef/2: in creating this course
+- number: 15
+  id: 55c3ff702b6f
+  strings: {}
+- number: 16
+  id: f36807ffc9be
+  strings:
+    c17b5e554df7/1: Multi-agent orchestration and handoff
+- number: 17
+  id: fc720e1c2ecc
+  strings:
+    6ae5547cded8/1: ⟦1⟧Scientific-computing in the age of agentic AI, July 2026⟦/1⟧
+    78892081a32b/1: the same "broadening" and "more high-level" shift in the field
+- number: 18
+  id: 914b99dc26c1
+  strings:
+    873344dbe7a1/1: ⟦1⟧Scientific-computing in the age of agentic AI, July 2026⟦/1⟧
+- number: 19
+  id: b8d6b5951a25
+  strings:
+    97fc0c80d246/1: ⟦1⟧Scientific-computing in the age of agentic AI, July 2026⟦/1⟧
+- number: 20
+  id: 13de27c05a8a
+  strings:
+    42ac5f72440a/1: two months later
+    42ac5f72440a/2: ⟦1⟧Research Acceleration View-Inside-Open⟦/1⟧⟦2⟧AI, Sept 6, 2026⟦/2⟧
+- number: 21
+  id: 4786314560ff
+  strings:
+    cd34001d6afa/1: ⟦1⟧research acceleration view inside openai⟦/1⟧⟦2⟧, s⟦/2⟧⟦3⟧ept, 2026⟦/3⟧
+- number: 22
+  id: c2cf2bd8934b
+  strings:
+    5d54eb18a98a/1: ⟦1⟧research acceleration view inside openai⟦/1⟧⟦2⟧, s⟦/2⟧⟦3⟧ept, 2026⟦/3⟧
+- number: 23
+  id: 628ee5f890a8
+  strings:
+    abb9717b7061/1: ⟦1⟧research acceleration view inside openai⟦/1⟧⟦2⟧, s⟦/2⟧⟦3⟧ept, 2026⟦/3⟧
+- number: 24
+  id: 76c1ace2342a
+  strings: {}
+- number: 25
+  id: cf51e4ee5ccd
+  strings:
+    52cf7e157351/1: Part of the Navier–Stokes and AI Story
+- number: 26
+  id: 1e38f4b55898
+  strings:
+    d2c8fd42033a/1: 'aside: what''s Lean?'
+- number: 27
+  id: 7976aca2a371
+  strings:
+    7e73e2b7917e/1: math as a graph
+- number: 28
+  id: bc3cc8233444
+  strings:
+    9dac99a001c0/1: LeanDojo
+    ea6ffe28df86/1: Formal verification, theorem proving automation, software correctness.
+- number: 29
+  id: 5fe4e61ba8b3
+  strings:
+    bee3588aaab3/1: ⟦1⟧terrytao.wordpress.com, 11 Sep 2026, the declaration⟦/1⟧
+    bee3588aaab3/2: who gets the credit? 25 Fields Medallists, Sept 11, 2026
+- number: 30
+  id: e142fe7ddee6
+  strings:
+    38fcdf51be29/1: ⟦1⟧claymath.org/news/navier-stokes-announcement⟦/1⟧
+    38fcdf51be29/2: review, deliberately unhurried. Clay, 11 Sep 2026
+- number: 31
+  id: 75200d23d511
+  strings:
+    214793b6cd30/1: ⟦1⟧mathstodon.xyz/@tao/117237320796901560⟦/1⟧
+    214793b6cd30/2: open problems, mined non-renewably. 8 Sep 2026
+- number: 32
+  id: 394c62ea802d
+  strings:
+    e467e1bd7377/1: ⟦1⟧terrytao.wordpress.com/2026/09/12/after-math⟦/1⟧
+    e467e1bd7377/2: an answer, not a solution. guest post, Sept 12, 2026
+- number: 33
+  id: 09d6a7595354
+  strings:
+    eccedcb53f95/1: ⟦1⟧mathstodon.xyz/@andreasthom/117240535270608201⟦/1⟧
+    eccedcb53f95/2: did our chats train the model that solved it? 9 Sep 2026
+- number: 34
+  id: 3d52060b54c2
+  strings:
+    f236942ae568/1: is a formal proof nobody understands a solution? is it an answer or a solution?
+    f236942ae568/2: what really is the skill we pass on?
+    f236942ae568/3: how do we train the next generation of scientists? (none of the system engineers were
+      traditional mathematicians) and engineers?
+    f236942ae568/4: what role does human play? (⟦1⟧AI wrote a proof that took mathematicians quite some
+      time to verify)⟦/1⟧
+    f236942ae568/5: who gets the credit? what does the credit even mean?
+    f236942ae568/6: 'related points: good open problems are being mined "in a non-renewable fashion";
+      25 Fields Medallists: AI labs'' goals and the (math) field''s are "severely misaligned"; data security;
+      etc'
+    1df0155617fc/1: '"Our students won''t be replaced by AI but they will be replaced by students who
+      use AI well. "'
+- number: 35
+  id: 112dcba42522
+  strings:
+    06957802e8a7/1: What counts as 'effective' AI usage?
+- number: 36
+  id: 0420086a1d08
+  strings:
+    2d222914bbe2/1: What counts as 'effective' AI usage?
+- number: 37
+  id: ddb929e7171f
+  strings:
+    4d304562f8d0/1: What counts as 'effective' AI usage?
+- number: 38
+  id: 4faad10920c0
+  strings: {}
+- number: 39
+  id: fd228a6ab36f
+  strings: {}
+- number: 40
+  id: 4529da37e86d
+  strings:
+    e06feaba1258/1: 6.390 fall26
+    e06feaba1258/2: course repo
+    9cad8f8be189/1: my contribution  is increasingly in PR review than commits
+- number: 41
+  id: 9fc419e169c1
+  strings:
+    10ee7e253f2d/1: my personal demos repo
+    f70ce84b7b36/1: even more so for visual demos, with anigans self-improve and spawn out (pure) css
+      designs
+- number: 42
+  id: 5b7de58b77d8
+  strings:
+    ecf67b047cbb/1: '"Is Jane Street wrong about OLS formula?"'
+    aecada02c563/1: '6.390 teaches:'
+    00b8f844fcc5/1: AI allowed me to rewrite in our notation, land the provocative joke cleanly
+    fb202827c8a7/1: The shirt formula only works for vector cases. But it also uses a different notation.
+    fb202827c8a7/2: In old days, I'd abandon the idea.
+- number: 43
+  id: 75f321940b63
+  strings: {}
+- number: 44
+  id: 55369df53ca6
+  strings:
+    13723a78f8ef/1: not all sunshine
+- number: 45
+  id: 196abd81637a
+  strings:
+    8b69c62692f0/1: do i talk like AI now? 
+- number: 46
+  id: 7cb2545613a5
+  strings:
+    428a77d467fb/1: I was seriously embarrassed
+    977baab46e30/1: This course's repo still goes through the cycle of  
+    977baab46e30/2: slop-> cleaned-up -> polish -> slop again (every time the field moves again... 🥹)
+- number: 47
+  id: w01-three-outcomes
+  strings:
+    b052a3ca68f15cdfa74a560fc68714d8/1: What counts as good AI use?
+    66d312a169db5f45810808ceb01f9a2e/1: ⟦1⟧Time?⟦/1⟧
+    7fc5a8dbf2e85ee1a1437fad0a93bf0d/1: How long did the whole task take, including checking?
+    0ada8159ab54522a925f58b3bd7132b0/1: ⟦1⟧Quality?⟦/1⟧
+    4b28573340165aed91fd8553c2f06a63/1: Does the result meet the requirements?
+    57085f2e82e2583f953104ce54c4f77c/1: ⟦1⟧Learning?⟦/1⟧
+    3fcbd3165b6953368961de542f02a7a1/1: What can we do on the next task without AI?
+- number: 48
+  id: cf108a35801d
+  strings:
+    7aae4ebcb980/1: Faster?
+    fb365abb68c9/1: ⟦1⟧METR randomized study, 2025⟦/1⟧
+    fb365abb68c9/2: ⟦1⟧2026 follow-up leans faster⟦/1⟧
+    492bc70a1d13/1: '"Better"?'
+    35ee89237f23/1: ⟦1⟧Four-group writing study, 2024⟦/1⟧
+    e8db7f128050/1: Learning new skills?
+    cbd697a2374b/1: Fluency and memory, 2012 Effort and strategy choice, 2019
+    9a2abb947671/1: No up-to-date, large-scale, peer-reviewed, well-controlled, and widely accepted study
+      that my agents or I could find…
+- number: 49
+  id: 9f3dbb65a19a
+  strings:
+    49e5015afe5a/1: Poll
+- number: 50
+  id: w01-taste-pair
+  strings:
+    bb7c3a8a20424e2da17996b791aea29b/1: '⟦1⟧the with/without design pair: usehallmark.com⟦/1⟧'
+    a2d8bc6afc43/1: exercised judgement or not
+    a2d8bc6afc43/2: is almost objectively obvious
+- number: 51
+  id: 6cde5927a83f
+  strings: {}
+- number: 52
+  id: 4eab51b25a9a
+  strings: {}
+- number: 53
+  id: 20f078dba4e8
+  strings:
+    c1cae31dc181/1: ⟦1⟧⟦2⟧ORAL⟦/2⟧⟦/1⟧
+    c1cae31dc181/2: A dialogue; the Analects; Plato
+    4dc4eefbcbb3/1: ⟦1⟧⟦2⟧PRINT⟦/2⟧⟦/1⟧
+    4dc4eefbcbb3/2: A marked-up book. A page of notes.
+    75596c36e929/1: ⟦1⟧⟦2⟧INTERNET⟦/2⟧⟦/1⟧
+    75596c36e929/2: A search page.          A forum thread.
+    309eb4f31620/1: ⟦1⟧⟦2⟧AI⟦/2⟧⟦/1⟧
+    309eb4f31620/2: A model explaining it on demand.
+    f01d4acb62de/1: Something got replaced; something got inherited. 
+    a1e353195ddd/1: Slide rules and mathematical tables, hot-metal typesetting, punch cards all gone
+    421aaebdafd7/1: But we still use paper handouts together with slides in e.g. 6.390 recitations
+    fccc4d2000b7/1: Put on our ML engineers hat and try to learn from experiences and historical 'data'
+- number: 54
+  id: 7d9611e4026b
+  strings:
+    8ff576e5bea3/1: ⟦1⟧GAVE⟦/1⟧
+    778f018b06e0/1: ⟦1⟧COST⟦/1⟧
+    f1722b9798f7/1: ⟦1⟧Oral⟦/1⟧⟦2⟧⟦3⟧a recorded dialogue⟦/3⟧
+    dbdadc75b4e1/1: The answer shaped to you, from a teacher who knew you.
+    8b99a4986fbe/1: 'Scale: few students per teacher; knowledge died with them.'
+    33db3a8de5e6/1: ⟦1⟧Print⟦/1⟧⟦2⟧⟦3⟧a marked-up book⟦/3⟧
+    89427db65d7e/1: 'Persistence and reach: one book, a thousand strangers.'
+    f1449422ce56/1: No answering back; sitting with not-knowing built understanding.
+    f0678c5a49e3/1: ⟦1⟧Internet⟦/1⟧⟦2⟧⟦3⟧a search page⟦/3⟧
+    b82c1dfd9c7d/1: Breadth and speed.
+    fdb3c49232c4/1: Deep reading; the skill became judging sources.
+    3ea7c6e6c692/1: ⟦1⟧AI⟦/1⟧⟦2⟧⟦3⟧a model, on demand⟦/3⟧
+    b50e7d721d76/1: A tireless collaborator; you never feel slow.
+    2904ccdd2e85/1: The act of production, the part that built deep understanding.
+    e726f6865ca7/1: 'And the accidents: nothing you were not looking for finds you.'
+    b19e5c7b3cbd/1: What did each make ⟦1⟧easy⟦/1⟧? What did each let us ⟦2⟧skip⟦/2⟧?
+- number: 55
+  id: c6d897f00a83
+  strings:
+    eb4c1cc20059/1: understand AI terms we encounter in a historical context
+- number: 56
+  id: 468b2fb1b7d4
+  strings:
+    2df682e7927a/1: MODULE
+    e5e49dafb1e9/1: LECTURES
+    bc0705f44080/1: ⟦1⟧Module 1 · framing & reading⟦/1⟧
+    c07c0288ec9b/1: Lec 1 what this course is
+    c07c0288ec9b/2: Lec 2 reading matters
+    784f27f817ef/1: ⟦1⟧Module 2 · build & craft⟦/1⟧
+    a92954cb6239/1: Lec 3 build from scratch
+    a92954cb6239/2: Lec 4 specs before prompts
+    a92954cb6239/3: Lec 5 git makes a diff
+    a92954cb6239/4: Lec 6 the abstraction ladder
+    d781b16e2eb4/1: ⟦1⟧Module 3 · data & evaluation⟦/1⟧
+    6045460daaae/1: Lec 7 outsourced data
+    6045460daaae/2: Lec 8 the math beyond vanilla transformers
+    6045460daaae/3: Lec 9 evals as experimental design
+    6045460daaae/4: Lec 10 auditing the artifact and the judge
+    55eb771af222/1: ⟦1⟧Module 4 · measurement & synthesis⟦/1⟧
+    7e99c3751f64/1: Lec 11 what the human had
+    7e99c3751f64/2: Lec 12 closing arguments
+    9a2e4eaea8bf/1: 'Modules follow an applied ML project pipeline:'
+- number: 57
+  id: 901debdea327
+  strings:
+    993cfe82367d/1: Grading
+    430007a104a9/1: Project and portfolio checkpoint in Week 6, the week of October 26.⟦1⟧AI use is not
+      graded by amount. We must be able to justify the work.
+    975061c9f8aa/1: ITEM
+    1751c7117b5b/1: WHAT IT IS
+    f8cdddaeb076/1: ⟦1⟧Lab checkoffs⟦/1⟧
+    589e9c1ef38d/1: Similar to those in 6.390 and 6.101. We typically check off in pairs, but each of
+      us receives credit for our own work and explanation. Due in session.
+    b8b8a0f52a32/1: ⟦1⟧Project⟦/1⟧
+    c62d4da3cae9/1: Existing UROP or MEng projects are fine. We first confirm our advisor is okay with
+      sharing parts (the question, data, or code) with staff and other students as the coursework requires.
+      Without a project, we can ask staff for sample ideas.
+    19731008dd77/1: ⟦1⟧3 skills⟦/1⟧
+    19731008dd77/2: portfolio
+    b5f27b5eaae1/1: ⟦1⟧ files extracted from our own workflow. A skill file gives an agent reusable instructions
+      for a workflow.
+    e7f45e72c1b3/1: ⟦1⟧3 use cases⟦/1⟧
+    e7f45e72c1b3/2: portfolio
+    c1ef3c3d0c89/1: Examples of our own AI use that support a claim the course made, or challenge it.
+- number: 58
+  id: w01-learning-objectives
+  strings:
+    6c2c23eeb84252d28ff1cc032301df1b/1: Learning objectives
+    d36cd9e11ae75acbb30394823151d133/1: 1. How to use agentic AI tools.
+    1c240562ae9f521887537ed561f822c9/1: 2. Explain where and why they work well.
+    0a86e8db051f555aa9f8295b33ad7a58/1: 3. Explain where and why they fail by construction.
+    6534fc53ba0656cd815c4cd9c8b641fe/1: 4. Use that understanding to decide what to delegate, verify,
+      redirect, or do ourselves.
+- number: 59
+  id: 877e894aa3d2
+  strings:
+    0ba4b05d2275/1: '"Education is what remains after one has forgotten everything one learned in school."'
+    0ba4b05d2275/2: — often attributed to Einstein
+    0ba4b05d2275/3: If AI accelerates the forgetting, our job is to be more deliberate about what we want
+      to remain.
+    e6fa99e685dd/1: For me, what I want to remain is not knowledge, or skills per se, but the capacity
+      to exercise ⟦1⟧judgment⟦/1⟧, and the ⟦2⟧motivation⟦/2⟧ to want to.
+- number: 60
+  id: w01-venn
+  strings:
+    110036623481/1: Delegating work leaves us responsible for the decisions about what to claim and what
+      to do next.
+- number: 61
+  id: 06553677ec56
+  strings:
+    bc1b45fb3175/1: in lab1, we will revisit k-NN
+- number: 62
+  id: b3b46ad7052c
+  strings: {}
+- number: 63
+  id: a082d2fa7d89
+  strings: {}

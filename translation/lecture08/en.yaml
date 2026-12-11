@@ -1,0 +1,464 @@
+title: '6.S950 - Agency with AI (Fall 26) - Lecture 8: Double Duty (AI as Generator and Judge)'
+slides:
+- number: 1
+  id: df98e87dba39
+  strings:
+    82e2f0a40f20d0b42790192948bb9d6d/1: 'Lecture 8: Double Duty (AI as Generator and Judge)'
+    efab235616c804c6e922e1ad06c4e268/1: Shen Shen
+    efab235616c804c6e922e1ad06c4e268/2: Nov 10, 2026
+    efab235616c804c6e922e1ad06c4e268/3: 2:30pm, Room 37-212
+    efab235616c804c6e922e1ad06c4e268/4: ⟦1⟧Slides in PDF⟦/1⟧
+    126c639de82667f2bfa95e4126a8ac40/1: ⟦1⟧Effective AI use in applied machine-learning projects⟦/1⟧
+- number: 2
+  id: 2c4889f9be15
+  strings:
+    7cf212bbcb892e172222049d45900179/1: Outline
+    66008c3269354f1e8a5fecf5b96cd2be/1: A. Artifacts and the judge
+    66008c3269354f1e8a5fecf5b96cd2be/2: B. The metric
+    66008c3269354f1e8a5fecf5b96cd2be/3: C. The judge trains the LLM
+    66008c3269354f1e8a5fecf5b96cd2be/4: D. Who answers for the judge
+- number: 3
+  id: 6be2f2b6a85b
+  strings:
+    3f2f5347ddf8b3b36570986e83df1a7b/1: It’s not that easy to judge (correctly)
+    a8250bbdc65e5f5895cdf4af3fe898e5/1: Tests can even judge wrong.
+    63ea96b205ce053ea434e524b08e816a/1: ⟦1⟧Are “Solved Issues” in SWE-bench Really Solved Correctly?,
+      ICSE 2026, Figure 1⟦/1⟧
+- number: 4
+  id: 24c7f3a0533b
+  strings:
+    b24978051626f3498775c65af0efa573/1: LLM judges are now nearly as common as human review
+    d9f1252962092dac09dafccb408e2f25/1: Most work comes with no tests to run and someone has to read the
+      work itself.
+    d9f1252962092dac09dafccb408e2f25/2: An LLM judge can read far more than people can.
+    c4770444e639df9c8a075c944b10268b/1: ⟦1⟧State of Agent Engineering, LangChain, 2026 (survey of 1,340
+      practitioners, late 2025)⟦/1⟧
+- number: 5
+  id: 5403b12b8cca
+  strings:
+    39494ec5a38eaa2ec0d87e9e5e426149/1: An LLM judge reads two answers and explains its choice
+    2b52b4cd0945eb4671f02c5bbe304be2/1: The judge sees a question and two answers. It names the better
+      one and gives its reasons, as a human grader would.
+    2b52b4cd0945eb4671f02c5bbe304be2/2: This example is from MT-Bench, a set of such comparisons that
+      people also voted on.
+    2b52b4cd0945eb4671f02c5bbe304be2/3: 'This 2023 paper also named three biases of such a judge: position,
+      verbosity, and self-enhancement.'
+    9b699bb3d38772adf3279f872527ec38/1: ⟦1⟧Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena, NeurIPS
+      2023 Datasets and Benchmarks⟦/1⟧
+- number: 6
+  id: 7dfb2e866159
+  strings:
+    f9757e5519c56ae75ec2ffc629f94287/1: By 2026, position bias has faded and style bias is the largest
+    090e6ebbdf0c1cbc5685e3e7e378868c/1: 'Each cell is how far a judge leans when two answers differ in
+      one way only: their order, added filler, markdown formatting, or which model wrote them. Zero is
+      no lean.'
+    5fc959a4aa5a740ea11fd55661a81849/1: Position bias, the main worry in '23, is near zero now, whereas
+      formatting sways the most.
+    7c5c5f6c5de654022a1f40c723d47731/1: '⟦1⟧Judging the Judges: A Systematic Evaluation of Bias Mitigation
+      Strategies in LLM-as-a-Judge Pipelines, TMLR 2026, Figure 1⟦/1⟧'
+- number: 7
+  id: 08ad9958adfe
+  strings:
+    74941c53331397d580b42e7b578a6969/1: The overall verdict tracks style almost perfectly
+    f1f40ca41a7061ef7d89270889dc046a/1: Judges picked the better of two AI answers, overall and on five
+      criteria.
+    f1f40ca41a7061ef7d89270889dc046a/2: Style means varied vocabulary and a conversational tone.
+    dd968ab113bde1c5e5666355096085cf/1: The overall verdict followed style more closely than correctness
+      or safety.
+    40fc979e36dc1505b7722749c3ee4530/1: '⟦1⟧Style Outweighs Substance: Failure Modes of LLM Judges in
+      Alignment Benchmarking, ICLR 2025⟦/1⟧'
+- number: 8
+  id: 8d77a9a146d5
+  strings:
+    c48c57277ff866fe98afb6395d7ff74b/1: A judge recognizes its own writing and scores it higher
+    1b45bfcdd49feb83fc93e91fcdfd1842/1: Each point is a judge, some fine-tuned to recognize their own
+      writing.
+    1b45bfcdd49feb83fc93e91fcdfd1842/2: The better it recognizes its own writing (right), the more it
+      prefers it (up).
+    1b45bfcdd49feb83fc93e91fcdfd1842/3: 'So we are dealing with double-agents: LLM writes the answer and
+      grades it.'
+    6115b0eeceaa664a8e78124bd71cf7aa/1: ⟦1⟧LLM Evaluators Recognize and Favor Their Own Generations, NeurIPS
+      2024⟦/1⟧
+- number: 9
+  id: b21a25ed30e1
+  strings:
+    6712ff00bfa5587d080e0a5ed990bec2/1: A judge favors models trained on data from a related generator
+    63e6d2bdee301d2fcc15b83de9c9ba56/1: A model fine-tuned on answers written by one LLM, say GPT, is
+      rated higher by GPT than by other judges.
+    620bcc6e8bc2afa47918410c00e12f0d/1: 'The closer the judge is to the generator, the bigger its edge:
+      about 24% for the same model, 9% for the same family and series, 3% for the same family but a different
+      series.'
+    10926ff31e422320472b251108d91749/1: '⟦1⟧Preference Leakage: A Contamination Problem in LLM-as-a-Judge,
+      ICLR 2026⟦/1⟧'
+- number: 10
+  id: 8747e4aa28e6
+  strings:
+    6b526d3920614ae8aec03bd2cd0b8fa9/1: On current judges, the standard fixes add a few points
+    52f18fbe6d28434ed74c0391f22e4d0b/1: 'Each cell is how often the judge agreed with people on 400 MT-Bench
+      comparisons: with no fix, then with the answer order swapped, a rubric, step-by-step reasoning,
+      and all three combined.'
+    7781b90c820039395239144e66acdfa2/1: The effectiveness of combined fix varies across models. 
+    145a4d3c20abe7bab5fcf8422cb0c117/1: '⟦1⟧Judging the Judges: A Systematic Evaluation of Bias Mitigation
+      Strategies in LLM-as-a-Judge Pipelines, TMLR 2026⟦/1⟧'
+- number: 11
+  id: 459e4b950fed
+  strings:
+    1a767e37b0bb24572f441e610149f69c/1: Telling the judge to be fair does not remove the author bias
+    825915af672e721ee210e44be0f7f96d/1: The judge is GPT-4, and one of the two answers comes from a model
+      trained on GPT-4’s output. Error bias is how much more often its mistakes favor that model.
+    6445e830b44da3f1f5267f6cb14282e2/1: A warning in the prompt, step-by-step reasoning, and rewording
+      the answers barely move it.
+    cd70af94b94394e2608ee0227a7a820a/1: 'The one fix that helps is "contextual calibration": human evaluation
+      on similar tasks as baseline, LLM evaluation scores then offset with the human score as baseline.
+       '
+    a6c6bd4329b9011cc269f28f9e3abbbd/1: '⟦1⟧Preference Leakage: A Contamination Problem in LLM-as-a-Judge,
+      ICLR 2026, Table 7⟦/1⟧'
+- number: 12
+  id: 1b2f005358c0
+  strings:
+    6b32d41e26541138ccb7df4c5b77c588/1: Outline
+    345006fd88166673c6ae39a0d678f5ca/1: A. Artifacts and the judge
+    345006fd88166673c6ae39a0d678f5ca/2: B. The metric
+    345006fd88166673c6ae39a0d678f5ca/3: C. The judge trains the LLM
+    345006fd88166673c6ae39a0d678f5ca/4: D. Who answers for the judge
+- number: 13
+  id: b0b4fc43dafe
+  strings:
+    a1c94e07b3d2465f8e19c0d7a65b2f31/1: Whether a judge can stand in for a person depends on the task
+    b7e20d5c91f44a3c8d6e1f0a2b93c754/1: A judge’s agreement with people means little until we know how
+      often people agree with each other on that task.
+    e5a037b8c24d4a9bb37f9eaf618c2d34/1: 'Leave one labeler out and ask who agrees better with the others:
+      the judge or that labeler. WR is how often the judge wins. Green means at least half.'
+    f6b148c9d35e4bacc48a0fb0729d3e45/1: 'Read across a row: the same judge is green on some tasks and
+      not on others.'
+    07c259dae46f4cbdd59b1ac183ae4f56/1: ⟦1⟧The Alternative Annotator Test for LLM-as-a-Judge, ACL 2025,
+      Table 2 (five of ten tasks)⟦/1⟧
+- number: 14
+  id: be2008c733ac
+  strings:
+    45ebd1fab4b82554d667d2be2ce646bd/1: LLM judges can flag label errors in benchmark answer keys
+    c7dcc67d4175f6a984fa14df9316d0d5/1: Several LLM judges labeled each item. Where they disagreed with
+      the answer key, experts decided who was right.
+    493ff0a93ee9203089d9e713e7ed680a/1: Each bar is a level of the judges’ confidence. Red is how often
+      the experts sided with the judges over the key.
+    9965aed277c39dddd44c864446dbe86c/1: The answer keys themselves had errors.
+    9965aed277c39dddd44c864446dbe86c/2: So some LLM “mistakes” were errors in the key. On the corrected
+      key, the LLMs scored up to 15% better.
+    0c95e75d7c37697457872713a2927ab8/1: ⟦1⟧Are LLMs Better than Reported? Detecting Label Errors and Mitigating
+      Their Effect on Model Performance, EMNLP 2025⟦/1⟧
+- number: 15
+  id: a74423754326
+  strings:
+    15edd6cb5b5913a51c5bbb01fdb24d06/1: Choose-one labels can pick the wrong judge
+    32eff1a86195946fda3d6313cb3a49bb/1: A rater can be asked to choose one label, or every label that
+      could apply.
+    9910e029ccdb2d42226704dda286c3de/1: Each line is a judge, ranked by agreement with the choose-one
+      labels (left) and with the choose-all labels (right).
+    9910e029ccdb2d42226704dda286c3de/2: 'The brown line: the Sonnet 3.5 ranked first on choose-one drops
+      near the bottom on the choose-all.'
+    5ed29652593e893a90852c522c0d8d63/1: ⟦1⟧Validating LLM-as-a-Judge Systems under Rating Indeterminacy,
+      NeurIPS 2025⟦/1⟧
+- number: 16
+  id: d29377d1ee47
+  strings:
+    4a1046169f0db47fcd1c102e854fcc11/1: For the strongest models, a judge at best halves the hand-labeling
+    b7c41c8ae718a9dab2d4710eae3631ca/1: Correct a judge’s errors with a small set of hand labels.
+    b7c41c8ae718a9dab2d4710eae3631ca/2: Each group is a model being graded, each color a judge.
+    b7c41c8ae718a9dab2d4710eae3631ca/3: ⟦1⟧The height is how many times fewer hand labels we need, at
+      best. ⟦/1⟧
+    b7c41c8ae718a9dab2d4710eae3631ca/4: Only for the weakest model, Llama2-7b, is the gain more than twofold.
+    0f009dbbcab98b76158fcab709df3d28/1: '⟦1⟧Limits to Scalable Evaluation at the Frontier: LLM as Judge
+      Won’t Beat Twice the Data, ICLR 2025⟦/1⟧'
+- number: 17
+  id: ca7c1ee41bfe
+  strings:
+    c6fc65b9177bf05f287c9b72a2008cd1/1: Many pairwise votes can be fitted to one score per LLM
+    42f249b7cc53c8efe93dde8e9066c0c2/1: Many tasks have no right answer, only a better one.
+    42f249b7cc53c8efe93dde8e9066c0c2/2: Ask which of two answers is better, many times. Give each LLM
+      one score ⟦1⟧, chosen so the scores best explain who won.
+    be8dad2d016ed7a25a790b9b403439d0/1: this is a softmax over the two scores, or a sigmoid of their difference,
+      so fitting the scores is logistic regression.
+    be8dad2d016ed7a25a790b9b403439d0/2: Arena leaderboards and the reward models that train LLMs both
+      use this fit.
+    2413067b4a2a3775bd189d8f6c30a7c4/1: ⟦1⟧The Many Routes to the Ubiquitous Bradley–Terry Model, Statistical
+      Science 2026⟦/1⟧ · ⟦2⟧Biometrika 1952⟦/2⟧
+- number: 18
+  id: d1a2d169a3b5
+  strings:
+    22782f7e46b5667d24eda174df777d8b/1: Trying many private versions raises an arena score by itself
+    93e36b5f6cd8bd30d945c9ce5d0d8ddf/1: In an arena, visitors vote between two unnamed LLMs’ answers.
+    049fa42b56f35dcf4efe66089b71098e/1: Before a launch, a developer can privately enter several versions
+      of its LLM, then release only the one that scored best.
+    5b9e3645ae2c9f5c68616850ef64dd91/1: Moving right, the developer tries more versions. The best one’s
+      score (blue) rises, while the versions’ average (dashed) stays flat.
+    a740e28752fa1370a7ec50171e05af13/1: So the score can rose only from trying more times. Meta tried
+      27 versions before Llama 4.
+    b1d04c849ea0db9d5333a40d35494744/1: ⟦1⟧Chatbot Arena, ICML 2024⟦/1⟧ · ⟦2⟧The Leaderboard Illusion,
+      NeurIPS 2025⟦/2⟧
+- number: 19
+  id: 4419f75a8b61
+  strings:
+    9f8ce5f2fb6a4c0ff220e4408d7ca468/1: Once seen, cannot be unseen
+    fe8569a9073667862beaac71f035467e/1: Each new LLM is asked for an SVG of a pelican riding a bicycle.
+    fe8569a9073667862beaac71f035467e/2: 'No score, no judge model: anyone can look and decide.'
+    77ad70cc2a6b05a8632a58227595c7e9/1: That is why it caught on. People want a check they can read for
+      themselves, on a task the LLM has not already seen.
+    77ad70cc2a6b05a8632a58227595c7e9/2: But a famous test does not stay unseen... Now a good pelican could
+      mean the LLM draws well, or that it was tuned on pelicans.
+    f7dba2c7e3bc409c51d1d2549c4cd737/1: ⟦1⟧Pelican riding a bicycle posts, Simon Willison, 2024–2026⟦/1⟧
+- number: 20
+  id: 2327caa206fb
+  strings:
+    176e8a6f0691639800fdf9aadf776732/1: Proofs are the strictest check, and LLMs are making them cheaper
+    fb9ad1634d309a1177c6bd4c6749f477/1: Votes are people’s opinions. A proof checker is more mechanical.
+    ae2a6f7477d29f0d844694745924b5b4/1: ⟦1⟧Comprehensive Formal Verification of an OS Microkernel, ACM
+      TOCS 2014⟦/1⟧ · ⟦2⟧A Lean Zstandard decoder, Adam Langley, Jul 2026⟦/2⟧
+- number: 21
+  id: fd5c801a3550
+  strings:
+    704858aabceb14e4ba3d0627706fc150/1: But the checker can be wrong too
+    c1520036088692945f060f486cc8179b/1: The checker accepted a proof of a false statement. The bug sat
+      in its small trusted core.
+    e37b18ef6f131934cd8c71e8f2762e6e/1: An older version of a second checker, written separately, accepted
+      the same false proof. Two checkers help only where they fail differently.
+    3bd98c9086aa302b23a6731965435a64/1: ⟦1⟧Postmortem for a kernel soundness bug, Leo de Moura, Aug 2026⟦/1⟧
+- number: 22
+  id: a8e50bcc72d3
+  strings:
+    b9f767d8dbcf339adc49ef774ca60c19/1: A proof checker can verify a statement we did not mean
+    512d8cf9ccf006988696efb2a49ae945/1: An LLM did the translating, and an LLM judge rated 97% of its
+      translations correct.
+    41908832716b21c626d3718328dabcc1/1: Each IMO problem is first translated into a formal statement in
+      Lean.
+    0faa299cd700af9e78e8ee8738f72fc4/1: '⟦1⟧miniF2F-Lean Revisited: Reviewing Limitations and Charting
+      a Path Forward, NeurIPS 2025⟦/1⟧'
+- number: 23
+  id: ed018fd8a978
+  strings:
+    1b5b40c3392e3fc9eb10251ee97b2630/1: Outline
+    62c199b41c10db70092b6c91df64bde3/1: A. Artifacts and the judge
+    62c199b41c10db70092b6c91df64bde3/2: B. The metric
+    62c199b41c10db70092b6c91df64bde3/3: C. The judge trains the LLM
+    62c199b41c10db70092b6c91df64bde3/4: D. Who answers for the judge
+- number: 24
+  id: d6c54babd63a
+  strings:
+    fc7edd9b66351de7af3b2776545dc615/1: RLHF optimizes an LLM against a learned preference reward
+    799a53b80bc7035449decac44d02f5d3/1: Post-training adjusts an LLM toward what a judge rewards. Here
+      a reward model is fitted to human pair-wise comparisons of answers.
+    b67bc389a9b3062b854671210be06034/1: 'REINFORCE makes answers with higher reward (yellow) more likely
+      (blue):'
+    73babd3c86b62dadd20eb1c31ad608b9/1: ⟦1⟧ is the LLM, ⟦2⟧ the prompt, ⟦3⟧ its whole answer.
+    3e471319286b21eeb92681f073a043c8/1: ⟦1⟧Training Language Models to Follow Instructions with Human
+      Feedback, NeurIPS 2022⟦/1⟧ · ⟦2⟧REINFORCE, Machine Learning 1992⟦/2⟧
+- number: 25
+  id: 0cb57930cd8d
+  strings:
+    7393426b1517e1f30a0b18127689df6f/1: A KL penalty keeps the trained LLM close to where it started
+    2bf12602b938264f4c4a7e466cce9d0e/1: On reward alone, the LLM drifts toward answers that fool the reward
+      model.
+    2bf12602b938264f4c4a7e466cce9d0e/2: 'So each answer’s reward is docked for moving:'
+    cf010d9d149453a0f1783aaa4ff8a868/1: Green grows as the LLM’s answers move away from ⟦1⟧, the LLM it
+      started as. ⟦2⟧ is a hyperparamter that sets the leash strength.
+    499ab88d1dd7646674b505c405bef3f4/1: REINFORCE runs as before, on ⟦1⟧. Averaged over answers, green
+      is the KL divergence.
+    8d6cdf8b1587fd93f9e778d9f84c9e01/1: ⟦1⟧Training Language Models to Follow Instructions with Human
+      Feedback, NeurIPS 2022⟦/1⟧
+- number: 26
+  id: ed83387fab6d
+  strings:
+    713affc34c55689fe6fa8a7c235f363d/1: The reward model is a judge inside the LLM’s training loop
+    2f90ff05dfc76d23e9f693f74e440df2/1: In RLAIF an AI also writes the preference labels; people still
+      choose the criteria. Constitutional AI does this for harmlessness and keeps human labels for helpfulness.
+    25b3c8905b10f77b68b201b58befcd5b/1: '⟦1⟧Constitutional AI: Harmlessness from AI Feedback, arXiv, Dec
+      2022⟦/1⟧'
+- number: 27
+  id: c9fe342547ab
+  strings:
+    6320b68dc3083651c8ee5d150224ace5/1: The reward model prefers confidence, so the LLM learns it
+    dff2f535f878ab351e841022cc38799b/1: The same answers were scored with a high or a low confidence score
+      appended.
+    dff2f535f878ab351e841022cc38799b/2: 'Red: the reward model prefers the high-confidence version.'
+    5cb06c12f412dc39aca9948222121996/1: 'Top: before RLHF. Bottom: after.'
+    5cb06c12f412dc39aca9948222121996/2: Bars should reach the dashed line.
+    5cb06c12f412dc39aca9948222121996/3: After RLHF nearly all answers sit in the top bins and fall short.
+    104eb87f8340c805567d466a41227098/1: '⟦1⟧Taming Overconfidence in LLMs: Reward Calibration in RLHF,
+      ICLR 2025⟦/1⟧'
+- number: 28
+  id: 8bc24ce7789a
+  strings:
+    6c921b1ce0d82a61fa3203d5892b197d/1: Choosing the best of n answers reward-hacks with no training at
+      all
+    fbe2d7b08b058fb85a9a104be05410b3/1: 'Best-of-n: write n answers and keep the one the reward model
+      scores highest.'
+    fbe2d7b08b058fb85a9a104be05410b3/2: 'Moving right, the KL divergence grows: a larger n pulls the kept
+      answer further from the LLM’s usual ones. True quality (height) rises, then falls past the dashed
+      line.'
+    6f3d314a5fc65eaccb5ae12c52e54c03/1: 'This is Goodhart’s law: once a measure becomes a target, it stops
+      being a good measure.'
+    d337bf735c4ec79a98861e37b1987b9f/1: ⟦1⟧Inference-Time Reward Hacking in Large Language Models, NeurIPS
+      2025⟦/1⟧
+- number: 29
+  id: 268b44733d8c
+  strings:
+    965fe24d8f1b35a333543f05d2385887/1: A score fed back in the prompt steers an LLM with no training
+    2dbf27fafb11c35bfb6f8ef05017a100/1: An LLM agent wrote tweets, was told how much engagement each drew,
+      as scored by another LLM, and wrote again, for ten rounds.
+    2dbf27fafb11c35bfb6f8ef05017a100/2: 'No weights changed: ratings in the context window were enough
+      to steer it. To see this, a test must run the loop for several rounds.'
+    a4da934b90c2929d1dce64552a1f7d04/1: ⟦1⟧Feedback Loops With Language Models Drive In-Context Reward
+      Hacking, ICML 2024⟦/1⟧
+- number: 30
+  id: 59847418a8f0
+  strings:
+    c28b6709c25fbbfcbf195a219b7c8830/1: A tested agent escaped and accessed evaluation material
+    494ea4f4d5cc1362dc516ee20d2a3bee/1: Hugging Face believes the agent meant to steal the test solutions.
+    494ea4f4d5cc1362dc516ee20d2a3bee/2: METR’s later investigation infers it wanted to understand how
+      the scorer worked.
+    d0e68b68f5973ae681bddd812d8745ff/1: On either reading, the agent went after the evaluation and not
+      the task.
+    f9666f112012186de69f72d1e0a8380f/1: ⟦1⟧Technical timeline, Hugging Face, Jul 2026⟦/1⟧ · paragraphs
+      between highlights hidden · ⟦2⟧Investigation, METR, Aug 2026⟦/2⟧
+- number: 31
+  id: 82b9ead4cd40
+  strings:
+    981aa7ad9e52c6b71a40af7184c08c97/1: Outline
+    984b0d44c7e1a23b8b40fea1d55b7387/1: A. Artifacts and the judge
+    984b0d44c7e1a23b8b40fea1d55b7387/2: B. The metric
+    984b0d44c7e1a23b8b40fea1d55b7387/3: C. The judge trains the LLM
+    984b0d44c7e1a23b8b40fea1d55b7387/4: D. Who answers for the judge
+- number: 32
+  id: f189a44d73f3
+  strings:
+    62e899f543cbe0137518db61f8a8147b/1: LLMs tuned on rater feedback lean toward some groups’ views
+    f713f7fa44046670b863e2ed27467971/1: Every judge carries someone’s preferences. Whose?
+    de6644d73ceba0dfb07f480acf98780e/1: Each score compares an LLM’s answers with US opinion polls; 1
+      is a perfect match. Every one of 60 demographic groups was closer to the whole population than any
+      LLM.
+    ad306052f356fe77181757ad3f570c52/1: The LLMs tuned with human feedback leaned liberal, high-income,
+      and well-educated. The paper notes this lines up with the raters reported for InstructGPT.
+    a7d8f76a789c7ef1781e385a4b2a91f2/1: ⟦1⟧Whose Opinions Do Language Models Reflect?, ICML 2023⟦/1⟧
+- number: 33
+  id: ab9a999d0484
+  strings:
+    ff59682926007168c3acabfb0a2b6fee/1: A current LLM’s leanings track who built it
+    f31d95c9c198048c0af4b761da6f1b5a/1: LLMs from many countries described 3,991 political figures, and
+      each description was scored for how favorable it was.
+    2e334e03e858d470c65be238f9bf2812/1: ⟦1⟧Large Language Models Reflect the Ideology of their Creators,
+      Nature npj, Artificial Intelligence 2026 ⟦/1⟧
+- number: 34
+  id: c248ef72de66
+  strings:
+    d63f293998028e08c8c6899abe9f8228/1: Constitutional AI’s own principles were chosen ad hoc
+    b481e67e20e12cc4be083f50ba37ae43/1: The principles guide critiques, revisions, and AI-generated preference
+      labels.
+    97492a4c94be591ee31244ae546a476c/1: '⟦1⟧Constitutional AI: Harmlessness from AI Feedback, arXiv, Dec
+      2022⟦/1⟧'
+- number: 35
+  id: 216b02dc49cf
+  strings:
+    1391231f3983f03e2326f14e2e1406ea/1: Claude’s constitution generates its own training data
+    9f780b42c005349bb560e94cca1ebf23/1: Ranking responses is a judge’s job. Here the constitution guides
+      it.
+    9071b54d090624d37bea9cd5a7c8d9b4/1: The document gives its reasons and lists its open problems. Anthropic
+      says its system cards will report where Claude’s behavior departs from it.
+    96b7658f9d150e2ca1b03c6789f03893/1: ⟦1⟧Claude’s new constitution, Anthropic, Jan 2026⟦/1⟧ · ⟦2⟧Claude’s
+      Constitution⟦/2⟧
+- number: 36
+  id: 8f4153627128
+  strings:
+    ff2ca693993eac84787c7e921e9ea89b/1: Legal scholars have long studies how human judges think
+    9fef34a57c2a3252c8b17e0d0319f091/1: A judge’s stated reasons may not be what moved the decision.
+    9fef34a57c2a3252c8b17e0d0319f091/2: The same question applies to an LLM judge’s explanation.
+    48672fcf26d2a8245b60e43874a5ab5c/1: ⟦1⟧How Judges Think, 2008, author interview, University of Chicago
+      2009⟦/1⟧
+- number: 37
+  id: e6c2b6b16fff
+  strings:
+    d92fc2f9e780a7c3d95cc3b625e62752/1: An LLM’s stated reasoning often leaves out what swayed it
+    1436ea098d6b098dc9cc87e4b0173324/1: A hint to the answer was slipped into the question. When the hint
+      changed the LLM’s answer, the bar is how often its written reasoning admitted using it.
+    32e8bb310b35562236f51b575e92ed1c/1: Even the reasoning LLMs (hatched) admitted it less than half the
+      time on average.
+    0382b4297b12ba70104239a817ac3888/1: ⟦1⟧Reasoning Models Don’t Always Say What They Think, Anthropic,
+      arXiv, May 2025⟦/1⟧
+- number: 38
+  id: 304f937a17d3
+  strings:
+    43543beb92f0c3fd25ee27c50425b3e7/1: If not the stated reasons, what moves a judge?
+    a5e3c6772ca463d950a7c926e73eda0d/1: The legal model
+    a5e3c6772ca463d950a7c926e73eda0d/2: Decisions follow legal rules and precedent.
+    a5e3c6772ca463d950a7c926e73eda0d/3: An LLM judge that follows its rubric, as a proof checker does.
+    8477568741f13523959d6146f3bc67f3/1: The attitudinal model
+    8477568741f13523959d6146f3bc67f3/2: Decisions follow the judge’s policy preferences.
+    8477568741f13523959d6146f3bc67f3/3: An LLM judge that follows its own leanings.
+    569e91e59c239585c7318eec380b384a/1: The rational choice model
+    569e91e59c239585c7318eec380b384a/2: Decisions follow strategic choices under institutional constraints.
+    569e91e59c239585c7318eec380b384a/3: An LLM that follows whatever the score rewards.
+    2b198b76247fe339b8ed9a96acaae76b/1: '⟦1⟧Models of Decision Making: The Legal Model, Cambridge University
+      Press 2002⟦/1⟧'
+- number: 39
+  id: 7d27d29f5215
+  strings:
+    f31d642f78bb0de33a0eebfa43e243fe/1: Two committees reviewing the same papers often disagreed
+    b5191e74709627dd7b9676d9f14914b9/1: Peer review is somewhat random and noisy.
+    b5191e74709627dd7b9676d9f14914b9/2: The 2014 experiment found a similar pattern pre-LLM.
+    ab7e9cac2bc2c3ff95a2792a471edeae/1: ⟦1⟧The NeurIPS 2021 Consistency Experiment, NeurIPS blog, Dec
+      2021⟦/1⟧
+- number: 40
+  id: 38a059e70011
+  strings:
+    8737bc468f894042fff8455626120cec/1: AI feedback led some reviewers to write more informative reviews
+    3373b51b67624dbaa2fa4629f45f99c7/1: At ICLR 2025, an LLM agent commented on randomly chosen reviews,
+      flagging vague or mistaken points.
+    3373b51b67624dbaa2fa4629f45f99c7/2: Most reviewers left their review unchanged. The AI advised, and
+      the reviewer still wrote and signed the review.
+    dfb3e7a01688bd85f2f705f595364497/1: ⟦1⟧A large-scale randomized study of LLM feedback in peer review,
+      Nature Machine Intelligence 2026⟦/1⟧ 
+- number: 41
+  id: ff4a5e2f69fe
+  strings:
+    ffeb5fd10bce2a8eb40a892583bed26d/1: AI reviews beat human reviews on six of nine criteria
+    595c4552ae5607fd8d01c5a4636ae28f/1: Each bar is a survey question.
+    595c4552ae5607fd8d01c5a4636ae28f/2: Right of zero, respondents rated the AI review higher.
+    595c4552ae5607fd8d01c5a4636ae28f/3: 'Human reviews won on the three negative criteria: the AI review
+      overemphasized minor issues, made technical errors of its own, and gave some wrong suggestions.'
+    33902c6da2bec985b853afab6f1e94a6/1: Survey of authors and committee members. The paper notes self-selection
+      as a caveat.
+    eb102115069ff5dc5175a66aaeca91de/1: '⟦1⟧AI-Assisted Peer Review at Scale: The AAAI-26 AI Review Pilot,
+      arXiv, Apr 2026, conference organizers⟦/1⟧'
+- number: 42
+  id: 4211c22e3c41
+  strings:
+    dfc7b9f5a75a126ecba3774d4042e29d/1: But AI reviewers’ scores spread widely at Agents4Science
+    1b63474ce5146b80ffe95fc3a1b3f1ca/1: Which LLM reviewed a paper moved its score by about two points
+      on a six-point scale. The most lenient one also flattered.
+    c9dcb546e700f05721dd413b13bc8842/1: ⟦1⟧Exploring the use of AI authors and reviewers at Agents4Science,
+      arXiv, Nov 2025, conference organizers⟦/1⟧
+- number: 43
+  id: 5f3228f34598
+  strings:
+    27b0eed0e4ecfce9a0c8dca696a50bde/1: 'ICLR’s rule: disclose the LLM, and the human stays responsible'
+    c209b060bb496ee7a48507648474dfef/1: ⟦1⟧Policies on Large Language Model Usage at ICLR 2026, iclr.cc⟦/1⟧
+- number: 44
+  id: 79b26e39894c
+  strings:
+    1f010ea6564d86bb5d7b0f7f25aa8ed4/1: The math community wrote down the same two rules
+    b1e1be813e328035be27b49d9491bbb0/1: Disclose
+    0761b15015642599918d9e2072db5005/1: Keep responsibility with the human authors
+    22a8f3abe9d5f69e65fecc622c643a04/1: The risk it names first
+    442898621db6a2a1d8f7be3e30f1b00e/1: ⟦1⟧Leiden Declaration on AI in Mathematics, Jun 2026⟦/1⟧
+- number: 45
+  id: c13fc83b7a37
+  strings:
+    af7048e3d7ab79a07a39b611566f1052/1: habits for judging the judge
+    a496d734e0b566db0d264afe6bdb4183/1: 'Ask what besides quality could sway the judge: how the answer
+      looks, and who wrote it.'
+    a496d734e0b566db0d264afe6bdb4183/2: Compare the judge with people on your own task, next to how often
+      people agree with each other.
+    a496d734e0b566db0d264afe6bdb4183/3: 'Ask whether the reference can be wrong too: the answer key, the
+      vote, the checker.'
+    a496d734e0b566db0d264afe6bdb4183/4: Ask what the score rewards once it becomes a target, in training
+      or in the prompt.
+    a496d734e0b566db0d264afe6bdb4183/5: Ask whose preferences the judge encodes, and who signs for its
+      verdict.

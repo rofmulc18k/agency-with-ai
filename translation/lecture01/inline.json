@@ -1,0 +1,360 @@
+{
+  "w01-title/4adae2185a3b6d0b98db39f2a92b2672/4": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/agency-with-ai/materials\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "w01-title/dade95a88b18/1": {
+    "tokens": {
+      "⟦1⟧": "<em>",
+      "⟦/1⟧": "</em>"
+    },
+    "attribute": false
+  },
+  "2e1ba46b8bef/58dd80b58b8a/3": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "659619fa6c3e/9e9c38865901/1": {
+    "tokens": {
+      "⟦1⟧": "<em>",
+      "⟦/1⟧": "</em>"
+    },
+    "attribute": false
+  },
+  "fc720e1c2ecc/6ae5547cded8/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://cdn.openai.com/pdf/scientific-computing-in-the-age-of-agentic-ai-an-exploratory-field-report.pdf\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "914b99dc26c1/873344dbe7a1/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://cdn.openai.com/pdf/scientific-computing-in-the-age-of-agentic-ai-an-exploratory-field-report.pdf\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "b8d6b5951a25/97fc0c80d246/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://cdn.openai.com/pdf/scientific-computing-in-the-age-of-agentic-ai-an-exploratory-field-report.pdf\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "13de27c05a8a/42ac5f72440a/2": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://openai.com/index/research-acceleration-view-inside-openai/\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://openai.com/index/research-acceleration-view-inside-openai/\" target=\"_blank\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "4786314560ff/cd34001d6afa/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://openai.com/index/research-acceleration-view-inside-openai/\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://openai.com/index/research-acceleration-view-inside-openai/\" target=\"_blank\">",
+      "⟦/2⟧": "</a>",
+      "⟦3⟧": "<a href=\"https://openai.com/index/research-acceleration-view-inside-openai/\" target=\"_blank\">",
+      "⟦/3⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "c2cf2bd8934b/5d54eb18a98a/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://openai.com/index/research-acceleration-view-inside-openai/\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://openai.com/index/research-acceleration-view-inside-openai/\" target=\"_blank\">",
+      "⟦/2⟧": "</a>",
+      "⟦3⟧": "<a href=\"https://openai.com/index/research-acceleration-view-inside-openai/\" target=\"_blank\">",
+      "⟦/3⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "628ee5f890a8/abb9717b7061/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://openai.com/index/research-acceleration-view-inside-openai/\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://openai.com/index/research-acceleration-view-inside-openai/\" target=\"_blank\">",
+      "⟦/2⟧": "</a>",
+      "⟦3⟧": "<a href=\"https://openai.com/index/research-acceleration-view-inside-openai/\" target=\"_blank\">",
+      "⟦/3⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "5fe4e61ba8b3/bee3588aaab3/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://terrytao.wordpress.com/2026/09/11/a-severe-misalignment-of-ai-in-mathematics/\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "e142fe7ddee6/38fcdf51be29/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.claymath.org/news/navier-stokes-announcement/\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "75200d23d511/214793b6cd30/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://mathstodon.xyz/@tao/117237320796901560\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "394c62ea802d/e467e1bd7377/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://terrytao.wordpress.com/2026/09/12/after-math/\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "09d6a7595354/eccedcb53f95/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://mathstodon.xyz/@andreasthom/117240535270608201\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "3d52060b54c2/f236942ae568/4": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color:rgb(0, 0, 0)\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "w01-three-outcomes/66d312a169db5f45810808ceb01f9a2e/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "w01-three-outcomes/0ada8159ab54522a925f58b3bd7132b0/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "w01-three-outcomes/57085f2e82e2583f953104ce54c4f77c/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "cf108a35801d/fb365abb68c9/1": {
+    "tokens": {
+      "⟦1⟧": "<a style=\"color: inherit;\" href=\"https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "cf108a35801d/fb365abb68c9/2": {
+    "tokens": {
+      "⟦1⟧": "<a style=\"color: inherit;\" href=\"https://metr.org/blog/2026-02-24-uplift-update/\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "cf108a35801d/35ee89237f23/1": {
+    "tokens": {
+      "⟦1⟧": "<a style=\"color: inherit;\" href=\"https://doi.org/10.1111/bjet.13544\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "w01-taste-pair/bb7c3a8a20424e2da17996b791aea29b/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.usehallmark.com\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "20f078dba4e8/c1cae31dc181/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦2⟧": "<span style=\"color:rgb(166, 117, 46)\">",
+      "⟦/2⟧": "</span>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "20f078dba4e8/4dc4eefbcbb3/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦2⟧": "<span style=\"color: rgb(133, 123, 102);\">",
+      "⟦/2⟧": "</span>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "20f078dba4e8/75596c36e929/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦2⟧": "<span style=\"color:rgb(61, 133, 198)\">",
+      "⟦/2⟧": "</span>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "20f078dba4e8/309eb4f31620/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦2⟧": "<span style=\"color: rgb(62, 142, 90);\">",
+      "⟦/2⟧": "</span>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "7d9611e4026b/8ff576e5bea3/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "7d9611e4026b/778f018b06e0/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "7d9611e4026b/f1722b9798f7/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(166, 117, 46); font-weight: bold;\">",
+      "⟦/1⟧": "</span>",
+      "⟦2⟧": "<br>",
+      "⟦3⟧": "<span style=\"font-size: 65%; color: #888;\">",
+      "⟦/3⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "7d9611e4026b/33db3a8de5e6/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(133, 123, 102); font-weight: bold;\">",
+      "⟦/1⟧": "</span>",
+      "⟦2⟧": "<br>",
+      "⟦3⟧": "<span style=\"font-size: 65%; color: #888;\">",
+      "⟦/3⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "7d9611e4026b/f0678c5a49e3/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(61, 133, 198); font-weight: bold;\">",
+      "⟦/1⟧": "</span>",
+      "⟦2⟧": "<br>",
+      "⟦3⟧": "<span style=\"font-size: 65%; color: #888;\">",
+      "⟦/3⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "7d9611e4026b/3ea7c6e6c692/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(62, 142, 90); font-weight: bold;\">",
+      "⟦/1⟧": "</span>",
+      "⟦2⟧": "<br>",
+      "⟦3⟧": "<span style=\"font-size: 65%; color: #888;\">",
+      "⟦/3⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "7d9611e4026b/b19e5c7b3cbd/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"color: rgb(103, 78, 167); font-weight: bold;\">",
+      "⟦/1⟧": "</span>",
+      "⟦2⟧": "<span style=\"color: rgb(103, 78, 167); font-weight: bold;\">",
+      "⟦/2⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "468b2fb1b7d4/bc0705f44080/1": {
+    "tokens": {
+      "⟦1⟧": "<strong style=\"color: rgb(103, 78, 167); font-weight: bold; font-size: 0.78em;\">",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "468b2fb1b7d4/784f27f817ef/1": {
+    "tokens": {
+      "⟦1⟧": "<strong style=\"color: rgb(103, 78, 167); font-weight: bold; font-size: 0.78em;\">",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "468b2fb1b7d4/d781b16e2eb4/1": {
+    "tokens": {
+      "⟦1⟧": "<strong style=\"color: rgb(103, 78, 167); font-weight: bold; font-size: 0.78em;\">",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "468b2fb1b7d4/55eb771af222/1": {
+    "tokens": {
+      "⟦1⟧": "<strong style=\"color: rgb(103, 78, 167); font-weight: bold; font-size: 0.78em;\">",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "901debdea327/430007a104a9/1": {
+    "tokens": {
+      "⟦1⟧": "<br>"
+    },
+    "attribute": false
+  },
+  "901debdea327/f8cdddaeb076/1": {
+    "tokens": {
+      "⟦1⟧": "<strong style=\"color: rgb(103, 78, 167); font-weight: bold; font-size: 0.95em;\">",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "901debdea327/b8b8a0f52a32/1": {
+    "tokens": {
+      "⟦1⟧": "<strong style=\"color: rgb(103, 78, 167); font-weight: bold; font-size: 0.95em;\">",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "901debdea327/19731008dd77/1": {
+    "tokens": {
+      "⟦1⟧": "<strong style=\"color: rgb(103, 78, 167); font-weight: bold; font-size: 0.95em;\">",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "901debdea327/b5f27b5eaae1/1": {
+    "tokens": {
+      "⟦1⟧": "<code>SKILL.md</code>"
+    },
+    "attribute": false
+  },
+  "901debdea327/e7f45e72c1b3/1": {
+    "tokens": {
+      "⟦1⟧": "<strong style=\"color: rgb(103, 78, 167); font-weight: bold; font-size: 0.95em;\">",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "877e894aa3d2/e6fa99e685dd/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>",
+      "⟦2⟧": "<strong>",
+      "⟦/2⟧": "</strong>"
+    },
+    "attribute": false
+  }
+}

@@ -1,0 +1,103 @@
+@import url("layout.css");
+
+@font-face {
+  font-family: "Course Kai";
+  src: url("course-kai.woff2") format("woff2");
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+2E80-30FF, U+3100-31FF, U+3400-9FFF, U+F900-FAFF,
+    U+FE10-FE4F, U+FF00-FFEF, U+20000-323AF;
+}
+
+@font-face {
+  font-family: "Local Kai";
+  src: local("LXGW WenKai GB"), local("Kaiti SC"), local("KaiTi"),
+    local("FandolKai-Regular"), local("AR PL UKai CN"), local("Noto Serif CJK SC");
+  font-style: italic;
+  unicode-range: U+2E80-30FF, U+3100-31FF, U+3400-9FFF, U+F900-FAFF,
+    U+FE10-FE4F, U+FF00-FFEF, U+20000-323AF;
+}
+
+.reveal .slides {
+  font-synthesis: weight;
+  font-synthesis-style: none;
+}
+
+.reveal .slides :is(em, i, cite, var, [style*="font-style: italic"], [style*="font-style:italic"]) {
+  font-family: "Course Kai", "Local Kai", "Palatino Linotype", "Book Antiqua", Palatino, FreeSerif, serif;
+}
+
+/* Keep the slide canvas clear of the Reveal controls at every player size. */
+body > .reveal-viewport {
+  --controls-height: 44px;
+  --controls-border: #e7deda;
+  height: calc(100% - var(--controls-height));
+  overflow: visible;
+}
+
+body > .reveal-viewport::after {
+  content: "";
+  position: absolute;
+  inset: 100% 0 auto;
+  height: var(--controls-height);
+  z-index: 5;
+  pointer-events: none;
+  box-sizing: border-box;
+  background: #faf7f5;
+  border-top: 1px solid var(--controls-border);
+}
+
+.reveal { overflow: visible; }
+
+.reveal .controls[data-controls-layout] {
+  top: 100%;
+  right: 8px;
+  bottom: auto;
+  height: var(--controls-height);
+  z-index: 20;
+  pointer-events: none;
+}
+
+.reveal .controls[data-controls-layout] button {
+  top: 4px;
+  bottom: auto;
+  left: auto;
+  width: 36px;
+  height: 36px;
+  transform: none;
+  animation: none;
+  pointer-events: auto;
+  color: #98253e;
+}
+
+.reveal .controls[data-controls-layout] button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -3px;
+}
+
+.reveal .controls[data-controls-layout] .navigate-right { right: 0; }
+.reveal .controls[data-controls-layout] .navigate-left { right: 44px; }
+.reveal .controls[data-controls-layout] .navigate-down { right: 88px; }
+.reveal .controls[data-controls-layout] .navigate-up { right: 132px; }
+
+.reveal .slide-number {
+  top: calc(100% + 8px);
+  right: auto;
+  bottom: auto;
+  left: 10px;
+  padding: 5px 7px;
+  border-radius: 4px;
+  background: transparent;
+  color: #594d49;
+  font: 13px/1.2 system-ui, sans-serif;
+}
+
+.reveal .progress {
+  bottom: calc(-1 * var(--controls-height));
+  color: #98253e;
+}
+
+@media print {
+  body > .reveal-viewport { height: 100%; }
+  body > .reveal-viewport::after { display: none; }
+}

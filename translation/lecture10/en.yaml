@@ -1,0 +1,492 @@
+title: '6.S950 - Agency with AI (Fall 26) - Lecture 10: The Machinery Beyond Vanilla Transformers'
+slides:
+- number: 1
+  id: 12d050a90741
+  strings:
+    82e2f0a40f20d0b42790192948bb9d6d/1: 'Lecture 10: The Machinery Beyond Vanilla Transformers'
+    efab235616c804c6e922e1ad06c4e268/1: Shen Shen
+    efab235616c804c6e922e1ad06c4e268/2: Nov 24, 2026
+    efab235616c804c6e922e1ad06c4e268/3: 2:30pm, Room 37-212
+    efab235616c804c6e922e1ad06c4e268/4: ⟦1⟧Slides in PDF⟦/1⟧
+    126c639de82667f2bfa95e4126a8ac40/1: ⟦1⟧Effective AI use in applied machine-learning projects⟦/1⟧
+- number: 2
+  id: 2983b5ae23aa
+  strings:
+    69a379109029460eb1a7dc3148d2e257/1: Outline
+    e16ff53789e448f4bada2e0818e420d3/1: A. Efficiency
+    e16ff53789e448f4bada2e0818e420d3/2: B. REINFORCE
+    e16ff53789e448f4bada2e0818e420d3/3: C. PPO, GRPO, RLVR
+    e16ff53789e448f4bada2e0818e420d3/4: D. Prompting and search at inference
+- number: 3
+  id: b7a71366992c
+  strings:
+    26b8ba42701c448b92c60631ffde2419/1: attention mechanism
+    c4fc5c76f9ad4751a16ca1acfc732452/1: 'a head maps the sequence of ⟦1⟧''s to a sequence of context-aware ⟦2⟧''s, in two
+      steps:'
+    c4fc5c76f9ad4751a16ca1acfc732452/2:   1. ⟦1⟧⟦2⟧learned⟦/2⟧⟦/1⟧ (query, key, value) projection
+    c4fc5c76f9ad4751a16ca1acfc732452/3:   2. attention mechanism
+    2a18388e00754ebca6c6f1ddf88d055f/1: 'Recall from 6.390:'
+- number: 4
+  id: d111dd3e5f2f
+  strings:
+    f05e059a8fe5/1: attention mechanism
+    443de751e357/1: To
+    5f39ea192c57/1: date
+    4c7aa7954802/1: the
+    878459151b47/1: cleverest
+- number: 5
+  id: 1646bd2f1527
+  strings:
+    4873a90c0bc5/1: softmax
+    f590bb58a4a3/1: To
+    5fdc4b36e649/1: date
+    92031c977bf3/1: the
+    e6fd8717a51f/1: cleverest
+    4593a8951fd9/1: dot-product magnitude tend to grow with ⟦1⟧; without the scaling they saturate the softmax, and gradients
+      get tiny
+    01ac2a9d61a0/1: e.g., softmax⟦1⟧, but softmax⟦2⟧
+- number: 6
+  id: ab274bd7a84e
+  strings:
+    d84d834616cd/1: softmax
+    e25072a548d3/1: To
+    c2d557cc6f2f/1: date
+    3492cc975d56/1: the
+    3c40ecae02af/1: cleverest
+    10859ab9da28/1: 'softmax''d attention scores: mixing percentages that sum to 1 (100%)'
+    10859ab9da28/2: '⟦1⟧: how much ⟦2⟧ attends to ⟦3⟧ when updating ⟦4⟧''s representation'
+- number: 7
+  id: 5fd06ce9a749
+  strings:
+    460e4ac07814/1: softmax
+    2df297df137b/1: To
+    39f018bb9f6a/1: date
+    72843dea76c3/1: the
+    272bbfad2a36/1: cleverest
+- number: 8
+  id: 7c1c7f3a4e56
+  strings:
+    33392f165766440092f2342e7d60c5a0/1: dot-product similarity scores
+    6e04d136f45a4a46a3ef330d2102d55b/1: causal mask ⟦1⟧
+    c69ef9b8ce674376a99ef88a0d6e4c43/1: masked scores
+    1c817d410d6d47eeb390957d5b2ea6c4/1: causal attention⟦1⟧matrix ⟦2⟧
+    d2feb90b2d90490098bfb179ca7f6287/1: ⟦1⟧, same as before
+    d2feb90b2d90490098bfb179ca7f6287/2: each ⟦1⟧ now mixes only ⟦2⟧
+- number: 9
+  id: dc166b8d06a2
+  strings:
+    9e728e0e34d643e9a807205766b7cacc/1: Each new token recomputes every earlier row of K and V
+    3707c7bbace94e60b2b2eb517eae6a77/1: 3 tokens
+    8602039dbf6a4ba8bb272601c1268eef/1: 4 tokens
+    97ad0e6bb4984e7db5f062b2b0c0fbba/1: The red rows repeat the step before.
+    97ad0e6bb4984e7db5f062b2b0c0fbba/2: Because of the mask, row ⟦1⟧ depends only on tokens 1 to ⟦2⟧.
+    b285aa75c5bb4556b686f278e464bf8b/1: Step ⟦1⟧ rebuilds a ⟦2⟧ score matrix, so generating ⟦3⟧ tokens costs on the order
+      of ⟦4⟧.
+- number: 10
+  id: b50727904b8d
+  strings:
+    9f1a665661c640e7a963f6473968e401/1: The KV cache keeps the rows of previous keys and values
+    bcf8f30e3ce645c8b85e45b4809239c7/1: 3 tokens
+    a1d1a0a1bd554cf5ab8194ba63a439c8/1: 4 tokens
+    58bd674d5648483f928bfbe29c6c6e43/1: Gray is not recomputed. Gray rows of ⟦1⟧ and ⟦2⟧ are read from the cache.
+    2dd128454e444135a7cbcfa1b9ec96c6/1: 'Gray score rows are skipped: row ⟦1⟧ only predicted token ⟦2⟧, which is already chosen.'
+    7274e4959a6146c6b6e78e50a6c32e46/1: Step ⟦1⟧ computes ⟦2⟧, ⟦3⟧, ⟦4⟧ and one row of ⟦5⟧ scores, so ⟦6⟧ tokens cost on the
+      order of ⟦7⟧.
+    19bf0b7e04e14f908803e344dd8c441d/1: 'The price is memory: ⟦1⟧ and ⟦2⟧ for every layer, one row per token.'
+- number: 11
+  id: 7ca3629c4b6a
+  strings:
+    1e83ca62e7c040928fdab64062c9c8d1/1: At 128K tokens, one user’s KV cache takes about 40 GB
+    32e88cc593a44ef1817110c362ca08c9/1: Llama 3 70B is an open-weight LLM. Its weights are loaded once and shared by every
+      user. The cache is kept per user.
+    dd428765cafb4e21a501ff95441271b9/1: ⟦1⟧KV cache offload with CPU-GPU memory sharing, NVIDIA technical blog 2025⟦/1⟧
+- number: 12
+  id: 5c75c29bd35f
+  strings:
+    ee8404db4c2d4b6bbfdf5d411bda9bf8/1: Linear attention folds the cache into one running sum
+    23e9788a924144b48481d12e2c7ae0f6/1: Softmax attention, token 4
+    9720fc21da7141e89f80fb4e4302e558/1: Replace ⟦1⟧ with ⟦2⟧, ⟦3⟧ fixed
+    dac6f24fca634656a1b1b3a6b8128153/1: ⟦1⟧ does not depend on ⟦2⟧, so it leaves the sum
+    742d7ec174364052a897247d07eaaa12/1: Each token adds one term. Gray is stored.
+    019a3ed653444ba29402e504a47e1c6e/1: The KV cache stores a ⟦1⟧ and a ⟦2⟧ per token. Linear attention stores one ⟦3⟧ and
+      one ⟦4⟧ in total.
+    019a3ed653444ba29402e504a47e1c6e/2: 'The price: ⟦1⟧ is a sum over all earlier tokens, so attention can no longer pick
+      out one token on its own.'
+    60d998bc61d8498b94fa1ab1a2659bda/1: '⟦1⟧Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention,
+      ICML 2020⟦/1⟧'
+- number: 13
+  id: f2714cced293
+  strings:
+    c8fdeb48eafa491e8d75595e98a41839/1: Prompt and response caching
+    639c4b6b58694d66b165aa4f02b6541f/1: An agent re-sends its whole conversation on every turn. The provider keeps what it
+      computed, and a request that starts with the same tokens reuses it.
+    639c4b6b58694d66b165aa4f02b6541f/2: 'The match must be exact from the first token, as the mask requires: row ⟦1⟧ of ⟦2⟧
+      and ⟦3⟧ depends on every token before it.'
+    5b6510e4ad834046b16c6fca95260f30/1: 'A response cache is a different thing: it stores finished answers to repeated questions,
+      like an FAQ database.'
+    daaf674e490e4807b13965cdfabb7768/1: ⟦1⟧How Claude Code uses prompt caching, Claude Code docs 2026⟦/1⟧
+- number: 14
+  id: 0d045d078fc2
+  strings:
+    190159a5d4c249938412efb824ca9b0d/1: At a small batch, the chip waits on memory, not on arithmetic
+    5554d0892ab143eebe1c4a114abed7e9/1: Generating a token for each of ⟦1⟧ requests is one pass over ⟦2⟧ weights, 2 bytes
+      each.
+    71a11da0848c4e5984f09a117800b9e7/1: 'Memory time: every weight moves from memory to the compute cores once per pass.'
+    71a11da0848c4e5984f09a117800b9e7/2: 'Compute time: each weight does roughly one multiply and one add, 2 FLOPs, per request.'
+    a3db3531f16c44fdb6a66673e6fe8a60/1: The paper’s chip does ⟦1⟧ FLOPs per second and moves ⟦2⟧ bytes per second, so it can
+      supply about 229 FLOPs per byte.
+    a3db3531f16c44fdb6a66673e6fe8a60/2: 'Below ⟦1⟧ this chip is memory-bound: a pass takes the memory time, whatever ⟦2⟧ is.
+      Above, it is compute-bound.'
+    1868921a56f14fba9eda8626ae1de53a/1: ⟦1⟧Efficiently Scaling Transformer Inference, MLSys 2023⟦/1⟧
+- number: 15
+  id: f69422d572f5
+  strings:
+    d0137a363296492bb9a1c23e45b85454/1: A faster stream costs more because the batch gets smaller
+    887f66b6bff047a9af57f8086fbbfad8/1: '⟦1⟧: number of chips. ⟦2⟧: requests in the batch. ⟦3⟧: milliseconds per forward pass.'
+    6a4b80cbdf1f414287579847823fa51d/1: While memory-bound, ⟦1⟧ stays at the memory time, so the cost per token falls as ⟦2⟧.
+    7afebf83663746b5bc07b76f188da1fd/1: ⟦1⟧Efficiently Scaling Transformer Inference, MLSys 2023⟦/1⟧
+- number: 16
+  id: d4ad4f915834
+  strings:
+    6da6b47757064850880c0428eaf128b7/1: The price ladder reflects this
+    0e3fadf3b4fa47de81e9d1d8d565bb3e/1: ⟦1⟧Standard⟦/1⟧
+    57379580789946a79e9afafb56f3d344/1: Claude Opus 5.5 at three speeds, in dollars per million tokens.
+    57379580789946a79e9afafb56f3d344/2: Fast mode doubles the standard price.
+    57379580789946a79e9afafb56f3d344/3: The Batch API halves it, for requests that can wait.
+    f6d9b08e7fc34f90b48f9acaa0a776b4/1: ⟦1⟧Fast mode⟦/1⟧
+    3c8a957562f2475eb8f2356d7e5a4d30/1: ⟦1⟧Batch⟦/1⟧
+    76ebce51b6e14daf88eed6e8da0aefb0/1: ⟦1⟧Claude API pricing, Anthropic 2026⟦/1⟧
+- number: 17
+  id: e76b1b8dddf8
+  strings:
+    668c4df9f482437a8d26733b763b39b4/1: A mixture of experts activates a subset of experts
+    650bdee5fb9743c4a098e38bd1eb6705/1: '⟦1⟧: one token’s hidden vector.'
+    650bdee5fb9743c4a098e38bd1eb6705/2: '⟦1⟧: the gate, the figure’s router. It gives one logit per expert.'
+    07a06b0c217b4350abbf3124b6d02358/1: Top2 keeps the two largest logits and sets the rest to ⟦1⟧, so six of the ⟦2⟧ experts
+      are never computed.
+    a12afb774134496dbef8c0b8d3e73249/1: '⟦1⟧: expert ⟦2⟧, a feed-forward block with its own weights.'
+    60ae128e76f142708267323d2fa713ce/1: 'Gain: Mixtral holds 47B parameters and does the arithmetic of 13B per token.'
+    60ae128e76f142708267323d2fa713ce/2: 'Cost: each expert sees a quarter of the batch, so its arithmetic intensity is only
+      ⟦1⟧.'
+    3b7f5a8634b944afa7ada3bc9ffd1925/1: ⟦1⟧Mixtral of Experts, Mistral AI 2024⟦/1⟧
+- number: 18
+  id: 25f4ee272a8a
+  strings:
+    fe402300646742e181be83a177b5c256/1: Quantization rounds each layer’s weights to a few bits
+    0257c4a23c4d41f38a3009a2fea27e98/1: 'Store each weight in 4 bits instead of 16, and keep each layer’s output close:'
+    4a00887fb1204e3bb0b095b0229b918f/1: '⟦1⟧: one layer’s weights. ⟦2⟧: its inputs on a small calibration set. ⟦3⟧: the rounded
+      weights.'
+    6bf24b21494e4b5382e32d96f538de6d/1: Round-to-nearest (RTN) ignores ⟦1⟧. GPTQ rounds one column of weights at a time and
+      shifts the columns not yet rounded to cancel the error.
+    be54a218130a4401b84bf5a4d03efb10/1: Perplexity of the OPT models on WikiText2, lower is better. 16 bits is full precision.
+    70d3585b344744ffa0f3c44b3a1ba3d7/1: In 2025, gpt-oss-120b shipped with its expert weights at 4.25 bits each, to fit on
+      one 80 GB GPU.
+    6d56f9a939a945179bd56b1b8f59c271/1: ⟦1⟧GPTQ, ICLR 2023⟦/1⟧ · ⟦2⟧gpt-oss model card, OpenAI 2025⟦/2⟧
+- number: 19
+  id: 3eaa4bed92b2
+  strings:
+    b360c33f64914b0bbf5ab531fda88544/1: Bit quantization reduction couples with batch size
+    bf77207010e7488d80be7469d7d0e614/1: 'A 100B-weight LLM on the same chip. Rough time for one forward pass, in milliseconds:'
+    0b576bddea32439ea1166283daa5b621/1: Move the weights
+    e0d79f1be2ba4b45905327c09bdf10fc/1: Do the arithmetic
+    3f502c50a2b74d798fad5c0d19553516/1: One pass
+    a1713a18c136416f8c3765258d5c3b98/1: Batch 1, 16-bit
+    9be87b05916943f992fda42167fc60de/1: Batch 1, 4-bit
+    6760c69adb81403aa1887a3a3c79f04b/1: Batch 1000, 16-bit
+    60468c8518a948f98c8b7c8f283e6aa6/1: Batch 1000, 4-bit
+    c809530ace99481180a0f657b7a8ff68/1: Only the weights are stored in 4 bits. The arithmetic still runs at 16 bits, at the
+      same speed.
+    c809530ace99481180a0f657b7a8ff68/2: 'Both batches save the same 125 ms: 75% of the pass at batch 1, and 14% at batch 1000.'
+    43c773d3722b4fc5bd19e1af0ee92a55/1: The smaller weights also free memory at any batch, for more requests or longer contexts.
+    24ab7b2097384ef8969829c7010d733f/1: Computed from the chip figures in ⟦1⟧Efficiently Scaling Transformer Inference, MLSys
+      2023⟦/1⟧; the KV cache is left out
+- number: 20
+  id: 517f656af44c
+  strings:
+    475c0b47e43f4f27955db97547b587d8/1: Kimi K3 stacks these methods
+    36561bbf01064b9d965300cc32ec128f/1: ⟦1⟧Mixture of experts:⟦/1⟧ the rows Routed Experts and Experts Active per Token.
+    58273328449f4787bb5d0e58877a1d9f/1: ⟦1⟧Linear attention:⟦/1⟧ KDA layers keep a state of fixed size. MLA layers are softmax
+      attention, and their KV cache grows with length.
+    d2ecf02923834e9992b3dcce16638e6b/1: '⟦1⟧Quantization⟦/1⟧, not in the table: the expert weights are stored in 4 bits.'
+    f7c6a4d43dbc429da371353d71bdf045/1: '⟦1⟧Kimi K3: Open Frontier Intelligence, Moonshot AI 2026, Table 1⟦/1⟧'
+- number: 21
+  id: 2698974352d1
+  strings:
+    41b6cb82fece495c9589b03d8f622936/1: Outline
+    1bf8b61362434f20bb2d5ec280facff7/1: A. Efficiency
+    1bf8b61362434f20bb2d5ec280facff7/2: B. REINFORCE
+    1bf8b61362434f20bb2d5ec280facff7/3: C. PPO, GRPO, RLVR
+    1bf8b61362434f20bb2d5ec280facff7/4: D. Prompting and search at inference
+- number: 22
+  id: 428225c5f449
+  strings:
+    b2c2125e9b2a43f9b9669769796fd4bc/1: current prediction ⟦1⟧
+    280065e0ef7a4f38a6cf3e8d6814bd3e/1: To reduce the loss, ⟦1⟧ needs to change so ⟦2⟧ can go up.
+    280065e0ef7a4f38a6cf3e8d6814bd3e/2: This signal (from the true label ⟦1⟧) flows back to ⟦2⟧ through ⟦3⟧ and softmax, so
+      gradient descent can lower the loss.
+    be4c494d79af4fd4916b3091ee314dc0/1: 'Policy gradient is similar to supervised learning. Recall from 6.390:'
+- number: 23
+  id: '569675461139'
+  strings:
+    4eeb1775ca1c499b8f1a07ce934bad97/1: For the hot dog, a gradient step is the label minus the prediction
+    fc766b7c34ce44a7b2200fd32ceb9209/1: 'Taking ⟦1⟧ to be the three logits, one gradient step is:'
+    13a3f950ec6648fba0532e67cb70e090/1: The step raises the hot dog logit and lowers the other two.
+- number: 24
+  id: cf4b0696c788
+  strings:
+    b997571c47ab47f598e4590d6f496f9b/1: ⟦1⟧Pong from Pixels, Karpathy 2016⟦/1⟧
+    b2f2d2ef91694ceeb6a1346165867701/1: 2. Run ⟦1⟧ for a while. Keep track of the return.
+    972079db51f143768467ef82d750135c/1: 'Policy gradients:'
+    361ab42e04e44a88a042bcc1ee93faea/1: 1. Parametrize the policy ⟦1⟧ with ⟦2⟧
+    554260d7f49c41609d4d299874ef9034/1: 3. Update ⟦1⟧ so “good” trajectories are more likely to happen.
+- number: 25
+  id: 474873272eb4
+  strings:
+    d2637cbf30194f7d843e7fff7b350cb9/1: 'A bandit is the simplest case: one decision, then a reward'
+    79bd7b2861044407a34107f303d2c2b6/1: A bandit problem considers a bunch of slot machines.
+    79bd7b2861044407a34107f303d2c2b6/2: We pull one arm, see a payout, and go again.
+    79bd7b2861044407a34107f303d2c2b6/3: 'It is a single-state MDP: nothing we do changes the state.'
+    d6a4a7bb30524833b723ab6977d47293/1: An LLM answering a multiple-choice question with three options can be modeled as a
+      bandit with three arms. Each arm is an answer; its payout is the score, or reward.
+    d6a4a7bb30524833b723ab6977d47293/2: How to train?
+    610f50aac3394393832503a199867de0/1: '1. Parametrize the policy: ⟦1⟧ holds one logit per answer, and ⟦2⟧ (6.390’s ⟦3⟧).'
+    610f50aac3394393832503a199867de0/2: Say ⟦1⟧.
+    d9745846423b45a7860f4efeca78dc09/1: 2. Sample one answer from ⟦1⟧ and get its score ⟦2⟧. Say the second answer, with ⟦3⟧.
+- number: 26
+  id: f24b0df60ad5
+  strings:
+    3e3226c1b524427493f235599eef1e35/1: A sampled answer stands in for the label, scaled by its score
+    e8dca58238a24a2d9f66fc135d5d1fe3/1: 3. Update ⟦1⟧ so a well-scored answer becomes more likely.
+    38aff145ba5f4534bbf46c6e49715eaa/1: '⟦1⟧Supervised:⟦/1⟧ the hot dog step:'
+    47f39e2e857b468f93cdd350c0f1e0e2/1: '⟦1⟧Bandit:⟦/1⟧ there is no label, so the sampled answer takes its place, scaled by
+      its score:'
+    9a52d6dd2f2428ec294c04f788bceb16/1: ⟦1⟧ the score  ·  ⟦2⟧ the push toward an answer  ·  ⟦3⟧ which answer is pushed
+    26750daff8b44acbba9504d26834f393/1: 'If the second answer is sampled with ⟦1⟧, ⟦2⟧ moves along sample minus prediction:'
+    d16d975032504afbbac1af67f3715458/1: Had it scored ⟦1⟧, nothing would move.
+    3ad12457c87e4557a33774b632f314f6/1: ⟦1⟧REINFORCE, Machine Learning 1992⟦/1⟧
+- number: 27
+  id: 700d9121d85c
+  strings:
+    78ce8dc1517349a9b6aa4f37f7286028/1: 'Why it works: the update climbs the expected score'
+    40e7e68d0e95724e05fcf13f0cc0347d/1: '⟦1⟧ only sets how often each answer is sampled, so the goal is a high expected score:'
+    29f41c946ea4c0bb3b68fde3aa7ec41b/1: ⟦1⟧ an answer  ·  ⟦2⟧ how often the LLM samples it  ·  ⟦3⟧ its score
+    85feab67ca134ae5a0f9242c3b6feac1/1: The second line uses ⟦1⟧.
+    0d4fa1a96006454a8e7c56979122d8f0/1: So the bandit update samples this gradient, and on average climbs the expected score.
+    57897332fb0b4dcea97a8fb739003d92/1: ⟦1⟧ is never differentiated, so the score can come from a person, a reward model,
+      or a test suite.
+    69a9e46a44cc4e68954e54aa6435fe87/1: ⟦1⟧Policy Gradient Methods for Reinforcement Learning with Function Approximation,
+      NeurIPS 1999⟦/1⟧
+- number: 28
+  id: 633a00d85447
+  strings:
+    8b62521b470c4c77a7dd9d98bdd46fe5/1: A baseline pushes failures down and steadies each step
+    1624fe8b9e354f8d9cf1340fd222ec57/1: With pass/fail scores, a failed answer has ⟦1⟧ and moves nothing; only passes push.
+    263f6fe30ca546d9989ee7321a99e4d4/1: 'Subtract a baseline ⟦1⟧, any number that does not depend on the sampled answer, such
+      as the average score:'
+    1874ec2cde594daca435a98e17fcfa49/1: This holds because
+    c6b9fa4f267c41ba8fb8ed8f00b26755/1: Now a failure has ⟦1⟧ and is pushed down. ⟦2⟧ is called the advantage.
+    5782236d8b1e7a364951784879457563/1: 'It also steadies each step. If every answer scores 9 or 10, each sample pushes its
+      own answer up by about 10, whichever answer it is. With ⟦1⟧ the pushes are ⟦2⟧: the same average step, much less noise.'
+- number: 29
+  id: 6805adcdaa5f
+  strings:
+    8bfb557dd5264e2aa2d6645a1ec51509/1: In general, an LLM’s answer is a trajectory, built one token at a time
+    40a4f21422bf45d79044ac4b49430bfe/1: ⟦1⟧ is the prompt and ⟦2⟧ the answer. The state is the prompt plus the tokens so far,
+      and each action appends one token, so ⟦3⟧ is a trajectory, like one game of Pong.
+    872c9a0b8e3d42c88967bb3a793e7b2c/1: 'Treat the whole answer as one action, and the one-step result holds unchanged:'
+    5792d0345f224d709a7520c4aa29bebe/1: 'An answer’s probability is the product of its token choices, so its log is a sum:'
+    b21391dc7dd5405e3a47de213afc9f8c/1: 'Together, one score for the whole answer scales every token’s term:'
+    bf2bf442bafc4b7bb65b6d655e8a1cb3/1: 'The baseline carries over unchanged: ⟦1⟧ takes the place of ⟦2⟧.'
+- number: 30
+  id: 3955fff6d984
+  strings:
+    eef162b838584947b6a7ff64728459ed/1: Outline
+    afd6fd0e5b1a46fbaefa74d126c615f9/1: A. Efficiency
+    afd6fd0e5b1a46fbaefa74d126c615f9/2: B. REINFORCE
+    afd6fd0e5b1a46fbaefa74d126c615f9/3: C. PPO, GRPO, RLVR
+    afd6fd0e5b1a46fbaefa74d126c615f9/4: D. Prompting and search at inference
+- number: 31
+  id: 32c4e779f1a3
+  strings:
+    75d1deb724454e25ae5673b6003be7dd/1: A reward can be a score or a comparison, designed or discovered
+    cdcb5f7998a841ac86dd0398220bbe9f/1: 'Designed: we write it'
+    a3a1d2b58c744119b604fb9af7b50d3c/1: 'Discovered: we measure it'
+    1b154c678382480db9574502a08acef8/1: 'A score: a number per answer'
+    524ed9c488b3481487553c9873edcffa/1: A checker. The tests pass, or the answer matches.
+    25a920ade8ac47c08ebae1b1e55246a8/1: A measured outcome, such as an A/B test or a clinical trial.
+    a94b245125a44649804c89d3b6f4b3e0/1: 'A comparison: which answer is better'
+    3f0b2f90564448a0b374b01ceff02025/1: An order the designer writes down, as in learning to rank.
+    a1156f80f3894d1489cda2fbea17db53/1: Human preferences between two answers. RLHF fits a reward model to these.
+- number: 32
+  id: f3669848d9bf
+  strings:
+    0d4f7bf24f2b6278fab8723e7a10934e/1: 'Recall from Lec 8: a KL penalty keeps the LLM near where it started'
+    06447562d245c5c94c91084d11dcc007/1: On reward alone, the LLM drifts toward answers that fool the reward model.
+    06447562d245c5c94c91084d11dcc007/2: 'So each answer’s reward is docked for moving:'
+    ddf5b424cf614d0fce86b8cdc9e66bb1/1: Blue grows as the LLM’s answers move away from ⟦1⟧, the LLM it started as. ⟦2⟧ is
+      a hyperparameter that sets the leash strength.
+    91b5d778774c111721273e005d662671/1: 'REINFORCE runs as before, on ⟦1⟧. Blue is not a baseline: it depends on the answer
+      ⟦2⟧, so it changes which answers win. Averaged over answers, blue is the KL divergence.'
+    592f18f5b54c5ae76a9b774bf73eccdf/1: ⟦1⟧Training Language Models to Follow Instructions with Human Feedback, NeurIPS 2022⟦/1⟧
+- number: 33
+  id: 7d83157fcf49
+  strings:
+    867b1ce790e4479483cb6d12802d1096/1: A step that goes too far spoils the next batch of answers
+    ee30b9cbc3784649af585095c1022de8/1: In supervised learning, a bad step gives a worse model, but the next batch of data
+      is the same as ever.
+    3ba060e526a0467f87bfb6fe888bc7f8/1: 'In policy gradient, the LLM samples its own training data:'
+    98a38f27ec6d4dada0fc1362d78c4240/1: 1. A step that goes too far gives a worse LLM.
+    98a38f27ec6d4dada0fc1362d78c4240/2: 2. The next batch is that LLM’s answers. They may all score 0, so nothing corrects
+      it.
+    98a38f27ec6d4dada0fc1362d78c4240/3: 3. Training may not recover.
+    931f1ae0007b4b39b44a0346e69fba3b/1: The KL penalty guards the whole run, not each step. So also keep each update close
+      to ⟦1⟧, the LLM that sampled the batch.
+    c85b0e2d7f314a69b1d4e3a6092f7c18/1: ⟦1⟧Training Language Models to Follow Instructions with Human Feedback, NeurIPS 2022⟦/1⟧
+- number: 34
+  id: 554adef0d312
+  strings:
+    d1ab673ea11142c4b4a3be0f70adb526/1: TRPO keeps each update within a KL limit of the old LLM
+    bac342f2c82b4307aab8f8a8a328b12e/1: 'The batch’s answers came from ⟦1⟧. The ratio ⟦2⟧ is the one inside the KL penalty’s
+      blue log, with ⟦3⟧ in place of ⟦4⟧. It reweights the answers to score a nearby ⟦5⟧:'
+    08436b10205e447ab8ca1f6a34bfb345/1: 'TRPO raises the left side, and limits how far ⟦1⟧ may move:'
+    2cd016701ae7470f9a2b2040360537ea/1: 'At ⟦1⟧, the gradient of ⟦2⟧ is ⟦3⟧: the baseline update.'
+    b4bbca51b5ca47f7a80abac7c72f6082/1: A hard limit is costly to enforce. PPO’s first version turned it into a penalty, ⟦1⟧.
+      The version used today clips ⟦2⟧ instead.
+    583cfd7d708e42ddb2b27e9013a1fc31/1: ⟦1⟧Trust Region Policy Optimization, ICML 2015⟦/1⟧ · ⟦2⟧Proximal Policy Optimization
+      Algorithms, OpenAI 2017⟦/2⟧
+- number: 35
+  id: 1bbe8683e120
+  strings:
+    fd91f59add1743e1b28d81ca6c024268/1: PPO clips the ratio, so an answer stops pulling past 1 ± ε
+    c100603798d9418382c0939e2ee066b2/1: 'The figure’s ⟦1⟧ is ⟦2⟧, not the score. Red dot: the start, ⟦3⟧.'
+    c100603798d9418382c0939e2ee066b2/2: '⟦1⟧, a good answer: raising ⟦2⟧ helps, but only up to ⟦3⟧. Past that the objective
+      is flat and the gradient is zero.'
+    c100603798d9418382c0939e2ee066b2/3: '⟦1⟧, a bad answer: lowering ⟦2⟧ helps, but only down to ⟦3⟧.'
+    c100603798d9418382c0939e2ee066b2/4: A move the wrong way is never clipped, so a mistake can still be undone.
+    b17dfb376ebc4f7e96ad9a216daf7027/1: ⟦1⟧Proximal Policy Optimization Algorithms, OpenAI 2017⟦/1⟧
+- number: 36
+  id: 278a5461807c
+  strings:
+    f8ffcc76d48d422b89e3f208c9e789ec/1: GRPO scores each answer against the others to the same prompt
+    7e036891a14443c382708a89ca330b0d/1: ⟦1⟧ is one prompt, ⟦2⟧ are the LLM’s sampled answers, and ⟦3⟧ their rewards.
+    7e036891a14443c382708a89ca330b0d/2: The group’s mean reward is the baseline, so GRPO trains no value model. It keeps PPO’s
+      clipped ratio.
+    89b96b5bb0f64ddeb0bdbba1714ab2cf/1: GRPO drops PPO’s value model, a second network often about the size of the LLM. Each
+      prompt has its own baseline, so passing a hard prompt counts for more than an easy one.
+    1834054e4e174c559c7eb553d84797d1/1: '⟦1⟧DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models,
+      DeepSeek 2024⟦/1⟧'
+- number: 37
+  id: b26a7f0de769
+  strings:
+    cc8e481a8b6249b8a904ac05fd05f18f/1: RLVR replaces the reward model with a checker
+    94105604547747e291a471023e05f7d8/1: “RLVR leverages the existing RLHF objective but replaces the reward model with a verification
+      function.”
+    ceeda6fba10d8e87e7dc7299b71c9af4/1: A checker needs no human raters and no trained reward model.
+    df7f8cff51bd45b0beedf1922f52d936/1: '⟦1⟧Tülu 3: Pushing Frontiers in Open Language Model Post-Training, Ai2 2024⟦/1⟧'
+- number: 38
+  id: 0b1b57828c1f
+  strings:
+    41a47b97ade9216e949437b5af42da94/1: Each method puts a different weight on the same gradient
+    82502ddb4a2ce0e92300c6b4d1162b11/1: The answers come from
+    9816256c354310dba25053326567c316/1: Scaling factor on ⟦1⟧
+    265f05002059f4ca02fedbc82f3b31e4/1: Keeps each update small
+    8c97aa3496e68550d766affdd0a10819/1: REINFORCE
+    c16ac31b93be5adb7a627f6acf60bda3/1: one sample from the LLM
+    4a72f5e41eeead9c9a94c637e35107d8/1: nothing
+    1b18cb200eb39fe87f84c71e5cc283b6/1: PPO
+    0c0eca5f937b83a0507a3293f409a79a/1: a batch from ⟦1⟧, reused for several steps
+    9ed08df1f5700ab16ba2549e8fb1e271/1: the clip on ⟦1⟧
+    f1cfa5a56292146d32a5f95044bed12b/1: GRPO
+    9b592e80c6573f915f63122bf7895373/1: ⟦1⟧ samples to one prompt
+    9a68b56367017da98d79b6eff020219b/1: PPO’s clip
+    114ef6f3a4edc0a4761865e47fd47d4f/1: RLVR
+    2f675448db1bd69f619b6cdaeac094be/1: as in PPO or GRPO
+    8505f6c33b639edf12757c71118cce91/1: the same, with ⟦1⟧ from a checker
+    55e5a6a88125020ec195d86740002c7a/1: PPO’s clip
+    497d7122bad88118331759d9c09f10c0/1: All four can also add the KL penalty to ⟦1⟧, so the LLM stays near ⟦2⟧ over the whole
+      run.
+- number: 39
+  id: 05e39a12d12a
+  strings:
+    850ba6566d3f4dbdb920ab1472c78c50/1: Outline
+    046d9825b04247778c912fb60dbdf21d/1: A. Efficiency
+    046d9825b04247778c912fb60dbdf21d/2: B. REINFORCE
+    046d9825b04247778c912fb60dbdf21d/3: C. PPO, GRPO, RLVR
+    046d9825b04247778c912fb60dbdf21d/4: D. Prompting and search at inference
+- number: 40
+  id: ebb31ea681df
+  strings:
+    dbdbe404183d400eb1e2a2e30298425c/1: A language model can learn a task from examples in its prompt
+    90fa4b63565110b0f885770ebd056ded/1: A few-shot prompt puts worked examples before the question (left). No weights change;
+      the model only reads.
+    5219852ace6b60cd1373560fdc18b3c5/1: 'Right: on a task of removing random symbols from a word, accuracy climbs with the
+      number of examples in the prompt, and far more steeply for the 175B model.'
+    b9df0781bf9444b4869a40418dde0338/1: ⟦1⟧Language Models are Few-Shot Learners, NeurIPS 2020⟦/1⟧
+- number: 41
+  id: 227933b24f65
+  strings:
+    5faaedf29196eb690d179bbccf9c30bd/1: Learning from the prompt can be gradient descent in disguise
+    5343f56db79d767b1a35af5adb76d7c4/1: A transformer was trained to predict ⟦1⟧ for a new ⟦2⟧ from a prompt of ⟦3⟧ pairs,
+      each prompt a fresh linear regression problem.
+    e10630c75fdb0fdcaf80cdf228f8d402/1: 'Purple: its loss while it is being trained, over many such prompts. It falls to the
+      loss of one gradient-descent step on each prompt’s pairs (green).'
+    8dc8775e1fd2442a132de50e9c01d16b/1: Once trained, its weights stay fixed. For each new prompt, the forward pass does the
+      fitting.
+    08f63b328ff76cb078635a98885778aa/1: On a pretrained LLM, in-context learning and a gradient step change the output differently;
+      still active area of research.
+    e3a11945e68af62a5b47862b78a2e783/1: ⟦1⟧Transformers Learn In-Context by Gradient Descent, ICML 2023⟦/1⟧⟦2⟧⟦3⟧Do pretrained
+      Transformers Learn In-Context by Gradient Descent?, ICML 2024⟦/3⟧
+- number: 42
+  id: e10b6e4465d7
+  strings:
+    0e8957b340404f1caa051ce2a1478a8c/1: With chain-of-thought, the LLM writes its steps before the answer
+    ee8839c9228641b1bb05300f6547acf3/1: A chain-of-thought prompt shows worked steps before the answer (blue). The LLM then
+      writes its own steps (green).
+    4d7d3c3f13ae48839648bfc2bab5496b/1: The steps are extra tokens. Every later token attends to them, as to any earlier row
+      of ⟦1⟧ and ⟦2⟧.
+    2f2a0503f2794817872cddb38d774c60/1: Reasoning models do this by default. The thinking tokens are billed as output.
+    dd48da8d68e24c7cba9d005a63a9f34c/1: ⟦1⟧Chain-of-Thought Prompting Elicits Reasoning in Large Language Models, NeurIPS
+      2022⟦/1⟧
+- number: 43
+  id: 2a3aa5ec8f8f
+  strings:
+    2959b8a13539414d93cfca31987c9977/1: The likeliest next token does not necessarily give the best answer
+    7004d82fd1214c0f89e1b48c68f654e9/1: Greedy decoding takes the most probable token at every step.
+    7004d82fd1214c0f89e1b48c68f654e9/2: 'Say there are three two-token answers:'
+    6156788d78f640839baad6ea5e6409d5/1: Answer
+    0d125ced6b9944c6af5748490d3df887/1: First token
+    fe6567ea66264295a6af50c2b68ffb4f/1: Second token
+    cd3760a2d79b430ab5875e2f7083d515/1: Whole answer
+    700f2d924dc84926a979f868366a128f/1: A B
+    eaed31cdedf2415485ba9626fb9e62cd/1: A C
+    99b1f4baefb54246b17b4d2751d2f86a/1: D E
+    27bd85a2316441c4b2d8f765d2302ce7/1: Greedy takes A first, at 0.6, and ends at 0.30. The best answer starts with D.
+    1e282c7e7549471a9128cd5d27440fec/1: Search looks at more than one path before it commits.
+- number: 44
+  id: bb8698d31ef2
+  strings:
+    3b5bf53fa6a5469fb5ce09aa977a8e12/1: Sample many answers, and let a checker pick
+    0405708390c9472a913b19f869fc4797/1: 'Checking is easier than generating: run the tests, or compare with the answer key.'
+    a997dfeb4e5c42ac9b486e2adb0c70de/1: 'Best of ⟦1⟧: sample ⟦2⟧ answers and keep one that passes. If one answer passes with
+      probability ⟦3⟧:'
+    d738a9a7ece24c9db8e3286563865644/1: Samples ⟦1⟧
+    a98d1c4ec3fd44479618d010820d938b/1: Chance at least one passes
+    9806aa9b35414a1590d4b1fd70ade2fc/1: Tokens
+    17b768d3acae4c83a76957e336321e11/1: over 99.9%
+    7342420d38b34ccfa00a3ddb79b071ab/1: 'With ⟦1⟧. The price is section A’s: ⟦2⟧ times the tokens, on every request.'
+    410eb3d596f0439f8a6ed2a941a34f9f/1: 'Here no weights change. GRPO is the training version: the same group of samples and
+      the same checker, used to update the weights.'
+    4603c8611afa4baf9e873dd11e75fbb6/1: Assumes each sample passes independently at rate ⟦1⟧. A prompt the LLM never solves
+      gains nothing.
+- number: 45
+  id: 7b557228dab8
+  strings:
+    ef74478a41874530b945a964f6e07150/1: What the machinery changes in our choices
+    79570995b5674fcb8c91015d2fc21923/1: Keep a long prompt’s opening the same across requests, so the provider’s cache can
+      reuse it; every extra token costs memory per user.
+    79570995b5674fcb8c91015d2fc21923/2: 'Price follows batch size, experts per token, and bits per weight: a faster stream
+      costs more, and a mixture-of-experts or 4-bit model costs less to run.'
+    79570995b5674fcb8c91015d2fc21923/3: Whatever the reward scores, training amplifies. Check what a checker or judge rewards
+      before training on it.
+    79570995b5674fcb8c91015d2fc21923/4: Sampling more answers and checking them buys quality at a price per request. Training
+      on the ones that pass makes them the default.

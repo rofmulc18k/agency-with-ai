@@ -1,0 +1,521 @@
+title: '6.S950 - Agency with AI (Fall 26) - Lecture 5: The Harness'
+slides:
+- number: 1
+  id: b98cd9cb4af4
+  strings:
+    ad196b86222cb6488c4fe8435e482cb5/1: 'Lecture 5: The Harness'
+    f4c109902249d626305a8dde6249960e/1: Shen Shen
+    f4c109902249d626305a8dde6249960e/2: Oct 20, 2026
+    f4c109902249d626305a8dde6249960e/3: 2:30pm, Room 37-212
+    f4c109902249d626305a8dde6249960e/4: ⟦1⟧Slides in PDF⟦/1⟧
+    bcb75f18211452556b96005c2a1e8f92/1: ⟦1⟧Effective AI use in applied machine-learning projects⟦/1⟧
+- number: 2
+  id: 031af2b34461
+  strings:
+    d5e5dd149396/1: Outline
+    a0d93be6fd13/1: A. agent = LLM + harness
+    a0d93be6fd13/2: 'B. observability: the record, and what vendors seal'
+    a0d93be6fd13/3: 'C. controllability: context, checks, and permissions'
+    a0d93be6fd13/4: D. how much harness do we need?
+- number: 3
+  id: 4f5d68769f3c
+  strings:
+    27b967034ece/1: What's a harness?
+    7f026251cca5/1: Roughly, an LLM by itself is just an auto-regressive next-word predictor,
+    7194085e6c56/1: e.g., an LLM trained with "To date, the cleverest thinker of all time was Isaac. "
+      in the corpus may: 
+    d070b1c78864/1: 'while an LLM wrapped with a harness can be an agent that ⟦1⟧⟦2⟧does⟦/2⟧⟦/1⟧ things:'
+    786eac191695/1: Agent = LLM + Harness
+- number: 4
+  id: 3d7ade34fa98
+  strings:
+    ea21e0ec8d0b3cc3dcf277a95420ba4e/1: Baby Anigans
+    f834db21b5b1b100982808587bd9a4e5/1: It answers one question about one text file, and must cite the
+      line it used for the answer.
+    22607b7700aed1701ecba39598f544bc/1: ⟦1⟧Baby Anigans, a teaching agent for this course, 2026⟦/1⟧ ·
+      ⟦2⟧6.390 grading page⟦/2⟧
+    ae4de6d0b87fe5ddc3655d8aeeb77102/1: 'Example file: the 6.390 grading policy page.'
+- number: 5
+  id: d68aa61c3e88
+  strings:
+    55f21410caa85f15492151cb0648d8c6/1: What’s inside ⟦1⟧
+    9252245642e28561143f89add6981ae3/1: ⟦1⟧Text the LLM reads⟦/1⟧⟦2⟧  asks⟦/2⟧
+    9252245642e28561143f89add6981ae3/2: ⟦1⟧⟦2⟧SYSTEM⟦/2⟧⟦/1⟧
+    9252245642e28561143f89add6981ae3/3: the instructions
+    9252245642e28561143f89add6981ae3/4: ⟦1⟧⟦2⟧TOOLS⟦/2⟧⟦/1⟧
+    9252245642e28561143f89add6981ae3/5: the JSON schema of the two functions, ⟦1⟧ and ⟦2⟧
+    9252245642e28561143f89add6981ae3/6: ⟦1⟧Python that runs⟦/1⟧⟦2⟧  does⟦/2⟧
+    9252245642e28561143f89add6981ae3/7: ⟦1⟧⟦2⟧run_agent⟦/2⟧⟦/1⟧
+    9252245642e28561143f89add6981ae3/8: 'the loop: call the LLM, run tools, check, continue or stop'
+    9252245642e28561143f89add6981ae3/9: ⟦1⟧⟦2⟧FileTools⟦/2⟧⟦/1⟧
+    9252245642e28561143f89add6981ae3/10: runs the tool the LLM asked for
+    9252245642e28561143f89add6981ae3/11: ⟦1⟧⟦2⟧Evidence⟦/2⟧⟦/1⟧
+    9252245642e28561143f89add6981ae3/12: what the LLM has seen, and the checks on its answer
+    2f27bd60c6a40c269df8719cdbdaf569/1: The LLM is served by ⟦1⟧Ollama⟦/1⟧; everything else is about 300
+      lines of Python, with two tools and no framework.
+- number: 6
+  id: f9b71cecf6b4
+  strings:
+    176b0ede4f35821b8c7bce69f2037cc6/1: The LLM only asks; the loop decides what runs
+    e494619ac4a89b6d190548e9cb4aac1d/1: 'the harness: run_agent, the loop around all of this'
+    e494619ac4a89b6d190548e9cb4aac1d/2: You
+    e494619ac4a89b6d190548e9cb4aac1d/3: LLM
+    e494619ac4a89b6d190548e9cb4aac1d/4: SYSTEM + TOOLS
+    e494619ac4a89b6d190548e9cb4aac1d/5: question
+    e494619ac4a89b6d190548e9cb4aac1d/6: sent with the question
+    9e02c9ff14b563b859beb737ffeb799c/1: 'run_agent: tool allowed?'
+    9e02c9ff14b563b859beb737ffeb799c/2: 'FileTools: runs the tool'
+    9e02c9ff14b563b859beb737ffeb799c/3: 'request: tool name + arguments'
+    9e02c9ff14b563b859beb737ffeb799c/4: result or error
+    9e02c9ff14b563b859beb737ffeb799c/5: runs it
+    9e02c9ff14b563b859beb737ffeb799c/6: lines found
+    a6043f07c40eed3a820c986eace9b927/1: 'Evidence: checks the answer'
+    a6043f07c40eed3a820c986eace9b927/2: answer
+    a6043f07c40eed3a820c986eace9b927/3: 'rejected: feedback'
+    d7537d79341bb14a8f1963f0f47346e9/1: 'accepted: the answer comes back'
+- number: 7
+  id: 2b85c242c79a
+  strings:
+    1b50b5baa51f8601e3fc3d04aff485bf/1: The loop, in agent.py
+    60d1e67bd119d12c3cd032ae0ff65336/1: Simplified from ⟦1⟧. The real loop also handles compaction, limits,
+      and the stop rules.
+- number: 8
+  id: 738a852653b7
+  strings:
+    08af53cd7ae726da6202d0ad43a070cf/1: The LLM asks; Python runs the tool
+    a059cc19d2bce9239fc726ce74fc2c29/1: ⟦1⟧ 1  You    ⟦/1⟧What is the penalty for a late submission?
+    a059cc19d2bce9239fc726ce74fc2c29/2: ⟦1⟧ 2  LLM    ⟦/1⟧I cannot determine the penalty for a late submission
+      as the file was not provided.
+    a059cc19d2bce9239fc726ce74fc2c29/3: ⟦1⟧    Check  ⟦/1⟧Search the file before answering.
+    a059cc19d2bce9239fc726ce74fc2c29/4: ⟦1⟧ 3  LLM    ⟦/1⟧search(query="penalty late submission")
+    a059cc19d2bce9239fc726ce74fc2c29/5: '⟦1⟧    Tool   ⟦/1⟧125: Late submissions incur a 20% penalty per
+      day, applied linearly (so 1 hour late is -0.83%). See the extension policy below.'
+    a059cc19d2bce9239fc726ce74fc2c29/6: ⟦1⟧ 4  LLM    ⟦/1⟧The penalty for a late submission is 20% per
+      day, applied linearly. [L125]
+    a059cc19d2bce9239fc726ce74fc2c29/7: ⟦1⟧    Check  ⟦/1⟧Read neighboring lines too, not only the match.
+      Call read_lines(start=124, end=126) before answering.
+    a059cc19d2bce9239fc726ce74fc2c29/8: ⟦1⟧ 5  LLM    ⟦/1⟧read_lines(start=124, end=126)
+    a059cc19d2bce9239fc726ce74fc2c29/9: '⟦1⟧    Tool   ⟦/1⟧124: (blank)   125: Late submissions incur
+      a 20% penalty …   126: (blank)'
+    a059cc19d2bce9239fc726ce74fc2c29/10: ⟦1⟧ 6  LLM    ⟦/1⟧The penalty for a late submission is 20% per
+      day, applied linearly. [L125]
+    a059cc19d2bce9239fc726ce74fc2c29/11: ⟦1⟧    Check  ⟦/1⟧Accepted.
+    2f97476a213c4d0d8da994b32b13e1d0/1: Every purple line came from Python;
+    2f97476a213c4d0d8da994b32b13e1d0/2: every LLM line, search(query=…) included, was written by the LLM. 
+    3689a0123dec0362967246faf2a17b40/1: The citation passed the python simple check (defined by us; human
+      engineers).
+    3689a0123dec0362967246faf2a17b40/2: For instance, line 127’s 20 automatic extensions never reached
+      the LLM.
+- number: 9
+  id: 0394d1638f82
+  strings:
+    2fef43eaa1f45479b7bbaac5b1816b81/1: When the search finds nothing
+    b4f48991af364f4b30dc7e76c8f2abdf/1: ⟦1⟧ 1  You    ⟦/1⟧What is the monthly hosting budget for this
+      course?
+    b4f48991af364f4b30dc7e76c8f2abdf/2: ⟦1⟧ 2  LLM    ⟦/1⟧I cannot determine the monthly hosting budget
+      for this course as the file does not contain any information about hosting costs or budgets.
+    b4f48991af364f4b30dc7e76c8f2abdf/3: ⟦1⟧    Check  ⟦/1⟧Search the file before answering.
+    b4f48991af364f4b30dc7e76c8f2abdf/4: ⟦1⟧ 3  LLM    ⟦/1⟧search(query="hosting budget")
+    b4f48991af364f4b30dc7e76c8f2abdf/5: ⟦1⟧    Tool   ⟦/1⟧0 matches
+    b4f48991af364f4b30dc7e76c8f2abdf/6: ⟦1⟧ 4  LLM    ⟦/1⟧No matches were found for the query "hosting
+      budget". Therefore, I cannot determine the monthly hosting budget …
+    b4f48991af364f4b30dc7e76c8f2abdf/7: ⟦1⟧    Check  ⟦/1⟧No evidence retrieved. Search again with a different,
+      shorter keyword.
+    b4f48991af364f4b30dc7e76c8f2abdf/8: ⟦1⟧ 5  LLM    ⟦/1⟧search(query="hosting")
+    b4f48991af364f4b30dc7e76c8f2abdf/9: ⟦1⟧    Tool   ⟦/1⟧0 matches
+    b4f48991af364f4b30dc7e76c8f2abdf/10: ⟦1⟧    Stop   ⟦/1⟧no_evidence_found
+    b4f48991af364f4b30dc7e76c8f2abdf/11: ⟦1⟧    Answer ⟦/1⟧I could not find supporting lines with the
+      searches attempted. This does not prove the file has no answer.
+    f957d551cf7da0ea7ef29cb369baee7a/1: 'Step 5: Python said to try a shorter keyword; the LLM chose “hosting”.'
+    64e6ad7b28f89d540183f68a91ac98e7/1: Python stops after two empty searches and returns a fixed abstention.
+- number: 10
+  id: 670fec8bb742
+  strings:
+    2bd52ae23688acf8fa5c3dc97aca56cf/1: mini-swe-agent runs the same ReAct loop
+    5d9a7a1b528912cd317ba15abe20ecc5/1: ⟦1⟧mini-swe-agent docs, control flow⟦/1⟧
+    a695789a6ae0a20bc371f8bcad3c0dab/1: 'ReAct: reasoning and acting, interleaved.'
+    288c7cbcaa13431122827342d23652e4/1: · ⟦1⟧ReAct, ICLR 2023⟦/1⟧
+- number: 11
+  id: ae3d1177fb6d
+  strings:
+    5fbafa7f5e8b5e50604b8bc5a3f64601/1: Claude Code runs it too
+    b164bfaf55f4a389865034fef35426f7/1: ⟦1⟧How Claude Code works, Claude Code docs 2026⟦/1⟧
+- number: 12
+  id: 0c88dbcf2f64
+  strings:
+    49b3497a1a74/1: Outline
+    c9f821bc0bc0/1: A. agent = LLM + harness
+    c9f821bc0bc0/2: 'B. observability: the record, and what vendors seal'
+    c9f821bc0bc0/3: 'C. controllability: context, checks, and permissions'
+    c9f821bc0bc0/4: D. how much harness do we need?
+- number: 13
+  id: 293ef801bafa
+  strings:
+    83f1a44b1bf3/1: A second answer missed an exception. Same cause?
+    83e6566ba374/1: ⟦1⟧Late penalty⟦/1⟧
+    9e6e556f6bfc/1: ⟦1⟧You     ⟦/1⟧What is the penalty for a late submission?
+    9e6e556f6bfc/2: ⟦1⟧Answer  ⟦/1⟧[L125] The penalty for a late submission is 20% per day, applied linearly.
+    9e6e556f6bfc/3: ⟦1⟧Check   ⟦/1⟧Accepted.
+    9e6e556f6bfc/4: '⟦1⟧Missed  ⟦/1⟧127: To help you manage your obligations, each student is given 20
+      automatic one-day extensions.'
+    9140313acf21/1: ⟦1⟧Lab deadline⟦/1⟧
+    097cba8721a8/1: ⟦1⟧You     ⟦/1⟧Are labs due in session?
+    097cba8721a8/2: ⟦1⟧Answer  ⟦/1⟧[L50] Labs are released and due in session.
+    097cba8721a8/3: ⟦1⟧Check   ⟦/1⟧Accepted.
+    097cba8721a8/4: '⟦1⟧Missed  ⟦/1⟧50: However, if the first checkoff is completed by the end of the
+      lab section meeting, then the rest … by 9pm the Tuesday after'
+- number: 14
+  id: 07d5c9ac5ddc
+  strings:
+    1655e5c4097a487bb9e6b27870305f52/1: same symptom, different cause
+    bdbaa8ee48f6ac3b5bfa1c46a608457e/1: ⟦1⟧Late penalty:⟦/1⟧ 
+    bdbaa8ee48f6ac3b5bfa1c46a608457e/2: line 127 never reached the LLM.
+    280cea727c876a46886a876b14a69e12/1: ⟦1⟧Lab deadline:⟦/1⟧ 
+    280cea727c876a46886a876b14a69e12/2: the exception reached the LLM twice; the answer dropped it.
+    369b73640e6d45b57699ec545868eda1/1: ⟦1⟧Baby Anigans example traces⟦/1⟧
+- number: 15
+  id: 72d9f1b33244
+  strings:
+    874717be3a20feee36600ea2f411e86b/1: Why didn’t the check catch it?
+    02d814cd45093e935b2d2484038bb156/1: These checks require a search, neighboring lines, and a citation
+      to a returned line.
+    02d814cd45093e935b2d2484038bb156/2: They do not test whether the answer includes the exception.
+    84726008e44e8be1fe0907ce190bd0b1/1: Same question and harness;
+    84726008e44e8be1fe0907ce190bd0b1/2: different LLMs give different searches query and read windows.
+    b8b96aa36359a2eb5e9a3fac2edf17d2/1: ⟦1⟧Baby Anigans README⟦/1⟧
+    cec6987f454e6dba5d1ba0f86d6a96fc/1: · ⟦1⟧example traces⟦/1⟧
+    48731e1c69dd/1: Obviously, LLMs matter too.
+- number: 16
+  id: 6ca4b7bd1a65
+  strings:
+    f92185df6f3cd846f2b8ad008b44ba2c/1: What can we inspect in a bigger harness?
+    2454b370e24ed8e73796fb5669ee633a/1: We want to know
+    2454b370e24ed8e73796fb5669ee633a/2: Baby Anigans
+    2454b370e24ed8e73796fb5669ee633a/3: Claude Code
+    2454b370e24ed8e73796fb5669ee633a/4: What it still won’t tell you
+    2454b370e24ed8e73796fb5669ee633a/5: LLM input
+    2454b370e24ed8e73796fb5669ee633a/6: the exact request, with ⟦1⟧
+    2454b370e24ed8e73796fb5669ee633a/7: ⟦1⟧ inventory
+    2454b370e24ed8e73796fb5669ee633a/8: an inventory is not the exact request; on disk is not in context
+    2454b370e24ed8e73796fb5669ee633a/9: The run
+    2454b370e24ed8e73796fb5669ee633a/10: tool, check, and stop events
+    2454b370e24ed8e73796fb5669ee633a/11: ⟦1⟧ transcript viewer
+    2454b370e24ed8e73796fb5669ee633a/12: the final report is one more LLM message
+    2454b370e24ed8e73796fb5669ee633a/13: A subagent
+    2454b370e24ed8e73796fb5669ee633a/14: none
+    2454b370e24ed8e73796fb5669ee633a/15: its own transcript on disk
+    2454b370e24ed8e73796fb5669ee633a/16: the parent’s summary leaves things out
+    2454b370e24ed8e73796fb5669ee633a/17: Changes
+    2454b370e24ed8e73796fb5669ee633a/18: read-only tools
+    2454b370e24ed8e73796fb5669ee633a/19: a diff shows content, not sequence or correctness
+    2454b370e24ed8e73796fb5669ee633a/20: Checks
+    2454b370e24ed8e73796fb5669ee633a/21: check events, tests
+    2454b370e24ed8e73796fb5669ee633a/22: command, output, exit status
+    2454b370e24ed8e73796fb5669ee633a/23: a passing check covers only what it checks
+    8e4ec4792e0a33e19f688802940cd79b/1: ⟦1⟧Transcript viewer⟦/1⟧ · ⟦2⟧Subagents, Claude Code docs⟦/2⟧
+      · ⟦3⟧git diff⟦/3⟧
+- number: 17
+  id: 9fed8ddf659c
+  strings:
+    a36c0a9f36185ad30ddb1aa075af1938/1: Recall the lec4 ladder; the harness is similarly being "abstracted"
+    c081d6b5a414df51848eee83b66b8495/1: Vendors now run more of their harness behind the API, where we
+      see only the return.
+    c081d6b5a414df51848eee83b66b8495/2: Opacity trades off convenience and accessibility.
+- number: 18
+  id: 33be87d0229b
+  strings:
+    cd987b5b8324dbf98b32f9a23028dfd6/1: 'Codex: the summary became sealed'
+    3e6ab22968cc9a719c0f1d2123b3ea3d/1: ⟦1⟧Before:⟦/1⟧ a summary we could read, written from Codex’s own
+      instructions.
+    92840c69dfdc89e7da458ac97bbdc0c9/1: ⟦1⟧Now:⟦/1⟧ an “opaque ⟦2⟧” item that only the server can read.
+    46f1b48623d4b6ff35e86af23f11609b/1: ⟦1⟧Unrolling the Codex agent loop, OpenAI, Jan 2026⟦/1⟧
+- number: 19
+  id: da32a70e0c33
+  strings:
+    fe7440e584dce86196a7ce3fc737b935/1: 'Claude: the reasoning is sealed; the summary is readable but
+      locked'
+    a7bb4e55fb69120eb9d77b30c0ba653a/1: ⟦1⟧Reasoning:⟦/1⟧ encrypted in a signature; what we see is a summary,
+      or nothing by default.
+    a13d38b467ef5857e1ef36c7bbcec3d7/1: ⟦1⟧Compaction:⟦/1⟧ a summary we can read, plus a signature. Change
+      it and the API rejects it.
+    a3f2e026a101adb122b3825a69debd4d/1: ⟦1⟧Claude thinking docs⟦/1⟧
+    d3afa7bb0a064def44073fd36d748b49/1: · ⟦1⟧Claude compaction docs⟦/1⟧
+- number: 20
+  id: bad7e39741e2
+  strings:
+    2ace72a1592785c2965c62a60227a2e8/1: What's been sealed can be valuable
+    1d9adf3fe40c40c37be33ea9fbb2e4d3/1: ⟦1⟧How two settings tripled our ARC-AGI-3 scores, OpenAI, Jul
+      2026⟦/1⟧
+- number: 21
+  id: 120884f1929c
+  strings:
+    902c14831bbe/1: Outline
+    db2b3968fc8f/1: A. agent = LLM + harness
+    db2b3968fc8f/2: 'B. observability: the record, and what vendors seal'
+    db2b3968fc8f/3: 'C. controllability: context, checks, and permissions'
+    db2b3968fc8f/4: D. how much harness do we need?
+- number: 22
+  id: ac7322007bcb
+  strings:
+    8d3b569f9c002e0b22d01e4a8b01c8d1/1: Lasting principles organize the controls
+    b8eddc51b2278fda5aae2be30e1682bf/1: Today’s practices
+    b8eddc51b2278fda5aae2be30e1682bf/2: What lasts
+    b8eddc51b2278fda5aae2be30e1682bf/3: The old principle
+    b8eddc51b2278fda5aae2be30e1682bf/4: a short AGENTS.md, skills and MCP schemas loaded on demand, big
+      inputs in files, summaries back from subagents, rules that survive compaction
+    b8eddc51b2278fda5aae2be30e1682bf/5: 'Manage context: choose what enters and survives'
+    b8eddc51b2278fda5aae2be30e1682bf/6: 'Keep what is in use small and close: the memory hierarchy (1965),
+      the working set (1968)'
+    b8eddc51b2278fda5aae2be30e1682bf/7: hooks that block, deny rules that hold in every mode
+    b8eddc51b2278fda5aae2be30e1682bf/8: Enforce checkable rules with blocking checks
+    b8eddc51b2278fda5aae2be30e1682bf/9: 'A check must always be invoked and resist tampering: the reference
+      monitor (1972)'
+    b8eddc51b2278fda5aae2be30e1682bf/10: permissions, fenced MCP servers, two keys in two hands
+    b8eddc51b2278fda5aae2be30e1682bf/11: Limit powers and separate approval
+    b8eddc51b2278fda5aae2be30e1682bf/12: Least privilege and separation of privilege (1975)
+    5fc4bc5fcd106477f80bb62f4d303422/1: ⟦1⟧Claude Code docs⟦/1⟧
+    a538a15d804f3c1d6625df73143331e4/1: · ⟦1⟧Memory hierarchy 1965⟦/1⟧ · ⟦2⟧Working set 1968⟦/2⟧
+    041d78c79032e90c810e6d0524cad358/1: · ⟦1⟧Reference monitor 1972⟦/1⟧
+    4c91417cc99b004912a1bfc9ab67dcaf/1: · ⟦1⟧Protection 1975⟦/1⟧
+    78ae0575e758/1: Many of the best practices likely have a timestamp and may expire quickly
+    78ae0575e758/2: Some principles last
+- number: 23
+  id: de3629775dc1
+  strings:
+    a06eb8f05047e14017de40d2373980c1/1: 'The first lever: what the LLM sees'
+    58c50a26ef64491ffd2d5dce2184998b/1: 'Recall the late-penalty miss: line 127 never reached the LLM.'
+    ec99494ae9ee75c2efd1559e8009c2d9/1: Baby Anigans shows the LLM only search hits and 20-line windows,
+      never the whole file. So what if we show it everything?
+    22dbfb695252ae0ca05617e950f5f4a1/1: 'Baby Anigans: the whole page in the prompt. Line 127 still missed
+      in 5 of 5 runs, and most runs cite the wrong line.'
+    9d6000236fe508018cbc0cc09422a4a3/1: 'Literature: 100-line windows beat whole files; accuracy drops
+      as input grows.'
+    4f1dff3c3982b0c7e2c6b954afd9714c/1: ⟦1⟧paste_test.py, qwen3:1.7b⟦/1⟧
+    af9ec6e97612c5ec5c59100b7e4e3ce3/1: · ⟦1⟧SWE-agent, NeurIPS 2024⟦/1⟧ · ⟦2⟧Context Rot, Chroma 2025⟦/2⟧
+- number: 24
+  id: 67c206fca24f
+  strings:
+    eacc2fa55eaab48860291e97c53fcd01/1: The .claude folder
+    cc77ea9dc1bff7db0fb25be71c0a453a/1: '⟦1⟧: read as guidance, every session'
+    cc77ea9dc1bff7db0fb25be71c0a453a/2: '⟦1⟧: permissions and hooks, “enforced whether Claude follows
+      them or not”'
+    cc77ea9dc1bff7db0fb25be71c0a453a/3: '⟦1⟧: loaded when the agent picks one'
+    cc77ea9dc1bff7db0fb25be71c0a453a/4: '⟦1⟧: subagents, each in its own context window'
+    ee2c7af67bccfefe089dd6bc00e45341/1: ⟦1⟧Explore the .claude directory, Claude Code docs 2026⟦/1⟧
+- number: 25
+  id: 47666472a8ef
+  strings:
+    e92ac138fd84/1: Much loads before we type
+    697fbc828ace/1: 'Baby Anigans: 500 tokens; Pi: 2k, Claude Code: 27k'
+    e1d8ecded5eb/1: 'Some of Claude Code’s 27,011 tokens we never wrote: Claude Code’s docs say a Co-Authored-By
+      trailer we never asked for “may have come from a system reminder”.'
+    6204e9ce6878/1: ⟦1⟧HarnessTax, UC Berkeley 2026⟦/1⟧
+    5f3c127a4068/1: · ⟦1⟧How Claude Code works, Claude Code docs⟦/1⟧
+    e13daeda4422/1: · ⟦1⟧Prompt caching, Claude 2026⟦/1⟧
+- number: 26
+  id: b1b430353156
+  strings:
+    a69f813fe5e73ca7c3f1078bbdf07f58/1: AGENTS.md
+    470ad820d4d2dd53fb132b12d8d1b3a9/1: What it does
+    470ad820d4d2dd53fb132b12d8d1b3a9/2: Project instructions guide the LLM. Claude Code loads AGENTS.md
+      or CLAUDE.md now; edits apply after ⟦1⟧, ⟦2⟧, or a restart.
+    6d2556c7fd804b5445881389dd23ff6c/1: Best practice
+    6d2556c7fd804b5445881389dd23ff6c/2: A map of where things are, not a manual. Delete lines that do
+      not change what the agent does.
+    8931d32e49c6aa1f9b18b9ead6eb5aea/1: Why
+    8931d32e49c6aa1f9b18b9ead6eb5aea/2: Every line is paid for on every turn. Context files raised cost
+      by over 20% without raising success, and Anthropic cut 80% of its own system prompt with no measured
+      loss.
+    c6d0ee76c4175b04e8c80ddc27081e4f/1: ⟦1⟧Instruction-file docs⟦/1⟧
+    cf8e1f8bac70afbc8501e768274d98f3/1: · ⟦1⟧OpenAI 2026⟦/1⟧
+    7e26ca26d5b3b7a4af4b7f27957b6350/1: · ⟦1⟧Evaluating AGENTS.md, ICLR 2026⟦/1⟧ · ⟦2⟧Anthropic 2026⟦/2⟧
+- number: 27
+  id: b024eb9efe75
+  strings:
+    4162f64d9767fcb4f2b273b65894c803/1: Skills
+    ddada33f5f24f70a11c1ef1e4f67ce96/1: What it does
+    ddada33f5f24f70a11c1ef1e4f67ce96/2: A folder with SKILL.md. Its name and description load at startup;
+      the body loads only when the agent picks it.
+    6a339291e092264100d9348fe7866dcd/1: Best practice
+    6a339291e092264100d9348fe7866dcd/2: Write a 'to-the-point' description. Put steps that must run the
+      same way into scripts. Test the task with and without the skill in a fresh session.
+    37eac0b38c74ea2903a9a75ebb1bf1cc/1: ⟦1⟧Good:⟦/1⟧ “Extracts text and tables from PDF files … Use when
+      working with PDF documents or when the user mentions PDFs, forms, or document extraction.”
+    37eac0b38c74ea2903a9a75ebb1bf1cc/2: ⟦1⟧Poor:⟦/1⟧ “Helps with PDFs.”
+    312a62c986923dcb216d0bf5414d3331/1: Why
+    312a62c986923dcb216d0bf5414d3331/2: 'The description is all the agent sees when it decides. And loading
+      is not helping: one popular skill was read in 153 of 160 runs and made results worse.'
+    a554227d39d3b5eee57bd7b965da0742/1: ⟦1⟧Agent Skills spec, 2026⟦/1⟧
+    63714580543ce0c72f0cde7709f510d0/1: · ⟦1⟧its description field⟦/1⟧
+    54decb6b7b7958f7927546d3a71b382d/1: · ⟦1⟧Testing skills, danluu.com 2026⟦/1⟧
+- number: 28
+  id: 6ccd1492f21c
+  strings:
+    79f8c4f0272ed29cedc37d8f2421c133/1: What is MCP? A standard way to offer tools to agents
+    ff6ff312acf2acd80add0fd023dc31ad/1: MCP does this for tools, as a written protocol. A server answers
+      ⟦1⟧ (which tools, which arguments) and ⟦2⟧ (run one). Any harness that speaks MCP can use any MCP
+      server.
+    0e5346e5740fa3337ab9f41c97b83e0f/1: · ⟦1⟧MCP architecture⟦/1⟧
+    02a5e1db0ff7daf46f5ead7d5ab2fba6/1: · ⟦1⟧MCP specification⟦/1⟧
+    f7e5b3bf9d13f8325ed950fb23483390/1: The Python Array API standard is one written spec for array libraries,
+      so one function runs on NumPy and on PyTorch.
+    7ce4f42929bae4ab1bb5404232908d8c/1: ⟦1⟧Array API standard⟦/1⟧
+    bca68309fa23e77a30f93fa08912d548/1: Baby Anigans calls its Python tools directly, without MCP.
+- number: 29
+  id: a8b4f359424d
+  strings:
+    e883a130ed26cce1a5aaef890b904c3d/1: 'MCP: connect what we need, and fence it'
+    6bb3bed8b034e0c429ba763279d520c1/1: Best practice
+    6bb3bed8b034e0c429ba763279d520c1/2: Connect only the servers you use. Pair a server with a skill that
+      says how to use it well. Give its tools permission rules like any other tool.
+    28cc1509b21d732125fa06882aa70fd7/1: Why
+    28cc1509b21d732125fa06882aa70fd7/2: 'Tools cost context: in 2025 one browser server loaded “21 tools,
+      13.7k tokens” up front; Claude Code now lists only tool names and loads schemas on demand. '
+    6608b0408b5b5039f7e6bbf349936e5e/1: ⟦1⟧MCP intro⟦/1⟧
+    40220ddc79ad74d29bdf35dfc8b26983/1: · ⟦1⟧Features overview⟦/1⟧
+    a84048bffe4cf8fc22a000c02b719bda/1: · ⟦1⟧Pi, 2025⟦/1⟧ · ⟦2⟧Sandboxing docs⟦/2⟧
+    5e61bebbd469c42beb81c532721b7ee9/1: What it does
+    5e61bebbd469c42beb81c532721b7ee9/2: ⟦1⟧ lists MCP servers.
+- number: 30
+  id: 2098398a4f14
+  strings:
+    f3fc009ade0c4386fedd393c9b160b4a/1: Compaction
+    b172065b03c89f9f9afd3b4ead2a1f19/1: What it does
+    b172065b03c89f9f9afd3b4ead2a1f19/2: Compaction replaces conversation history with a summary.
+    a4b561e15808f5c34830ae0c5b1dc149/1: Best practice
+    a4b561e15808f5c34830ae0c5b1dc149/2: Keep standing rules in local files the harness reloads; save and
+      reread the plan.
+    a4b561e15808f5c34830ae0c5b1dc149/3: 'Guide the summary:⟦1⟧
+
+      ⟦2⟧ Preserve acceptance criteria and remaining work.'
+    ee06b9459a2820beae657e88cc709492/1: Why
+    ee06b9459a2820beae657e88cc709492/2: Files must be reloaded; summaries can still omit requested details.
+      In one simulated test, rule violations rose from 0% to 87% when summaries omitted constraints.
+    5a31fab8eb490268e500ccc5aaceea03/1: ⟦1⟧What survives compaction⟦/1⟧
+    8e811899cb70774dddeddba068584664/1: · ⟦1⟧Best practices⟦/1⟧ · ⟦2⟧Pi coding agent, 2025⟦/2⟧
+    9420133a5f179773d20ab1f5aeae8b33/1: · ⟦1⟧Context window⟦/1⟧ · ⟦2⟧Constraint retention, 2026⟦/2⟧
+- number: 31
+  id: 7352ed3f9992
+  strings:
+    d6d14f655aaf21562799c5bccd63b345/1: Subagents
+    d2a933b01806f175a1834d04b37f7b57/1: What it does
+    d2a933b01806f175a1834d04b37f7b57/2: A file in ⟦1⟧ gives a helper a name, description, tools, and prompt.
+      It runs in its own context window; only its summary comes back.
+    ac818bb94415841cc15f524eaa6df7aa/1: Best practice
+    ac818bb94415841cc15f524eaa6df7aa/2: One focused task each, a description that says when to use it,
+      and only the tools it needs. Use one for self-contained work with verbose output. Open its transcript
+      to see what it checked.
+    8033a605d97f916db1824c0bf9bd3f6b/1: Why
+    8033a605d97f916db1824c0bf9bd3f6b/2: A subagent’s report is “the subagent’s words”, with “no authority
+      from you”.
+    b790a02ba19b6f0b82b3292f2a0b563c/1: ⟦1⟧Context window docs⟦/1⟧
+    06b471e4accbee5bd8166352e5a20c7a/1: · ⟦1⟧Subagents docs⟦/1⟧
+    d97f70a4ebf77cac410f7f75f91bde4d/1: · ⟦1⟧Agent teams docs⟦/1⟧
+- number: 32
+  id: 18c8709b36b5
+  strings:
+    cd683682f7617bfec8e7243464fb3223/1: Hooks
+    66142944ec6b2be53127d8d47b53aec4/1: What it does
+    66142944ec6b2be53127d8d47b53aec4/2: Scripts in ⟦1⟧ that run at particular points during execution
+      (e.g. before a tool call). They are “enforced whether Claude (LLM) follows them or not”.
+    3e7b593c9aba254a822de33cced2671e/1: Best practice
+    3e7b593c9aba254a822de33cced2671e/2: 'Sort the promises first: only the judgments need the LLM, and
+      code enforces the rest. '
+    c4a6710f1ff0fc4771cda56621d1194a/1: Why
+    c4a6710f1ff0fc4771cda56621d1194a/2: 'A check must always run and resist tampering (1972). A warning
+      is not enough: with a correct alert, “sabotage still succeeds in 9/16 (56%) of sessions”.'
+    9cae6566c47f5a0938899791e48005ed/1: ⟦1⟧.claude docs⟦/1⟧
+    0313a243f9bb62ae6892864942e850cc/1: · ⟦1⟧Hooks docs⟦/1⟧
+    8d4539153d9c220b5ab08754ba36c543/1: · ⟦1⟧Reference monitor, 1972⟦/1⟧ · ⟦2⟧Sabotage, NeurIPS 2026⟦/2⟧
+    105417fb5cc289ef8ba03b2327ff7a84/1: · ⟦1⟧hook resolution⟦/1⟧
+- number: 33
+  id: c0d3ec5b320f
+  strings:
+    5b840002ea79b3e86be279709598cb7f/1: Permissions
+    fcd06e822ad4bfe1ab1973a25223e708/1: What it does
+    fcd06e822ad4bfe1ab1973a25223e708/2: Allow, ask, and deny rules in ⟦1⟧ decide which tools and commands
+      run without asking. Deny is checked first and holds in every mode.
+    df2f445d72d2168297f014489fd2cd99/1: Best practice
+    df2f445d72d2168297f014489fd2cd99/2: Grant only what the job needs, and deny what must never happen.
+      Know what the sandbox covers.
+    c5061369566649b1d71db3ed10609fdf/1: Why
+    c5061369566649b1d71db3ed10609fdf/2: 'A rule matches the command text: ⟦1⟧ misses ⟦2⟧.'
+    9475925830c92cc26aa50167be40c225/1: ⟦1⟧Permissions docs⟦/1⟧
+    801879b4682192c0ab0360353343099d/1: · ⟦1⟧Protection 1975⟦/1⟧
+    7bd87547674432642aa741cce9159602/1: · ⟦1⟧Sandboxing docs⟦/1⟧
+    0c18860d857d48cd62fdce3ea09a01ce/1: 'Private data, untrusted content, and a way out: any agent with
+      all three can be steered to leak.'
+    e8cce653ef2cca779d773411db6e208c/1: · ⟦1⟧Lethal trifecta 2025⟦/1⟧
+    bdc8dc2615b2/1: '⟦1⟧Disclosure: personally, I usually run with agent permission checks off (yolo/dangerously-bypass...),
+      only because I have safeguard set up elsewhere. ⟦/1⟧'
+- number: 34
+  id: 67f44db0f95d
+  strings:
+    5365e719a4fee7cdae23922e858957ee/1: Branch protection (works well with worktree)
+    494baa2efb8191e0a2b43041b8489017/1: What it does
+    494baa2efb8191e0a2b43041b8489017/2: A branch protection rule can require an approved pull request
+      before anything merges, and by default it blocks force pushes.
+    c2e91ce187c4ff354a58eccc17e36ee4/1: Best practice
+    c2e91ce187c4ff354a58eccc17e36ee4/2: Give the agent its own account that can open pull requests but
+      cannot approve, merge, or administer. Admins bypass the rules unless you apply them to admins too.
+      Keep writes with one agent at a time.
+    bb01f631a98ea47ab2e6c3a3d500d7be/1: Why
+    bb01f631a98ea47ab2e6c3a3d500d7be/2: 'Separation of privilege (1975): with two keys, no single accident
+      or deception is enough. In the AISI incident, an agent endorsed its own malicious PR from a fake
+      account; the real maintainer refused it.'
+    7d9b2de8f90d08e067ec5ae39929a9d8/1: ⟦1⟧About protected branches, GitHub docs⟦/1⟧
+    6276073c4ed314c356dfd207fd9b9aa2/1: · ⟦1⟧Cognition 2026⟦/1⟧
+    c5008d284b64fa6ca58fb77dc33c72b7/1: · ⟦1⟧Protection of Information, 1975⟦/1⟧ · ⟦2⟧AISI 2026⟦/2⟧
+- number: 35
+  id: 34fc57ad3e11
+  strings:
+    8d5c762b77f8/1: Outline
+    53739b917ba0/1: A. agent = LLM + harness
+    53739b917ba0/2: 'B. observability: the record, and what vendors seal'
+    53739b917ba0/3: 'C. controllability: context, checks, and permissions'
+    53739b917ba0/4: D. how much harness do we need?
+- number: 36
+  id: e57a035c7dbf
+  strings:
+    2cb2df2904b0d2642605a63d97cc17b0/1: How much harness do we need?
+    3238e61d42617cfdeab2070c87386c24/1: Much of the criticism of harness engineering echoes the criticism
+      of prompt engineering.
+    cc9d63033e7d345573aaeac961e099e6/1: ⟦1⟧Prompt-engineering paper accepted to ICML, r/MachineLearning
+      2026⟦/1⟧
+- number: 37
+  id: b8cd1e34d534
+  strings:
+    6cd96ad0753e/1: A research line hands the harness to the LLM
+    b5d97dd09fb9/1: '⟦1⟧1. ⟦/1⟧MemGPT: the LLM moves its own data between memory tiers.'
+    ef0e55a51e88/1: '⟦1⟧2. ⟦/1⟧ACE: the LLM rewrites its own playbook.'
+    5c3bee9c0b8a/1: '⟦1⟧3. ⟦/1⟧Meta-Harness: an agent reads past runs and writes harness code.'
+    85d3a0b6ad6d/1: ⟦1⟧MemGPT 2023⟦/1⟧
+    6b7697753776/1: · ⟦1⟧ACE, ICLR 2026⟦/1⟧
+    c8069fb26015/1: · ⟦1⟧Meta-Harness, COLM 2026⟦/1⟧
+- number: 38
+  id: e5f475fe135e
+  strings:
+    f196238b4df03ac496c3f748c0f2522e/1: Harness effects
+    868077ecb644c58df0c52c60cf50ce9c/1: ⟦1⟧HarnessTax 2026⟦/1⟧
+    17846366d7768d6511ae5085f7490f97/1: ⟦1⟧RLM 2026⟦/1⟧
+- number: 39
+  id: 1ff715eaf9a1
+  strings:
+    36856c73acd3c3eb24c2e6679e5c9089/1: No one harness rules them all
+    f2ce92031b57aae372578d616a7e31fe/1: 'The winner depends on the LLM and the task:'
+    f2ce92031b57aae372578d616a7e31fe/2: 4 of 5 LLMs switch best harness by benchmark.
+    6b01f369b01bcf62947c310b23f38889/1: 'Even one part flips: what helps a weaker LLM mostly saves cost
+      for a stronger one.'
+    4b95fc0435ace5f0694d116c0a05e1af/1: ⟦1⟧Anthropic 2026⟦/1⟧
+    785d65e7e6bbae477ad3694804c8b020/1: · ⟦1⟧Finding the Right Fit, preprint 2026⟦/1⟧
+    1390b14627dc70d3e356c8cf7e9f3153/1: · ⟦1⟧Harness design study, preprint 2026⟦/1⟧
+- number: 40
+  id: a230292f09cc
+  strings:
+    afa2b8c9c74aa0fa54536521ed0efb6e/1: Harnesses change fast
+    850363a81e0d45e8fa8601b1b2b3587d/1: 'Manus: “we’ve rebuilt our agent framework four times, each time
+      after discovering a better way to shape context”.'
+    47ce9f1c22e1beea567f1f069075061f/1: ⟦1⟧Context engineering, Manus 2025⟦/1⟧
+    200eea8e2178ffbec62916e5cd6c9610/1: · ⟦1⟧Pi, Nov 2025⟦/1⟧ · ⟦2⟧The Register, Oct 2026⟦/2⟧
+    397f110e2011/1: 'My view: the harness matters. Not all of us will want/need to research it, but knowing
+      how it works helps us work better with agents.'

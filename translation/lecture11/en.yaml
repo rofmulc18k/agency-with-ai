@@ -1,0 +1,309 @@
+title: '6.S950 - Agency with AI (Fall 26) - Lecture 11: Human Understanding'
+slides:
+- number: 1
+  id: ce31fe1a513b
+  strings:
+    818d63b6ae6058b18f913bc75595e70b/1: 'Lecture 11: Human Understanding'
+    b73b7e0a251d5c219b559cc0e3b83d80/1: Shen Shen
+    b73b7e0a251d5c219b559cc0e3b83d80/2: Dec 1, 2026
+    b73b7e0a251d5c219b559cc0e3b83d80/3: 2:30pm, Room 37-212
+    b73b7e0a251d5c219b559cc0e3b83d80/4: ⟦1⟧Slides in PDF⟦/1⟧
+    2b825a059a825019a7d045dc5ae126db/1: ⟦1⟧Effective AI use in applied machine-learning projects⟦/1⟧
+- number: 2
+  id: 2c4889f9be15
+  strings:
+    7cf212bbcb892e172222049d45900179/1: Outline
+    66008c3269354f1e8a5fecf5b96cd2be/1: A. What is understanding?
+    66008c3269354f1e8a5fecf5b96cd2be/2: B. Why understanding matters
+    66008c3269354f1e8a5fecf5b96cd2be/3: C. Understanding by doing
+    66008c3269354f1e8a5fecf5b96cd2be/4: D. Understanding with other people
+- number: 3
+  id: 37fbce308382
+  strings:
+    d3b1d89148709951d51bce12e8483082/1: What would we count as understanding a subject?
+    5bed1233b6aff29e3e69c6c6cccda863/1: Do you understand these topics?
+    60ce17fd5341d07d25710b8e57eab5c2/1: ⟦1⟧Pop culture:⟦/1⟧ the plot of your favorite movie
+    72d52ff28da1397642a773cc5c14ae53/1: ⟦1⟧Household items:⟦/1⟧ a zipper, a piano key, a flush toilet
+    80dab7fd45e897c3ff523af964e55316/1: ⟦1⟧Programming:⟦/1⟧ recursion, complexity, Python, Git
+    3e63db7c9e51b1e8e2845ab610763b33/1: ⟦1⟧ML ideas:⟦/1⟧ linear regression, gradients, the attention mechanism, your agents
+    adf0b95c96d530b83b2f5d78f88a2ac5/1: Why or why not?
+- number: 4
+  id: 335a58cc52e8
+  strings:
+    d83c927c747c57e312e5d15f51fd0282/1: Our sense of understanding drops once we try to explain
+    3e824405cbefe7f9ef9076974dfb2172/1: Yale students rated how well they understood everyday devices, 1 to 7.
+    3e824405cbefe7f9ef9076974dfb2172/2: 'T1: before.'
+    3e824405cbefe7f9ef9076974dfb2172/3: 'T2: after writing an explanation.'
+    3e824405cbefe7f9ef9076974dfb2172/4: 'T3: after a diagnostic question.'
+    3e824405cbefe7f9ef9076974dfb2172/5: 'T4: after an expert’s explanation.'
+    3e824405cbefe7f9ef9076974dfb2172/6: 'T5: after an expert''s walk-through.'
+    ea2a68c387c4a0367caf4c42d24de55a/1: The same ratings system, now for
+    ea2a68c387c4a0367caf4c42d24de55a/2: facts, procedures, movie plots, and natural phenomena.
+    4678e44ef8720721d972efd54468b9ee/1: ⟦1⟧The Misunderstood Limits of Folk Science, Cognitive Science 2002, Figures 3 and
+      6⟦/1⟧
+- number: 5
+  id: 8876d84aac0a
+  strings:
+    0d37edf7d0f13152c6a5c1771cbd695d/1: 'Philosophers: understanding is something we can do'
+    a38a61f36eb08bba8ee8e422c56c565a/1: “Understanding typically seems harder to acquire, and more of an epistemic accomplishment,
+      than knowledge.”
+    910f95d51313b371a5c63d9470941cdf/1: A mind that understands “must be able to anticipate how varying or adjusting the value
+      of one of the variables will lead (or fail to lead) to changes in the values of the other variables.”
+    a7717f24bc245d5fb8d5ef5f8d8673df/1: 'One account calls it “cognitive control”: an ability to “manipulate” the things that
+      stand in a relationship, and to draw inferences from it.'
+    f9992e3f4b2fb5756fdc144525a936f8/1: ⟦1⟧Understanding, Stanford Encyclopedia of Philosophy⟦/1⟧ · ⟦2⟧Understanding Why,
+      Noûs 2016⟦/2⟧
+- number: 6
+  id: 57cac079c327
+  strings:
+    f690ca557650f8412d0dce89682b7b4d/1: Searching the web inflated what people thought they knew
+    8ca5b4925745ceffc1e55cb4df4e68a2/1: Half answered “How does a zipper work?” with web search, half without. Then all rated
+      how well they could explain unrelated topics, 1 to 7.
+    b391ed6bcaf4223539f1cfa1ad83c78f/1: 'Experiment 3: questions the web cannot answer. Searching made no difference.'
+    d25f006bb1eda467f649a3e670be921c/1: '⟦1⟧Searching for Explanations: How the Internet Inflates Estimates of Internal Knowledge,
+      JEP: General 2015, Figure 1⟦/1⟧'
+- number: 7
+  id: 83c8fa5ed025
+  strings:
+    6c9d4b0ed7a5586356df3e436b9ddb2d/1: The active class learned more and felt it learned less
+    67ce5eefa3aede8dffd709a80f4f3b93/1: '149 Harvard physics students, randomly split for one class. Passive: the instructor
+      lectures and works the problems. Active: students solve them in groups first.'
+    0c0f07b6b588fa1a177ce293af7c82db/1: 'Left axis: test score after class. Right axis: agreement with each statement, 1 to
+      5.'
+    38cfce495df5cb4dff23b41c21072694/1: ⟦1⟧Measuring Actual Learning versus Feeling of Learning, PNAS 2019, Figure 1⟦/1⟧
+- number: 8
+  id: ac06b6cbc696
+  strings:
+    171cb50f62e40f875d3af74608cb25e3/1: Testing beat rereading at a week, though rereaders felt surer
+    bdf603aa09b6f541003c75f0949c82cb/1: '180 undergraduates learned a passage in four periods. S: study. T: a recall test.
+      Final recall after 5 minutes or 1 week.'
+    7205a15b9b451f4a801ffa676a3fece9/1: Each group’s rating of how well it would remember in a week.
+    bda1f14621fba05b0b5f633d3f738b04/1: '⟦1⟧Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention, Psychological
+      Science 2006, Experiment 2⟦/1⟧'
+- number: 9
+  id: 6c5073f9aab2
+  strings:
+    a3a308072633e632074b98ef0b87e045/1: 'Feynman’s blackboard: “What I cannot create, I do not understand”'
+    4bd54849388ecde4b03d2f85b1d1d15b/1: ⟦1⟧Feynman’s blackboard at time of his death, Caltech Archives 1988⟦/1⟧
+- number: 10
+  id: fa70bc9f9222
+  strings:
+    5145938b0e511d9e7eb828b40c550fd8/1: What about the reverse?
+    46fa3b805ff1f1da5492a753a3681a48/1: “What I can create, I understand.”??
+- number: 11
+  id: 07227f8fcd44
+  strings:
+    f1d40efbc91620ffdb3d534e61d81c15/1: Producing the right answers is not the same as understanding them
+    cea8582bc06f04814426ec8149c651d9/1: 'A thought experiment: a person who reads no Chinese follows English rules for matching
+      Chinese symbols, and fluent readers accept the answers.'
+    e47733391ba4491a51035464d0967f45/1: 'Another philosopher, three decades on: we can call this “competence without comprehension”,
+      but the more a machine can do, the harder it is to insist that it understands nothing.'
+    64e41490c21d7de96c87441d526824a3/1: ⟦1⟧Minds, Brains, and Programs, Behavioral and Brain Sciences 1980⟦/1⟧
+    8f482100a6543bc8c9747d57f7b28d1b/1: ⟦1⟧Darwin’s “strange inversion of reasoning”, PNAS 2009⟦/1⟧
+- number: 12
+  id: 8b3b7f5da3c4
+  strings:
+    0d2c2cd72be6e3cf72a85f48cc624c72/1: The proof was complete before its author had mastered it
+    f243c0cf0670ae8b7a6f783eaa5f7193/1: ⟦1⟧Alpöge, note announcing a proof of the Riemann hypothesis, Nov 20, 2026⟦/1⟧
+- number: 13
+  id: 1b2f005358c0
+  strings:
+    6b32d41e26541138ccb7df4c5b77c588/1: Outline
+    345006fd88166673c6ae39a0d678f5ca/1: A. What is understanding?
+    345006fd88166673c6ae39a0d678f5ca/2: B. Why understanding matters
+    345006fd88166673c6ae39a0d678f5ca/3: C. Understanding by doing
+    345006fd88166673c6ae39a0d678f5ca/4: D. Understanding with other people
+- number: 14
+  id: 9f1d439cdd07
+  strings:
+    8d15a630c4176ac37e6a2cd131acf136/1: Tao ranks results by how well they have been digested
+    490ba3c95cde717043ef5368cfcea6f0/1: ⟦1⟧Tao, What’s new blog, Nov 20, 2026⟦/1⟧
+- number: 15
+  id: 4f8473c81506
+  strings:
+    20293e90e0be4be8b2a6b308190ac916/1: Number theorists set out to make the proof readable
+    a84ac4bab793e571b101ec0c73590455/1: ⟦1⟧G.R.H. Polymath, guest post on Tao’s blog, Nov 24, 2026⟦/1⟧
+- number: 16
+  id: 1f5aea455360
+  strings:
+    e36dccb633d2dd6d80874f310ca7fd47/1: People understand, simplify, and extend the algorithm Claude found
+    89a848eb5d39a71b4d193e992c64940e/1: Within four weeks, other theorists posted a simpler proof and a different algorithm.
+    99a11c4696ca38578b6a5a2e92e2a399/1: ⟦1⟧Truly Subquadratic 3SUM and APSP⟦/1⟧ · ⟦2⟧A simplified proof⟦/2⟧ · ⟦3⟧3SUM Made
+      Simpler⟦/3⟧, arXiv, Oct 2026
+- number: 17
+  id: bf2ab1bb8e56
+  strings:
+    45bd518eb3e6b1810c7be72726b82eed/1: Virginia will be giving a talk today right after our lecture
+    8baa55ed3c3a819e08955bff44040d54/1: Talk announcement, MIT CSAIL, Dec 1, 2026
+- number: 18
+  id: 0ba7863c2a21
+  strings:
+    b4562d270a6d7c959ce561a3966485bd/1: Even with Lean checking, people read proofs to learn
+    bcf391ceda4747f1c3f95f52f677d7b7/1: ⟦1⟧Why read proofs anymore?, Computational Complexity blog, Nov 23, 2026⟦/1⟧
+- number: 19
+  id: 905082ec953d
+  strings:
+    dbd62b7c8d9f5ff66a337f15d5c6fd14/1: In 1994, William Thurston put humanly understandable proofs first
+    c35881d347d3e30a70efedf288bd8b6a/1: ⟦1⟧On proof and progress in mathematics, Bulletin of the AMS 1994⟦/1⟧
+- number: 20
+  id: 9ca66c15d0b3
+  strings:
+    c8203dc4dd98270b1650ffb6b11b2fdf/1: Solving the problem is the first of five stages
+    91b1ee29fabe064be5f1fff30aec2e8d/1: ⟦1⟧Mathematics in the age of AI, submitted to the Proceedings of the ICM 2026, Figure
+      4⟦/1⟧
+- number: 21
+  id: acb3c53354ea
+  strings:
+    a8eb8b2ebad5fe12969fa912bd081308/1: Without knowing why it works, we miss when it stops working
+    a874e0b0c1fb04b03427b4dbc70f7f9c/1: '⟦1⟧The Parable of Google Flu: Traps in Big Data Analysis, Science 2014⟦/1⟧'
+- number: 22
+  id: cd13c584f622
+  strings:
+    8a38e597d62f0d7cf6c22606b75df1ac/1: Reading a model lets us catch what its accuracy hides
+    1163c231af6570a1da1b4a42d8add46a/1: ⟦1⟧Intelligible Models for HealthCare, KDD 2015⟦/1⟧
+- number: 23
+  id: 1c94c600476e
+  strings:
+    4e72b2cacc4366aa239a13765186e731/1: A working answer that no one understands can be lost
+    06663df15fb09bbf6a437a1169726eab/1: ⟦1⟧Early Investigations of Scurvy and the Antiscorbutic Vitamin, Proceedings of the
+      Nutrition Society 1953⟦/1⟧
+- number: 24
+  id: cb99db25c61c
+  strings:
+    19b1a5fab9d1fd5e6f384e8b61c268c6/1: Understanding lets us take over when automation hands back
+    dd772d2b79053675573564ce9ee97368/1: ⟦1⟧Final report on the accident to Airbus A330-203 F-GZCP, BEA 2012⟦/1⟧
+- number: 25
+  id: 1cef3ef21569
+  strings:
+    bfe1b416619f7c328eaba1282f363588/1: What only its makers understood was lost when they left
+    a8f63920cd782b9bfc591830571f2c2c/1: Fogbank is a material in a US nuclear warhead. The first refurbished warhead slipped
+      a year, at $69 million over plan.
+    237110987f130cf187d2a4f7a46084d1/1: ⟦1⟧U.S. Government Accountability Office report GAO-09-385, 2009, p. 15⟦/1⟧
+- number: 26
+  id: ccb90a75b698
+  strings:
+    99d1f39cab29f1b94e18ac3b4db6e363/1: A program’s understanding lives in its team, and leaves with it
+    efafa79bca82bcb43493dea45854456d/1: ⟦1⟧Programming as Theory Building, Microprocessing and Microprogramming 1985⟦/1⟧ ·
+      reprint shown
+- number: 27
+  id: 5f8919ceb7f4
+  strings:
+    50c5de4339568ccc0848f746b4cd9642/1: Someone has to understand a tool to keep it alive
+    ca2d06e7fd4dc866796c04307d06284c/1: ⟦1⟧Scientific computing in the age of agentic AI, OpenAI field report, Jul 2026⟦/1⟧
+      · case studies B and C
+- number: 28
+  id: 6e5dfddccf67
+  strings:
+    7d7c0d3d89e5ee6a37f2888ef6b977a7/1: Agent work held up only when someone who understood it steered
+    187cd1ad57bf93af8bc892e64429630e/1: ⟦1⟧Scientific computing in the age of agentic AI, OpenAI field report, Jul 2026⟦/1⟧
+      · case study B
+- number: 29
+  id: 524505c5fba5
+  strings:
+    c40c46fe4047d847c3533c2cc3843f8a/1: Hiring is starting to test understanding directly
+    ab26bc9320b4713e0f5f56d9d0fec01c/1: ⟦1⟧How Will We Judge?, Computational Complexity blog, Nov 19, 2026⟦/1⟧ · ⟦2⟧TCS hiring
+      statement, 2026⟦/2⟧
+- number: 30
+  id: ed018fd8a978
+  strings:
+    1b5b40c3392e3fc9eb10251ee97b2630/1: Outline
+    62c199b41c10db70092b6c91df64bde3/1: A. What is understanding?
+    62c199b41c10db70092b6c91df64bde3/2: B. Why understanding matters
+    62c199b41c10db70092b6c91df64bde3/3: C. Understanding by doing
+    62c199b41c10db70092b6c91df64bde3/4: D. Understanding with other people
+- number: 31
+  id: 0ede05e8cb57
+  strings:
+    af03a91c3caf7d21c9d4f092f35a65e7/1: Ways to own a machine
+    3f9a1c27b84e4d06a5c2e7190bd46f58/1: 'In ⟦1⟧Zen and the Art of Motorcycle Maintenance⟦/1⟧, two friends ride across the
+      country. One leaves every repair to a mechanic. The author maintains his motorcycle himself: “The real cycle you’re
+      working on is ⟦2⟧a cycle called yourself⟦/2⟧.”'
+    6c406471bff9/1: Related, I’ve been thinking about what makes a person an “engineer” nowadays.
+    6c406471bff9/2: It seems clear what it used to take for a car engineer to build a car.
+    6c406471bff9/3: Now, with agents, it’s as if a person can place a custom order, describe in English what they want in
+      the car, and have it tested on the road.
+    6c406471bff9/4: ⟦1⟧Is this person a car engineer?⟦/1⟧
+    d3589dd76ca2a4d1e0ecd99891c13d33/1: ⟦1⟧Zen and the Art of Motorcycle Maintenance, 1974⟦/1⟧ · chapter 26
+- number: 32
+  id: 303730b2a16c
+  strings:
+    8e5b0af5e24b3252d2818e74da22cec3/1: Separating thinking from doing turns professionals into clerks
+    4d6dc873db4e74a0634ea575ef83af0b/1: ⟦1⟧Shop Class as Soulcraft, The New Atlantis 2006⟦/1⟧ ·
+- number: 33
+  id: 0ecd8e8bf836
+  strings:
+    1af0e5347ca40886442f72c0222f2d20/1: This kind of knowledge develops only through use
+    62804129fd3e7b216c4ebe7a6d06d8bf/1: ⟦1⟧Ironies of Automation, Automatica 1983⟦/1⟧
+- number: 34
+  id: ee667ec78b76
+  strings:
+    6e3fc2b529f901165bacc34239d06968/1: What makes practice feel slower can make the learning last
+    84c0ec36f2db4b3696dea1f11bb6a580/1: ⟦1⟧New Conceptualizations of Practice, Psychological Science 1992⟦/1⟧
+- number: 35
+  id: 4957a40d6216
+  strings:
+    b09f94eba3c4d60e7f6ab52d492ac534/1: Finishing more is not the same as understanding more
+    05b46231f39bcf46357dfe42e076ec5a/1: 69 students, researchers, and developers each did one coding task with AI and one
+      without.
+    05b46231f39bcf46357dfe42e076ec5a/2: Then, with AI closed and their own code open, they answered questions about it.
+    db5c37b65b5b6636c43d1fd443b0fd71/1: Share of the task completed.
+    db5c37b65b5b6636c43d1fd443b0fd71/2: 'WAI: with AI. NAI: without.'
+    a929c8d562f9e098bea36279a94290b1/1: 'Share of questions answered correctly. Green: everyone. Blue: by group.'
+    d7fcbbe1f13ead50c2052b78d1efbdbd/1: ⟦1⟧More Code, Less Understanding?, IEEE TSE 2026, Figures 2 and 3⟦/1⟧
+- number: 36
+  id: 501e7ab9e65b
+  strings:
+    03be9b6d4c56f5c7ec11b6c46777ca1c/1: Hints kept the learning that full answers lost
+    0cf6a25587b1c328a5e62bd5fd5b5230/1: 'GPT Base: plain GPT-4. GPT Tutor: GPT-4 limited to teacher-designed hints.'
+    341b372c8db39f1ca7ae37d888cb12dd/1: ⟦1⟧Generative AI without Guardrails Can Harm Learning, PNAS 2025⟦/1⟧
+- number: 37
+  id: 87f1855581fd
+  strings:
+    e347b0637e5a1ab1064cef7cd90ebc34/1: Asking the AI why, not for the code, went with higher scores
+    22d5b96c897e418a364529736e42f0ce/1: 52 programmers learned a new library. This chart shows how the AI users worked and
+      what they scored on a quiz without AI.
+    4b809e64fba6e06a948b66b710e50bcd/1: Small, self-selected groups.
+    03efb08cbcc13406641ec7e338b1d217/1: ⟦1⟧How AI Impacts Skill Formation, Anthropic preprint 2026, Figure 11⟦/1⟧
+- number: 38
+  id: f0477adc3b9b
+  strings:
+    dcc4480bbb0e77a1817ca3a4500ee3f1/1: 'Try first, then ask: the order decides what sticks'
+    0a24d1c6c36d99f922ddad03d2110e20/1: '⟦1⟧Math Education With Large Language Models: Peril or Promise?, AIED 2025⟦/1⟧ '
+- number: 39
+  id: b9d869533bfb
+  strings:
+    f4ffcb9e0253ea1609994eb4313e6105/1: Building small things ourselves is how a mental model forms
+    e8b1c0746cfefbcbb711735dd8f95565/1: ⟦1⟧Automatic programming, antirez.com, 2026⟦/1⟧ · ⟦2⟧Control the ideas, not the code,
+      antirez.com, Jul 2026⟦/2⟧
+- number: 40
+  id: 82b9ead4cd40
+  strings:
+    981aa7ad9e52c6b71a40af7184c08c97/1: Outline
+    984b0d44c7e1a23b8b40fea1d55b7387/1: A. What is understanding?
+    984b0d44c7e1a23b8b40fea1d55b7387/2: B. Why understanding matters
+    984b0d44c7e1a23b8b40fea1d55b7387/3: C. Understanding by doing
+    984b0d44c7e1a23b8b40fea1d55b7387/4: D. Understanding with other people
+- number: 41
+  id: d6b4721e5a9d
+  strings:
+    ee7dd384fe10ac3c83fddafee7f9b0c9/1: Students ask an AI what they held back from asking people
+    f9bfc5d8c91557739e59897634d61156/1: A 477-student AI programming course with an LLM teaching assistant (VTA).
+    542f61327d17d6cdb59703a1bab2fb42/1: ⟦1⟧A Large-Scale Real-World Evaluation of an LLM-Based Virtual Teaching Assistant,
+      ACL 2025 industry track⟦/1⟧
+- number: 42
+  id: 90f968d3f379
+  strings:
+    807600a6a6d2742458ecd112d6a6ae4b/1: Discussion helped even when no one knew the answer
+    c34fe81b3ab86c8e38bacc957847b47a/1: ⟦1⟧Why Peer Discussion Improves Student Performance on In-Class Concept Questions,
+      Science 2009⟦/1⟧
+- number: 43
+  id: be8be2dfec61
+  strings:
+    dd9294e775eea20fdf9be1dec0ba393e/1: Learning in pairs did not cost what students could do alone
+    23666facf73791a84a91bb013fa856d7/1: ⟦1⟧Pair Programming Improves Student Retention, Confidence, and Program Quality, Communications
+      of the ACM 2006⟦/1⟧
+- number: 44
+  id: 9eb2ba7294a1
+  strings:
+    9bc3f18f717ab5eecffb2ca7b1615be2/1: Part of what we feel we understand is held by other people
+    bc12bb27311137b699555d7018c94186/1: ⟦1⟧Your Understanding Is My Understanding, Psychological Science 2016⟦/1⟧ ·

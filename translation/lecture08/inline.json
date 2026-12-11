@@ -1,0 +1,335 @@
+{
+  "df98e87dba39/efab235616c804c6e922e1ad06c4e268/4": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/agency-with-ai/materials\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "df98e87dba39/126c639de82667f2bfa95e4126a8ac40/1": {
+    "tokens": {
+      "⟦1⟧": "<em>",
+      "⟦/1⟧": "</em>"
+    },
+    "attribute": false
+  },
+  "6be2f2b6a85b/63ea96b205ce053ea434e524b08e816a/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1145/3744916.3764576\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "24c7f3a0533b/c4770444e639df9c8a075c944b10268b/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.langchain.com/state-of-agent-engineering\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "5403b12b8cca/9b699bb3d38772adf3279f872527ec38/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2306.05685\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "7dfb2e866159/7c5c5f6c5de654022a1f40c723d47731/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2604.23178\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "08ad9958adfe/40fc979e36dc1505b7722749c3ee4530/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2409.15268\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "8d77a9a146d5/6115b0eeceaa664a8e78124bd71cf7aa/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2404.13076\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "b21a25ed30e1/10926ff31e422320472b251108d91749/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2502.01534\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "8747e4aa28e6/145a4d3c20abe7bab5fcf8422cb0c117/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2604.23178\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "459e4b950fed/a6c6bd4329b9011cc269f28f9e3abbbd/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2502.01534\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "b0b4fc43dafe/07c259dae46f4cbdd59b1ac183ae4f56/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://aclanthology.org/2025.acl-long.782/\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "be2008c733ac/0c95e75d7c37697457872713a2927ab8/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2410.18889\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "a74423754326/5ed29652593e893a90852c522c0d8d63/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2503.05965\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "d29377d1ee47/b7c41c8ae718a9dab2d4710eae3631ca/3": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: Palatino Linotype, Book Antiqua, Palatino, FreeSerif, serif; font-size: 28.5px; font-style: normal; font-variant-caps: normal;\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "d29377d1ee47/0f009dbbcab98b76158fcab709df3d28/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2410.13341\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "ca7c1ee41bfe/42f249b7cc53c8efe93dde8e9066c0c2/2": {
+    "tokens": {
+      "⟦1⟧": "\\( s_i \\)"
+    },
+    "attribute": false
+  },
+  "ca7c1ee41bfe/2413067b4a2a3775bd189d8f6c30a7c4/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1214/25-STS1007\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://doi.org/10.2307/2334029\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "d1a2d169a3b5/b1d04c849ea0db9d5333a40d35494744/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2403.04132\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://arxiv.org/abs/2504.20879\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "4419f75a8b61/f7dba2c7e3bc409c51d1d2549c4cd737/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://simonwillison.net/tags/pelican-riding-a-bicycle/\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "2327caa206fb/ae2a6f7477d29f0d844694745924b5b4/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1145/2560537\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://www.imperialviolet.org/2026/07/26/zstd-lean.html\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "fd5c801a3550/3bd98c9086aa302b23a6731965435a64/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://leodemoura.github.io/blog/2026-8-1-postmortem-for-kernel-soundness-bug-14576/\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "a8e50bcc72d3/0faa299cd700af9e78e8ee8738f72fc4/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2511.03108\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "d6c54babd63a/73babd3c86b62dadd20eb1c31ad608b9/1": {
+    "tokens": {
+      "⟦1⟧": "\\( \\pi_\\theta \\)",
+      "⟦2⟧": "\\( x \\)",
+      "⟦3⟧": "\\( y \\)"
+    },
+    "attribute": false
+  },
+  "d6c54babd63a/3e471319286b21eeb92681f073a043c8/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2203.02155\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://doi.org/10.1007/BF00992696\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "0cb57930cd8d/cf010d9d149453a0f1783aaa4ff8a868/1": {
+    "tokens": {
+      "⟦1⟧": "\\( \\pi_{\\mathrm{ref}} \\)",
+      "⟦2⟧": "\\( \\beta \\)"
+    },
+    "attribute": false
+  },
+  "0cb57930cd8d/499ab88d1dd7646674b505c405bef3f4/1": {
+    "tokens": {
+      "⟦1⟧": "\\( r^\\prime \\)"
+    },
+    "attribute": false
+  },
+  "0cb57930cd8d/8d6cdf8b1587fd93f9e778d9f84c9e01/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2203.02155\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "ed83387fab6d/25b3c8905b10f77b68b201b58befcd5b/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2212.08073\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "c9fe342547ab/104eb87f8340c805567d466a41227098/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2410.09724\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "8bc24ce7789a/d337bf735c4ec79a98861e37b1987b9f/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2506.19248\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "268b44733d8c/a4da934b90c2929d1dce64552a1f7d04/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2402.06627\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "59847418a8f0/f9666f112012186de69f72d1e0a8380f/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://huggingface.co/blog/agent-intrusion-technical-timeline\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "f189a44d73f3/a7d8f76a789c7ef1781e385a4b2a91f2/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2303.17548\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "ab9a999d0484/2e334e03e858d470c65be238f9bf2812/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.nature.com/articles/s44387-025-00048-0\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "c248ef72de66/97492a4c94be591ee31244ae546a476c/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2212.08073\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "216b02dc49cf/96b7658f9d150e2ca1b03c6789f03893/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.anthropic.com/news/claude-new-constitution\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://www.anthropic.com/constitution\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "8f4153627128/48672fcf26d2a8245b60e43874a5ab5c/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.law.uchicago.edu/news/how-judges-think-conversation-judge-richard-posner\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "e6c2b6b16fff/0382b4297b12ba70104239a817ac3888/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2505.05410\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "304f937a17d3/2b198b76247fe339b8ed9a96acaae76b/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.cambridge.org/core/books/abs/supreme-court-and-the-attitudinal-model-revisited/models-of-decision-making-the-legal-model/B2BDE68DEC90F1A203AB46D05194C895\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "7d27d29f5215/ab7e9cac2bc2c3ff95a2792a471edeae/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://blog.neurips.cc/2021/12/08/the-neurips-2021-consistency-experiment/\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "38a059e70011/dfb3e7a01688bd85f2f705f595364497/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1038/s42256-026-01188-x\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "ff4a5e2f69fe/eb102115069ff5dc5175a66aaeca91de/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2604.13940\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "4211c22e3c41/c9dcb546e700f05721dd413b13bc8842/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2511.15534\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "5f3228f34598/c209b060bb496ee7a48507648474dfef/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://iclr.cc/FAQ/LLM\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "79b26e39894c/442898621db6a2a1d8f7be3e30f1b00e/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://leidendeclaration.ai/\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  }
+}

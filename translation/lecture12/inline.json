@@ -1,0 +1,345 @@
+{
+  "51b5c418c6ab/b73b7e0a251d5c219b559cc0e3b83d80/4": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/agency-with-ai/materials\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "51b5c418c6ab/2b825a059a825019a7d045dc5ae126db/1": {
+    "tokens": {
+      "⟦1⟧": "<em>",
+      "⟦/1⟧": "</em>"
+    },
+    "attribute": false
+  },
+  "dfb0b1770a7a/3b855d11c1feb77332460411fbf03d2e/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.mit.edu/~jnt/Papers/R-20-write-v5.pdf\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "0acb4df21c05/79c840fbe7f9c833154c2a466c3a6f3b/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1002/adma.200400767\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "e3920e8bde4e/625304599669d2a956abda7cbeab410b/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://visionbook.mit.edu/how_to_write_papers.html\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "2ef6f503c0fe/2dd8c1374783dd46e60ea34677215abf/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.mit.edu/~jnt/Papers/R-20-write-v5.pdf\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "11954c8ef10f/987459cd81ac7c85dea7a421bfd9adc3/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.usenix.org/sites/default/files/gopen_and_swan_science_of_scientific_writing.pdf\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "11954c8ef10f/2c4a013bd565bb6101dc0088e6f42f97/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1371/journal.pcbi.1005619\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "f6c55c915851/007c0b6225a5cfb01efefb0615e6b29d/1": {
+    "tokens": {
+      "⟦1⟧": "<em>",
+      "⟦/1⟧": "</em>"
+    },
+    "attribute": false
+  },
+  "f6c55c915851/007c0b6225a5cfb01efefb0615e6b29d/2": {
+    "tokens": {
+      "⟦1⟧": "<em>",
+      "⟦2⟧": "<a href=\"https://fr.wikisource.org/wiki/Les_Provinciales_(Vall%C3%A9e)/16\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/2⟧": "</a>",
+      "⟦/1⟧": "</em>"
+    },
+    "attribute": false
+  },
+  "f6c55c915851/f3447de8074373dd40f97ea58ddeede4/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://visionbook.mit.edu/how_to_write_papers.html\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "180bd61c884b/92ca8d253d3d83b5952b735c6cac8c22/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://visionbook.mit.edu/how_to_write_papers.html\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://arxiv.org/abs/1807.03341\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "affc4cd86ca7/4d63e5cf699596cfffc42bca7c460a37/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1145/3025453.3025912\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://doi.org/10.1371/journal.pbio.1002128\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "f04cbd9e19cb/a234bc9d52aa9ac2c4013822c30b46d8/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://commons.wikimedia.org/wiki/File:Snow-cholera-map-1.jpg\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "cf6baaa6ea4b/f7aaa56ba4f2601cced4cbdc5d9fe5d7/1": {
+    "tokens": {
+      "⟦1⟧": "<em>",
+      "⟦/1⟧": "</em>"
+    },
+    "attribute": false
+  },
+  "cf6baaa6ea4b/b5c220c122ab56210cf3a9b14d2b641e/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1080/01621459.1984.10478080\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "6efb6a87de02/632373af99a55e2b5c20fc3fcbf99886/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1145/1743546.1743567\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "91cb3071e058/d09184c8b986b7cffae8819f8f11d7c6/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1145/1743546.1743567\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "e306bc3b9f8c/7439b1005223d9ec6fecd62d65386ab1/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1145/1743546.1743567\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "1dd68dd7352c/fc5075a436b3006211c1de2d9e0af7c9/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1145/1743546.1743567\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "d8072c1be54c/bbb369e3e47bbfba428be55b2c98953a/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/1007.2295\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "667640b883d3/0f157da3fa470509627955fcd4a2ce87/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1371/journal.pcbi.1003833\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "f464a8202ad4/5911e0b174eac1f964b0eb2860ecc8ba/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1145/1753326.1753716\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "cbce2302dbce/c6632f131c675f1e9b5d8f5951a1d565/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1371/journal.pcbi.1003833\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "e1057463a801/919ea76e6a0457e6d072f9f625a2740e/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://medium.com/@hint_fm/design-and-redesign-4ab77206cf9\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "c01706ed2857/74acb27e8545ab81543fef653c5ae268/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://medium.com/@hint_fm/design-and-redesign-4ab77206cf9\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "3815816d2b2d/2c3e77a708197bcc922f21f0856efd37/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://medium.com/@hint_fm/design-and-redesign-4ab77206cf9\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "1fcaad6043cb/806630192ae7518994c1dee085959a79/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.2307/2344922\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://visionbook.mit.edu/how_to_write_papers.html\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "fddf9d0a93c2/15ecf475e3f3bf26515da5b9cdbad585/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://ctan.org/pkg/booktabs\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "da5dbd65dbaf/a05a3a727d25a5a44c39875d27cbed8b/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1126/science.adh2586\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "205fe4f0d13a/f8c0b60eb098c7faca752a10b11a7920/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1126/science.adw3000\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "243b3207e9b4/3c051200c610cf9193049b3d62dbf626/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2511.13949\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "fc54a377c830/b17cba098e3ef84cfadf0ec6d20059c2/1": {
+    "tokens": {
+      "⟦1⟧": "<b>",
+      "⟦/1⟧": "</b>"
+    },
+    "attribute": false
+  },
+  "fc54a377c830/3366848a805b841c0f27f2c2760d357d/1": {
+    "tokens": {
+      "⟦1⟧": "<b>",
+      "⟦/1⟧": "</b>"
+    },
+    "attribute": false
+  },
+  "fc54a377c830/80031899c122871994f13b13fcba066a/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1287/mnsc.2023.03014\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "0e1e7f03f2a7/10c1bb3455616775460c7b685be5acbf/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2604.11009\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "0f062fbc3887/e68cb8b8ea721914532515dc51df1476/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2608.16753\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "47c5db6b0dfe/290fe75ca3fdca314578307cbca1111d/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2609.01432\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "065215670cf3/9cb5287a991c2a6b830b53bda0ef36db/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1038/s42256-026-01188-x\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "9c906f5129dd/4de2c5af4d08153896b4448e913eeb6a/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://simonwillison.net/2025/Feb/3/a-computer-can-never-be-held-accountable/\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://doi.org/10.17351/ests2019.260\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "5ba96c21e131/10affae013af2db095d7c09e9b1efa4c/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1126/science.aec8352\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "f2777e3a38e2/3eb6ee46de286fb28d3b44bd271101d3/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1126/science.adq1814\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "abee070a78ee/f4516e41f5404e3fb8e028e26a066965/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1038/s41562-025-02247-w\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "1c4a6fe9b69b/2ef2ee1a323a3e5f1326778e02bc2947/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.17226/25568\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "f556169d6784/1a4ce170a2746a3fec55a47f3e7d7e00/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "dc901d8a4d4b/0391f2f4484cb338e4cbfea8681bbea0/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://digitaleconomy.stanford.edu/project/indicators/canaries-dashboard/\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "9377acd43123/a24887792a49a7ae9d710109f3689770/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.clevelandfed.org/publications/economic-commentary/2026/ec-202626-job-finding-and-unemployment-in-the-age-of-ai\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://www.nber.org/papers/w33777\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/2⟧": "</a>",
+      "⟦3⟧": "<a href=\"https://libertystreeteconomics.newyorkfed.org/2026/06/remote-work-leaves-younger-workers-sidelined/\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/3⟧": "</a>"
+    },
+    "attribute": false
+  }
+}

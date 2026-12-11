@@ -1,0 +1,392 @@
+title: '6.S950 - Agency with AI (Fall 26) - Lecture 12: Closing Arguments'
+slides:
+- number: 1
+  id: 51b5c418c6ab
+  strings:
+    818d63b6ae6058b18f913bc75595e70b/1: 'Lecture 12: Closing Arguments'
+    b73b7e0a251d5c219b559cc0e3b83d80/1: Shen Shen
+    b73b7e0a251d5c219b559cc0e3b83d80/2: Dec 8, 2026
+    b73b7e0a251d5c219b559cc0e3b83d80/3: 2:30pm, Room 37-212
+    b73b7e0a251d5c219b559cc0e3b83d80/4: ⟦1⟧Slides in PDF⟦/1⟧
+    2b825a059a825019a7d045dc5ae126db/1: ⟦1⟧Effective AI use in applied machine-learning projects⟦/1⟧
+- number: 2
+  id: cb0425de3fbb
+  strings:
+    f9aa993e85a03c90da021690a2686521/1: Outline
+    35a1cbedfd41d7f26a28c75fca56bfd9/1: A. Writing a paper
+    35a1cbedfd41d7f26a28c75fca56bfd9/2: B. Figures and tables
+    35a1cbedfd41d7f26a28c75fca56bfd9/3: C. Writing with AI
+    35a1cbedfd41d7f26a28c75fca56bfd9/4: D. People, judgment and the work ahead
+- number: 3
+  id: dfb0b1770a7a
+  strings:
+    f13a1ad278509e774c6eeb0ad08ec87d/1: “Why should this paper exist?”
+    3b855d11c1feb77332460411fbf03d2e/1: ⟦1⟧A Few Tips on Writing Papers with Mathematical Content, Tsitsiklis, MIT, 2020⟦/1⟧
+- number: 4
+  id: 0acb4df21c05
+  strings:
+    aa3962c72a2d138048bffa36102ef110/1: Write the outline while the research is still running
+    79c840fbe7f9c833154c2a466c3a6f3b/1: '⟦1⟧Whitesides’ Group: Writing a Paper, Advanced Materials 2004⟦/1⟧'
+- number: 5
+  id: e3920e8bde4e
+  strings:
+    8b9c2739ba86d03e5b417c0e2bdcdb51/1: Most readers stop at the title, the abstract, or the figures
+    e798ea10a1760bf7d713a13df9febf4e/1: The bars are the authors’ guess, not measured data.
+    f353a4ef2362842332e983d090004c74/1: 'Their advice: the title carries the main message, and the figures and captions tell
+      the story on their own.'
+    625304599669d2a956abda7cbeab410b/1: ⟦1⟧How to Write Papers, in Foundations of Computer Vision, Torralba, Isola & Freeman,
+      MIT Press 2024⟦/1⟧
+- number: 6
+  id: 2ef6f503c0fe
+  strings:
+    d302369dc06702f59669cfa551e76e7a/1: Simple, declarative sentences, starting with “In this paper we…”
+    2dd8c1374783dd46e60ea34677215abf/1: ⟦1⟧A Few Tips on Writing Papers with Mathematical Content, Tsitsiklis, MIT, 2020⟦/1⟧
+- number: 7
+  id: 11954c8ef10f
+  strings:
+    d19db2f3baf51f77fac9e3f894a7b813/1: 'A check on our draft: read only the first and last sentence of each paragraph'
+    2bf039d1d51334c1dbd433c5f9822ed2/1: Blue is context, black is content, red is conclusion.
+    987459cd81ac7c85dea7a421bfd9adc3/1: 'The same order holds inside a sentence: old information first, new information last
+      (⟦1⟧The Science of Scientific Writing, 1990⟦/1⟧).'
+    2c4a013bd565bb6101dc0088e6f42f97/1: ⟦1⟧Ten Simple Rules for Structuring Papers, PLOS Computational Biology 2017⟦/1⟧
+- number: 8
+  id: f6c55c915851
+  strings:
+    2331834db12c4cebfece2284cdc36187/1: Less is more
+    007c0b6225a5cfb01efefb0615e6b29d/1: ⟦1⟧“I have made this letter longer only because I have not had the time to make it
+      shorter.”⟦/1⟧
+    007c0b6225a5cfb01efefb0615e6b29d/2: ⟦1⟧⟦2⟧Pascal, 1657⟦/2⟧⟦/1⟧
+    f3447de8074373dd40f97ea58ddeede4/1: ⟦1⟧How to Write Papers, in Foundations of Computer Vision, Torralba, Isola & Freeman,
+      MIT Press 2024⟦/1⟧
+- number: 9
+  id: 180bd61c884b
+  strings:
+    92ca8d253d3d83b5952b735c6cac8c22/1: ⟦1⟧How to Write Papers, Foundations of Computer Vision 2024⟦/1⟧ · ⟦2⟧Troubling Trends
+      in Machine Learning Scholarship, 2018⟦/2⟧
+- number: 10
+  id: 4da658ad53e1
+  strings:
+    761a17b1adbded1fead18f73ce57162d/1: Outline
+    2d3c7d3a2247f76dbd91e7b80a47467b/1: A. Writing a paper
+    2d3c7d3a2247f76dbd91e7b80a47467b/2: B. Figures and tables
+    2d3c7d3a2247f76dbd91e7b80a47467b/3: C. Writing with AI
+    2d3c7d3a2247f76dbd91e7b80a47467b/4: D. People, judgment and the work ahead
+- number: 11
+  id: affc4cd86ca7
+  strings:
+    7f2f91739848333eec9f5b466e2ea23c/1: Statistics, by definition, lose information
+    4d63e5cf699596cfffc42bca7c460a37/1: ⟦1⟧Same Stats, Different Graphs, CHI 2017⟦/1⟧ · ⟦2⟧Beyond Bar and Line Graphs, PLOS
+      Biology 2015⟦/2⟧
+- number: 12
+  id: f04cbd9e19cb
+  strings:
+    196ef35907c2b3dd40e969668ccdc380/1: Plotting also gives intuition
+    ae7060a1f07e8fc8edb065f1b8387af0/1: The 1854 cholera outbreak in Soho, London. Each black bar is one death, drawn at the
+      house where it happened. The pump is on Broad Street, at the centre.
+    a234bc9d52aa9ac2c4013822c30b46d8/1: ⟦1⟧On the Mode of Communication of Cholera, second edition, 1855⟦/1⟧
+- number: 13
+  id: cf6baaa6ea4b
+  strings:
+    780b38729d56cb5b8fa34fb50007dcbf/1: Position on a common scale is easier to read than angle
+    4d78a2e1cc467b99e58d258d8ca88c78/1: The same five values, as a pie chart and as a dot chart.
+    9daa274e155ca1725142a6afe4acf7ed/1: 'Measured reading error: position against length (top) and against angle (bottom).'
+    f7aaa56ba4f2601cced4cbdc5d9fe5d7/1: ⟦1⟧“A pie chart can always be replaced by a bar chart.”⟦/1⟧
+    b5c220c122ab56210cf3a9b14d2b641e/1: ⟦1⟧Graphical Perception, Journal of the American Statistical Association 1984⟦/1⟧
+- number: 14
+  id: 6efb6a87de02
+  strings:
+    829bf74284dee5d5d184a3dcfe4deae3/1: Does construction unemployment have a season?
+    5c0b55b46ddac6864e5d503f4635fffd/1: Unemployed US workers by industry, 2000 to 2010, stacked. The overall surge is easy
+      to see.
+    f13790cf70ca49ba46a601c4550e451d/1: The same data, one chart per industry. Each panel has its own scale, so sizes no longer
+      compare.
+    632373af99a55e2b5c20fc3fcbf99886/1: ⟦1⟧A Tour through the Visualization Zoo, Communications of the ACM 2010⟦/1⟧
+- number: 15
+  id: 91cb3071e058
+  strings:
+    2c1b201f5b15e9dfa729ae3b476e0c89/1: 'Many variables: plot every pair, or give each variable its own parallel axis'
+    32e384ff9526bae757a4ee45acb6e051/1: Four attributes of cars, as a grid of scatter plots. Each pair’s correlation shows.
+    b7c49972fd4ae20e22002bcfd66b3850/1: Seven attributes on parallel axes, one line per car. Compact, but what shows depends
+      on the axis order.
+    d09184c8b986b7cffae8819f8f11d7c6/1: ⟦1⟧A Tour through the Visualization Zoo, Communications of the ACM 2010⟦/1⟧
+- number: 16
+  id: e306bc3b9f8c
+  strings:
+    2e57e36532270e205d04eaf160501ffe/1: 'A hierarchy: links show the nesting, filled areas also show the sizes'
+    e05247535ffdba71f14dec518f4b95c3/1: 'One software package. Top: a tree of links. Bottom: the same tree as bars, with width
+      for size.'
+    cdf257cfcd796deba1de0b548fd16fb4/1: The same package as a treemap. Area is size, and nesting is shown by one box containing
+      another.
+    7439b1005223d9ec6fecd62d65386ab1/1: ⟦1⟧A Tour through the Visualization Zoo, Communications of the ACM 2010⟦/1⟧
+- number: 17
+  id: 1dd68dd7352c
+  strings:
+    5697a99b12d3dd7a270c90487c304f0f/1: 'A network: links make paths easy to follow, a matrix stays readable when links are
+      dense'
+    4fcbde0cb867589c6cb75a68df8f4ea9/1: Characters of Les Misérables, linked when they share a chapter. Clusters and central
+      characters show.
+    1d49706d0346debae118f4fde8f46661/1: The same network on one line. A good ordering shows cliques and bridges.
+    0f870ce0888c6676d03f84643f77f8b4/1: The same network as a matrix. No lines can cross, but following a path is harder.
+    fc5075a436b3006211c1de2d9e0af7c9/1: ⟦1⟧A Tour through the Visualization Zoo, Communications of the ACM 2010⟦/1⟧
+- number: 18
+  id: d8072c1be54c
+  strings:
+    98f06e1a4037c4dea3cee6a98a2d5407/1: One complex function, drawn three ways
+    5ceaadad656bbb0d440c73304679be51/1: Height is the size of f(z). Its direction is lost.
+    cfaf709bde396c83f3513ff616a93d31/1: The same surface, coloured by the direction of f(z).
+    d804c7487d0c1469cbe996ab4e5ab6d7/1: Seen from above, colour only. All colours meet at a zero or a pole.
+    126b0ab218f2b38b94b1094e8440b7d8/1: 'The colour key: one colour for each direction of the output.'
+    bbb369e3e47bbfba428be55b2c98953a/1: '⟦1⟧Phase Plots of Complex Functions: A Journey in Illustration, Notices of the AMS
+      2011⟦/1⟧'
+- number: 19
+  id: 667640b883d3
+  strings:
+    ab13e0adbb34f79964b10c8a9f18a1cf/1: '“Do not trust the defaults”: one plot, before and after'
+    1a47302e2a3bb92f2738278fb9413399/1: 'Left: sine and cosine as matplotlib drew them with default settings. Right: the same
+      curves after the settings were adjusted by hand.'
+    0f157da3fa470509627955fcd4a2ce87/1: ⟦1⟧Ten Simple Rules for Better Figures, PLOS Computational Biology 2014⟦/1⟧
+- number: 20
+  id: f464a8202ad4
+  strings:
+    06d7d95800272ea6090b4c68d11badf0/1: The less-ink suggestion, and the debate
+    78609683210793865aa8120bbeb02ef1/1: 'Data-ink ratio (1983): the ink that shows data, divided by all the ink in the chart.
+      The suggestion is to push it toward 1.'
+    090e5ff6a1d835e1c556af8de3028b30/1: 'The debate: tested on 20 students, the decorated chart was described just as well,
+      and remembered better two to three weeks later.'
+    5911e0b174eac1f964b0eb2860ecc8ba/1: ⟦1⟧Useful Junk? The Effects of Visual Embellishment on Comprehension and Memorability
+      of Charts, CHI 2010⟦/1⟧
+- number: 21
+  id: cbce2302dbce
+  strings:
+    21d6dd3b50b8737bcd957f6fb3cccfcd/1: Sized by radius, 30 looks nine times as big as 10
+    c068d69033ebd72e6759fae9c2a6b464/1: 'Left: the values 30, 20, 15, 10 drawn as discs, by area and then by radius. Right:
+      ten values drawn as bars on an axis from 0 to 100 and then on a partial range.'
+    c6632f131c675f1e9b5d8f5951a1d565/1: ⟦1⟧Ten Simple Rules for Better Figures, PLOS Computational Biology 2014⟦/1⟧
+- number: 22
+  id: e1057463a801
+  strings:
+    b174c85e0ce6c693d84367df95f2ea31/1: Redrawn against temperature, the damage record shows its pattern
+    bd3fc25dea91fc3a47aaf028aaa01a1c/1: 'Left: the chart shown to the commission that investigated the 1986 Challenger launch.
+      Right: a later redraw of the same damage record against launch temperature.'
+    206c19f1f53a54bbeb8b9090badca4f0/1: 'The essay’s caution: the redraw was made knowing the answer, and most of its effect
+      rests on one launch.'
+    919ea76e6a0457e6d072f9f625a2740e/1: ⟦1⟧Design and Redesign in Data Visualization, Malofiej 22 annual, 2015⟦/1⟧
+- number: 23
+  id: c01706ed2857
+  strings:
+    21681257b1b3f00755ee0bef192da86f/1: 'One election, three maps: what the map counts changes what we see'
+    be9d2a173da0cd3dd5b23f4b47235dc4/1: The 2004 US presidential vote by state. Large states with few people make the result
+      look one-sided.
+    383ec556ff2c73db7cf944dccd543dd5/1: The same vote by county, shaded by each side’s share, and then with each county sized
+      by its population.
+    23ab7f8f5c5d50215a23e05728e79064/1: 'The essay’s point: no one map is the right answer. Each makes a trade.'
+    74acb27e8545ab81543fef653c5ae268/1: ⟦1⟧Design and Redesign in Data Visualization, Malofiej 22 annual, 2015⟦/1⟧
+- number: 24
+  id: 3815816d2b2d
+  strings:
+    a51d2a9ebfc9afd62b8d7bbd6476bf11/1: A fair redraw states its goal and says what it left out
+    ecade0c83224bc81342b12a5507e5c00/1: A circular timeline of the Arab Spring, and a straight redraw of it. Readers split
+      between the look of the circle and the legibility of the line.
+    68a3d9f53febbdd788cc9b02d5167e15/1: 'The essay’s rules: state the goal of the redraw, say up front if it shows less data,
+      and when judgments still differ, run an experiment.'
+    2c3e77a708197bcc922f21f0856efd37/1: ⟦1⟧Design and Redesign in Data Visualization, Malofiej 22 annual, 2015⟦/1⟧
+- number: 25
+  id: 1fcaad6043cb
+  strings:
+    48cc7e98bb9b0ae18753f0e17706b809/1: A table reads at a glance when rounded, ordered, and bolded
+    5cba95b52cf46a7a9f906fa20702ff7b/1: Original, 1974.
+    711dab5cb3aae11081e1ac5302d00257/1: Rounded to two digits, ordered by size.
+    234c2db399dc02290d6ea42f7fa3c22e/1: Methods in rows, tasks in columns, best score in bold.
+    806630192ae7518994c1dee085959a79/1: ⟦1⟧Rudiments of Numeracy, JRSS A 1977⟦/1⟧ · ⟦2⟧How to Write Papers, Foundations of
+      Computer Vision 2024⟦/2⟧
+- number: 26
+  id: fddf9d0a93c2
+  strings:
+    bcb251a6f7e296be73bab944a2dcfafa/1: The same table in LaTeX, before and after the booktabs package
+    15ecf475e3f3bf26515da5b9cdbad585/1: ⟦1⟧Publication quality tables in LaTeX, booktabs package manual, 2020⟦/1⟧
+- number: 27
+  id: 24884a5632fc
+  strings:
+    2386614a6426d48d9de73de7b3d52f04/1: Outline
+    2aab4007ade76ea764b53f4c3cf1ebae/1: A. Writing a paper
+    2aab4007ade76ea764b53f4c3cf1ebae/2: B. Figures and tables
+    2aab4007ade76ea764b53f4c3cf1ebae/3: C. Writing with AI
+    2aab4007ade76ea764b53f4c3cf1ebae/4: D. People, judgment and the work ahead
+- number: 28
+  id: da5dbd65dbaf
+  strings:
+    393261526725b85c7d3c209f28675de7/1: Given a chatbot, professionals wrote faster and better, and weaker writers gained
+      most
+    a05a3a727d25a5a44c39875d27cbed8b/1: ⟦1⟧Experimental Evidence on the Productivity Effects of Generative Artificial Intelligence,
+      Science 2023⟦/1⟧
+- number: 29
+  id: 205fe4f0d13a
+  strings:
+    4dd513183c3b747f2db2685f450626c1/1: With LLM help, complex prose stopped signalling a stronger paper
+    7857f284cd5ac1b0795ecd50d683473d/1: 'Red is LLM-assisted, blue is not. Top: how complex the writing is.'
+    7857f284cd5ac1b0795ecd50d683473d/2: 'Bottom: chance of publication (ICLR: review score) against complexity.'
+    7857f284cd5ac1b0795ecd50d683473d/3: Output rose 36% to 60% after adoption on the three preprint servers, most for authors
+      likely writing in a second language.
+    7857f284cd5ac1b0795ecd50d683473d/4: LLM use is inferred by a detector run on abstracts. These are associations, not causes.
+    f8c0b60eb098c7faca752a10b11a7920/1: ⟦1⟧Scientific production in the era of large language models, Science 2025⟦/1⟧
+- number: 30
+  id: 243b3207e9b4
+  strings:
+    0d89abab5575daf2dc4a0ac571f71c34/1: With a write-with-AI tool, petitions were rated better written and grew 23% more alike
+    d66457eb8cd1afe39870cdc8f1368c35/1: Change.org gave petition writers in the US, UK and Canada a “write with AI” draft
+      tool in October 2023, eleven weeks before Australia. The study compares 361k petitions across the four countries.
+    b9d44a268389747b8df8911d2d1c3860/1: Homogeneity is the average similarity between pairs of petitions posted in one country
+      in one week. Each point is the change against Australia, with a 95% band; full release is week 26.
+    3c051200c610cf9193049b3d62dbf626/1: ⟦1⟧Introducing AI to an Online Petition Platform Changed Outputs but not Outcomes,
+      arXiv preprint 2025⟦/1⟧
+- number: 31
+  id: fc54a377c830
+  strings:
+    07fcba2277d72674e9446db378736952/1: As a sounding board on the writer’s own draft, the model closed the gap to experts
+    0e1f247d4d8836aa62f31b2121ec6fda/1: Experts and non-experts wrote ads with a model in one of two roles. Quality was clicks.
+    b17cba098e3ef84cfadf0ec6d20059c2/1: ⟦1⟧Sounding board⟦/1⟧
+    e7320415109a93271416858932416551/1: Writer drafts
+    2ed02d6f4ee1a173dff17f6a5fd6ebe2/1: Model comments
+    0a29b30f7fb664dd298f28d045ee783d/1: Writer revises
+    ca02c8fface03e82344137679c63060f/1: Non-experts’ ads drew more clicks, and their text moved close to the experts’.
+    3366848a805b841c0f27f2c2760d357d/1: ⟦1⟧Ghostwriter⟦/1⟧
+    4e82e3bcf4a6650167207421c8473c34/1: Model drafts
+    c1b2aa09f124bef0a7bbba5ca7f35b61/1: Writer edits
+    da98c823c399824be8eca70d86a4c849/1: No significant gain, and experts’ ads did worse.
+    da98c823c399824be8eca70d86a4c849/2: Writers stayed anchored on the model’s draft.
+    80031899c122871994f13b13fcba066a/1: '⟦1⟧Large Language Model in Creative Work: The Role of Collaboration Modality and
+      User Expertise, Management Science 2024⟦/1⟧'
+- number: 32
+  id: 0e1e7f03f2a7
+  strings:
+    a495d525362cda26853d2f2d494a9fc1/1: Writers felt the essay was most their own when the model helped plan, and least when
+      it drafted
+    37ff3c9771005e0a83ccbb737de8eeca/1: '253 people wrote a short argumentative essay with no model, or with model help at
+      one stage: an outline, a first draft, or revision suggestions. Each then rated “ownership” of the essay.'
+    bd32b80cc433b5806fdcb0b51ccbe135/1: Essay quality ran the other way. On a 0 to 9 scale, the model-drafted essays scored
+      7.27, against 5.69 with no model.
+    d5d227e426f7af14b6ec596d66db4aa5/1: Ownership is one survey item, and the essays were short.
+    10c1bb3455616775460c7b685be5acbf/1: '⟦1⟧From Planning to Revision: How AI Writing Support at Different Stages Alters Ownership,
+      DIS 2026⟦/1⟧'
+- number: 33
+  id: 0f062fbc3887
+  strings:
+    b66a9aef4c50b59f6e47fe1da1cbecaa/1: A polished write-up can hide which steps were hard
+    e68cb8b8ea721914532515dc51df1476/1: ⟦1⟧Mathematics in the Age of AI, Tao, submitted to the ICM 2026 proceedings⟦/1⟧
+- number: 34
+  id: 47c5db6b0dfe
+  strings:
+    6fb2300baabe75825488b6aefe19e044/1: Asked to refill a paper’s citations, models cited to disagree less often than the
+      authors had
+    83b524bbf4501a9612d73b5bfa6f742a/1: The citations were blanked out of 1,746 NLP conference papers from 2025, and six models
+      filled each slot back in.
+    83b524bbf4501a9612d73b5bfa6f742a/2: A judge model labelled every citation sentence as supporting, contrasting, or mentioning.
+    9fa2ea4f0e0f676b582d9852b019e54a/1: “Original” is the authors’ own text, and the dashed lines carry its rates across.
+    1cc64c5c29b215ff8d581c826a766652/1: This is a staged task, not a record of people writing with AI.
+    290fe75ca3fdca314578307cbca1111d/1: '⟦1⟧Citing Less Critically: LLMs Reshape the Rhetoric and Reach of Scientific Citation,
+      EMNLP 2026⟦/1⟧'
+- number: 35
+  id: 065215670cf3
+  strings:
+    05483921938799d2e124375c0490a116/1: Private, optional feedback from a model led more reviewers to revise their own reviews
+    50f2285cdf3f204bf50a9d8d8d72d9ac/1: ICLR 2025 randomly picked half of its 44k reviews.
+    50f2285cdf3f204bf50a9d8d8d72d9ac/2: About an hour after each was submitted, a model sent its reviewer notes on vague comments
+      and misreadings of the paper. Only the reviewer and the program chairs saw them.
+    ebbb216c0499715689bdc9852aef0794/1: The reviewer chose what to keep. They took up 17.7% of the feedback items.
+    9cb5287a991c2a6b830b53bda0ef36db/1: ⟦1⟧A large-scale randomized study of large language model feedback in peer review,
+      Nature Machine Intelligence 2026⟦/1⟧
+- number: 36
+  id: c2841a46acab
+  strings:
+    2db72d3d851dca204d03cdbac46d450b/1: Outline
+    6eecdb1040ed8479f24c6ecc787ea5f4/1: A. Writing a paper
+    6eecdb1040ed8479f24c6ecc787ea5f4/2: B. Figures and tables
+    6eecdb1040ed8479f24c6ecc787ea5f4/3: C. Writing with AI
+    6eecdb1040ed8479f24c6ecc787ea5f4/4: D. People, judgment and the work ahead
+- number: 37
+  id: 9c906f5129dd
+  strings:
+    c0d16171520a5c6b714036c2103491fe/1: Humans can be held accountable
+    bc96c7f6a06d4bafce0735cb7c2b11da/1: Widely attributed to IBM training, 1979.
+    c815ec4fbb6587efdcc53a87a55c7386/1: 'One case: the safety driver of a self-driving Uber test car that killed a pedestrian
+      in 2018.'
+    4de2c5af4d08153896b4448e913eeb6a/1: ⟦1⟧The IBM page, simonwillison.net, Feb 2025⟦/1⟧ · ⟦2⟧Moral Crumple Zones, Engaging
+      Science, Technology, and Society 2019⟦/2⟧
+- number: 38
+  id: 5ba96c21e131
+  strings:
+    bc89eea6bd619c5890166708fd57b35c/1: AI affirms users more than people do, and it shifts their judgment
+    c189d469c1e6e63acd21ac50f86e6bd6/1: 'Top: how often each of 11 models sides with the person asking for advice. Bottom:
+      after an agreeable reply, people felt more in the right and less willing to make amends.'
+    10affae013af2db095d7c09e9b1efa4c/1: ⟦1⟧Sycophantic AI Decreases Prosocial Intentions and Promotes Dependence, Science
+      2026⟦/1⟧ · arXiv version shown
+- number: 39
+  id: f2777e3a38e2
+  strings:
+    1da4b338ddb922f3510f0da43d29d2af/1: Arguing with evidence, an AI cut conspiracy belief for two months
+    034d6af22253d1a33681086c834da58f/1: 'Over 2,000 people who believed a conspiracy theory each had three rounds of conversation
+      with GPT-4 Turbo. Red: the model argued against their theory with evidence. Blue: it discussed an unrelated topic.'
+    ebb60aa2e4741720a90cda0efe8dcb73/1: Belief on a 0 to 100 scale. Only people starting above 50 took part.
+    3eb6ee46de286fb28d3b44bd271101d3/1: ⟦1⟧Durably Reducing Conspiracy Beliefs through Dialogues with AI, Science 2024⟦/1⟧
+      · preprint figure shown
+- number: 40
+  id: abee070a78ee
+  strings:
+    cb2c21881d85a35fefb052dcb9101979/1: The same AI reply felt more empathic when labelled as human
+    ab2332c3225c2c224e1080806004ef22/1: Nine studies, 6,282 participants. Each described an emotional situation and got an
+      AI-written empathic reply, labelled as from a person or from AI.
+    4561bdcf1140e2d1eeb7f623410c6288/1: Across the studies, people chose a human over AI when they sought emotional engagement.
+    f4516e41f5404e3fb8e028e26a066965/1: ⟦1⟧Comparing the Value of Perceived Human versus AI-Generated Empathy, Nature Human
+      Behaviour 2025⟦/1⟧
+- number: 41
+  id: 1c4a6fe9b69b
+  strings:
+    2e20b271330ca093f7a46d9beeda4109/1: A mentor gives more than skill
+    2ef2ee1a323a3e5f1326778e02bc2947/1: ⟦1⟧The Science of Effective Mentorship in STEMM, National Academies 2019, Table 2-1⟦/1⟧
+- number: 42
+  id: f556169d6784
+  strings:
+    6494b9a7555ff435d09440c13e94988d/1: Employment of 22-to-25-year-olds in AI-exposed jobs fell behind; older workers’ did
+      not
+    abdae75c8f720fc4815b190eecca617d/1: US payroll headcount, set to 1 in November 2022. Darker lines are occupations more
+      exposed to AI.
+    1c4bbe4079c72d5fcaa3f17cb35d8baa/1: The authors call these descriptive facts, not a causal estimate.
+    1a4ce170a2746a3fec55a47f3e7d7e00/1: ⟦1⟧Canaries in the Coal Mine?, Stanford Digital Economy Lab working paper, Aug 2026⟦/1⟧
+- number: 43
+  id: dc901d8a4d4b
+  strings:
+    be0dac233c2166f3589c3f5ce5c9abcf/1: Software developers aged 22 to 25 are 17% below their late-2022 headcount
+    e4c7c748b44a5ba7e99294de38563f64/1: The same authors’ monthly update, ADP payroll data through October 2026. Software
+      developers only, one line per age group, headcount set to 100 in November 2022.
+    abcdff08655f308ca889a5e6cca5df2f/1: Developers aged 41 to 49 are 21% above it.
+    0391f2f4484cb338e4cbfea8681bbea0/1: ⟦1⟧Canaries Dashboard, Stanford Digital Economy Lab, updated Oct 21, 2026⟦/1⟧
+- number: 44
+  id: 9377acd43123
+  strings:
+    ac875b5c763fc3f51d52451a4c466ead/1: Economists agree young workers are finding fewer jobs, and disagree about why
+    fd273e7e44465fdb6bd7323a94a6d602/1: Cleveland Fed, US
+    fd273e7e44465fdb6bd7323a94a6d602/2: Slower job finding, not more job losses, in the most AI-exposed occupations.
+    faeb99990a90a105d015d6497fc91109/1: NBER working paper, Denmark
+    faeb99990a90a105d015d6497fc91109/2: The same decline, but “not driven by firms adopting AI chatbots”.
+    3aaea615fac5f5675068b016134deb8e/1: New York Fed, US
+    3aaea615fac5f5675068b016134deb8e/2: Remote work makes it harder “to train and mentor new employees”.
+    a24887792a49a7ae9d710109f3689770/1: ⟦1⟧Job finding and AI, Cleveland Fed 2026⟦/1⟧ · ⟦2⟧Still Waters, NBER 2026⟦/2⟧ · ⟦3⟧Remote
+      work and young workers, NY Fed 2026⟦/3⟧
+- number: 45
+  id: 49477d6af8b9
+  strings:
+    3805dac2f7584eb47f976ed9d13a1081/1: What did we deliberately not automate, and why?
+    5556d3dda44f42595e9c5290bda31326/1: 'My own answer in building this course:'
+    2e85d94d099211d2079a366a308a17eb/1: The table of contents
+    2e85d94d099211d2079a366a308a17eb/2: Which questions the course asks, and in what order.
+    2a331395b375fdf087ae2c62df0f9c46/1: The syllabus design
+    2a331395b375fdf087ae2c62df0f9c46/2: How to connect lectures and labs, what student
+    a169cd9b2adf7420cd0db2fc2ebf5074/1: Verifying correctness
+    a169cd9b2adf7420cd0db2fc2ebf5074/2: Checking each claim against its source before it reaches a slide.
+    f4b978982e97981329f38f637e8eb876/1: 'All of your project summary:'
+    644d457d8453e70479d8883bb74c830d/1: The task
+    644d457d8453e70479d8883bb74c830d/2: One piece of work we could have handed to an agent and kept.
+    a0d6cd93bfa4494f6115cea216834653/1: The cost
+    a0d6cd93bfa4494f6115cea216834653/2: What automating it would have taken from us.
+    45007dc48dc8c1edcff1045b5ee36802/1: The evidence
+    45007dc48dc8c1edcff1045b5ee36802/2: What we would need to see before handing it over.

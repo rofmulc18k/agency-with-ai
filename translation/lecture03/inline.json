@@ -1,0 +1,281 @@
+{
+  "dbc124755561/b105bc48f4bfc4cd1db456e8f41615ee/4": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/agency-with-ai/materials\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "dbc124755561/241846ca754d4a81668d4cca1940e101/1": {
+    "tokens": {
+      "⟦1⟧": "<em>",
+      "⟦/1⟧": "</em>"
+    },
+    "attribute": false
+  },
+  "5f344afd221c/22b3b977a41e1f0a02e5c1640f74124e/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://x.com/karpathy/status/1886192184808149383\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://github.com/github/spec-kit\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "5f344afd221c/83294324e73f17e8c76d65c7af8a3979/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "5f344afd221c/5900874e2965e7af8e63314e55e095a9/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "3eeaa7f2d1db/9772c0e235bc2efe344f0dc09689ed6f/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/openclaw/openclaw\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://github.com/nousresearch/hermes-agent\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "569520627c0d/c611f91c506d396dd5de11266acac910/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1109/TSE.1986.6312940\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "5ab762cfbbc2/430d8834ed9d5acb1eed8b1ec0a8e8cd/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/shensquared/teaching-toolkit\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "5ab762cfbbc2/d7755cf2552a/1": {
+    "tokens": {
+      "⟦1⟧": "<br>"
+    },
+    "attribute": false
+  },
+  "e683bcd61d59/00eaf1e467df47a1ae383b1fd5871a32/1": {
+    "tokens": {
+      "⟦1⟧": "<em>",
+      "⟦2⟧": "<strong>",
+      "⟦/2⟧": "</strong>",
+      "⟦/1⟧": "</em>",
+      "⟦3⟧": "<em>",
+      "⟦4⟧": "<strong>",
+      "⟦/4⟧": "</strong>",
+      "⟦/3⟧": "</em>",
+      "⟦5⟧": "<em>",
+      "⟦6⟧": "<strong>",
+      "⟦/6⟧": "</strong>",
+      "⟦/5⟧": "</em>"
+    },
+    "attribute": false
+  },
+  "e683bcd61d59/2afc282e0e0f/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "e683bcd61d59/eacf010c9623/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "86477499f9cd/d71f7fb21cce/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://web.archive.org/web/2016/http://www.cs.umd.edu/class/spring2003/cmsc838p/Process/waterfall.pdf\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "4934a34956af/4c645be9150e626ac9db35cd4cb497a0/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://web.archive.org/web/2016/http://www.cs.umd.edu/class/spring2003/cmsc838p/Process/waterfall.pdf\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "8f50ed37cfc2/34adc360b17eb776b331d7cb39534c1c/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1109/2.59\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "e7a6fd10e26a/c363122d62b13419e680b3a09c6799cd/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.cs.unc.edu/techreports/86-020.pdf\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "0a9db4338a10/87f16863b945cf6f51735223ab502c03/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1145/3797105\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "1d2ef66701e6/7d6381bc908e/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1145/3797105\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "8d9711adf4f7/9f6ab5da249b/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1145/3797105\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "00832a312bb8/0bf8dd74ccff2037567d39ae3408cced/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2505.06120\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "e9f60adcee3d/0f40c7e4230970edc7eecbb633f0a544/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2505.13360\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "bea6f9ca7e7b/d928f5908fac216d0977203641a562f2/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2603.04177\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "30d05637ad0e/a86e05df2ab7379eb8bb6688f4870106/1": {
+    "tokens": {
+      "⟦1⟧": "<em>",
+      "⟦/1⟧": "</em>"
+    },
+    "attribute": false
+  },
+  "9743624bdbfe/0d2d6acf02fa7d13b02b5536f81339e2/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://crawshaw.io/blog/agent-principal-agent\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://doi.org/10.2307/1882010\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "4ccac4b3e826/616a69c61f468c65f35addf101e50b8e/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "4ccac4b3e826/1281a11295dc180e50236d47a4df06ca/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/addyosmani/agent-skills/blob/main/skills/spec-driven-development/SKILL.md\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "4ccac4b3e826/2e7e77db426a/1": {
+    "tokens": {
+      "⟦1⟧": "<em>",
+      "⟦2⟧": "<strong>",
+      "⟦/2⟧": "</strong>",
+      "⟦/1⟧": "</em>"
+    },
+    "attribute": false
+  },
+  "8a27ebfb6334/d1e41e7e3545cfafbcaa6e52e35f44c1/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/openai/openai-cookbook/blob/5986832a554169dc87285b1b0b396941f235a62e/examples/data/oai_docs/prompt-engineering.txt\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "278aa10e7fcb/2f112b970b1ed7b97a8a82fbd9f72d65/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1016/0167-6423(93)90021-G\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "06583e908025/98464b7479bb78481064c700d0d27b68/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1016/0167-6423(93)90021-G\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "8fa62c631cfe/04c76516ae12d4742d9c3885c055cf69/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/html/2604.21505v3#S3.SS3\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "8fa62c631cfe/2e332f052e39/1": {
+    "tokens": {
+      "⟦1⟧": "<br>"
+    },
+    "attribute": false
+  },
+  "066df0e6cecb/c4bd59efc989f441a22709090d859bbe/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2603.26233\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://arxiv.org/abs/2502.13069\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "0d4a621a20d3/265636eeb80904073817e6ad91024092/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1109/RE.2009.9\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://web.mit.edu/6.102/www/sp26/classes/02-testing/\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "0d4a621a20d3/bd3a10d764e9/1": {
+    "tokens": {
+      "⟦1⟧": "<br>",
+      "⟦2⟧": "<br>"
+    },
+    "attribute": false
+  },
+  "99117204dc7a/2c80732cd15ad5e8db1a85a118439f09/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://press.uchicago.edu/ucp/books/book/chicago/T/bo6035368.html\" style=\"color: inherit; text-decoration: none;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "539f411b6e98/8f754782f8bfc4290906bb08a5a210a0/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.law.cornell.edu/supremecourt/text/378/184\" target=\"_blank\" style=\"color: inherit; text-decoration: none;\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  }
+}

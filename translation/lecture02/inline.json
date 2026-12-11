@@ -1,0 +1,478 @@
+{
+  "w02-title/b3c7debe0d5a439ab168d29436889391/4": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://github.com/agency-with-ai/materials\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "w02-title/5f764f746dc842e89574e38527014a00/1": {
+    "tokens": {
+      "⟦1⟧": "<em>",
+      "⟦/1⟧": "</em>"
+    },
+    "attribute": false
+  },
+  "fb4d30d41d37/cf61787b6c88be9add1e29b6494c87d6/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "fb4d30d41d37/7a046e886401356616d09cac0351b9d2/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://deploymentsafety.openai.com/gpt-5-6-august-update/model-safety-training-and-evaluation\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "05f96d0ccdfa/22092da3701b3d9f8ed3f3a8e77c6c2c/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/pdf/1812.01243v10#page=4\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "fb40b7f388b6/5bcc3e9a87591f88807858713452a62d/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://chatgpt.com/share/6aa301e3-3c94-83ea-8a43-0a8a1b45d98a\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "6443f0ce49a4/56ea7b626017b2089db49006a4123023/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "6443f0ce49a4/6aa74a0618d68fe335a014fc98ec7a73/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://proceedings.iclr.cc/paper_files/paper/2026/file/615675cc6e94ddb1a783904fb178b5f6-Paper-Conference.pdf\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "85e4e99a5843/ac447698935ecd5f22f3bac4e14521d4/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1038/s41586-024-07421-0\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "318c22b2c7f9/d826ebe3527060c0a35b42b0350f301e/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2502.04313\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "b3db8a724fc8/2c440efebe872daf2af09cfdedc4f9cb/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://claude.ai/share/f434434e-130f-4953-b0b6-b9269067ba0a\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "76d30e43defd/17f98452e558fc4d96d4944cf94dfa2e/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://claude.ai/share/f434434e-130f-4953-b0b6-b9269067ba0a\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://arxiv.org/pdf/1812.01243v10#page=7\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "e08a2915c1c6/894954b08f71/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1037/0033-295X.84.3.231\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://doi.org/10.1037/0033-295X.87.3.215\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "f047acea2090/df052976521e/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1037/0033-295X.84.3.231\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://doi.org/10.1037/0033-295X.87.3.215\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "3c7716dafd85/899033f698c8684994569b4baaa456b3/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2503.08679\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "ae208996d9ae/84fb6bb1d87f645eec677e7944498b1a/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"font-weight: bold;\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "ae208996d9ae/bbeea361ead79ed1dd2accd569b2b3dd/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://proceedings.iclr.cc/paper_files/paper/2026/file/ea21628f0fc0de542373be4c88343478-Paper-Conference.pdf\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://manifest.build/blog/why-we-deprecated-our-llm-router/\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "5ae3e00209e9/73ead922155e84e73f5c53dccff2a335/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"font-weight: bold;\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "5ae3e00209e9/919e92b5005bf55b42f7d72f2bfb9306/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.nature.com/articles/s41586-026-10644-y\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://cdn.openai.com/pdf/scientific-computing-in-the-age-of-agentic-ai-an-exploratory-field-report.pdf\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/2⟧": "</a>",
+      "⟦3⟧": "<a href=\"https://arxiv.org/abs/2607.27191\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/3⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "48ede86c1911/10f00a67067f70ca0644ea8adf61b45c/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "48ede86c1911/d97e52c9dacbdeda11070602a4940888/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://mathlab.drummerduck.com/p/goemans-unsplittable-flow\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://vibemathed.com/problem/dinitz-garg-goemans-unsplittable-flow\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "35024eb6b3fb/ed402649034d88784feb0212571bb0ac/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"font-weight: bold;\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "35024eb6b3fb/4c93d2c46a771ac15c2547ae40ec508f/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://mathlab.drummerduck.com/p/goemans-unsplittable-flow\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "6abb23606465/4b2201fea3b959c42996567ce16f968e/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>",
+      "⟦2⟧": "<br>",
+      "⟦3⟧": "<span style=\"color:#555;\">",
+      "⟦/3⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "6abb23606465/4543b44f9a5d4c16fbb57ee1d26f82a8/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-proof.pdf\" style=\"color:inherit;text-decoration:underline;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "6abb23606465/2359632c5919343207d9930dbbbe1327/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>",
+      "⟦2⟧": "<br>",
+      "⟦3⟧": "<span style=\"color:#555;\">",
+      "⟦/3⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "6abb23606465/70c0e8d3d0fa21405a049cf11f4f213d/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://isa-afp.org/entries/Jacobian_Counterexample.html\" style=\"color:inherit;text-decoration:underline;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "6abb23606465/c4ed5de0abc5796d06afd4fbbd3eb6db/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>",
+      "⟦2⟧": "<br>",
+      "⟦3⟧": "<span style=\"color:#555;\">",
+      "⟦/3⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "6abb23606465/1cdd5fd02a532dfb20b3400ddaf1e01d/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2608.05044\" style=\"color:inherit;text-decoration:underline;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "6abb23606465/53f4c25182a3665e1d0e67684faa8fa9/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>",
+      "⟦2⟧": "<br>",
+      "⟦3⟧": "<span style=\"color:#555;\">",
+      "⟦/3⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "6abb23606465/9507b96218665053b481092447d875ce/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2609.15979\" style=\"color:inherit;text-decoration:underline;\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "6abb23606465/9576e83ae232c64508ac4a9113eb3d7f/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2605.20695\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://terrytao.wordpress.com/2026/07/21/a-digestion-of-the-jacobian-conjecture-counterexample/\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/2⟧": "</a>",
+      "⟦3⟧": "<a href=\"https://arxiv.org/abs/2608.05044\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/3⟧": "</a>",
+      "⟦4⟧": "<a href=\"https://arxiv.org/abs/2609.15979\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/4⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "c79b2b38a5bf/139ea3f648af52eee4a9f6b475be6ed5/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"font-weight: bold;\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "c79b2b38a5bf/669142e4e1ff7da894ea9803a1dce143/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"font-weight: bold;\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "c79b2b38a5bf/a85fe30a259b22bbb08ee1762da070d1/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"font-weight: bold;\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "c79b2b38a5bf/6d3e20a9ce11b0c42407fd8d42f98f2c/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"font-weight: bold;\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "c79b2b38a5bf/6ff02b78018becd7ace0337df8e4a27b/1": {
+    "tokens": {
+      "⟦1⟧": "<span style=\"font-weight: bold;\">",
+      "⟦/1⟧": "</span>"
+    },
+    "attribute": false
+  },
+  "c79b2b38a5bf/83588b3f00f9d7374a476b970864c27a/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://terrytao.wordpress.com/2026/07/21/a-digestion-of-the-jacobian-conjecture-counterexample/\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://github.com/google-deepmind/formal-conjectures/pull/4474\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/2⟧": "</a>",
+      "⟦3⟧": "<a href=\"https://isa-afp.org/entries/Jacobian_Counterexample.html\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/3⟧": "</a>",
+      "⟦4⟧": "<a href=\"https://arxiv.org/abs/2609.17795\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/4⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "81161d1dd5bf/c7676fa4994b4b6832c128097098536e/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "81161d1dd5bf/6abccbd4dec02647af76b550b900a14f/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.erdosproblems.com/forum/thread/333\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://users.renyi.hu/~p_erdos/1977-05.pdf\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "3508252bdab4/fd07c1706e0c/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1145/361219.361220\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://doi.org/10.1108/eb026526\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/2⟧": "</a>",
+      "⟦3⟧": "<a href=\"https://arxiv.org/abs/2609.01432\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/3⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "f06fb93ee0ac/a94d357bc6128579d004d3a007da9704/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.nature.com/articles/s41586-024-07371-7\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://chatgpt.com/share/6aa33d1b-d10c-83ea-a19c-5efc04741a02\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/2⟧": "</a>",
+      "⟦3⟧": "<a href=\"https://claude.ai/share/00cba0b6-a30d-4116-b0d9-ea8b5b71cfca\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/3⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "w02-recipe/12ceb03190a8970d01e29006e3301f7b/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "w02-recipe/12ceb03190a8970d01e29006e3301f7b/2": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "w02-recipe/12ceb03190a8970d01e29006e3301f7b/3": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "w02-recipe/12ceb03190a8970d01e29006e3301f7b/4": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "ebfc1d9aa5a8/e7061b566f58b2107bf8a9cd25e06c7a/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "ebfc1d9aa5a8/350d810a76d65fc8765b15a5ff73247b/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.darpa.mil/about/heilmeier-catechism\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "1a2ad31a144f/363e012243262e101b46008a19d091e9/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://arxiv.org/abs/2608.16753\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "916f00fa072c/85a5d21b9ff3f27868026e9b682e126a/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "916f00fa072c/c80a239a565ad71ec838a3e3715fe94e/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://doi.org/10.1037/0278-7393.4.6.592\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "4c62902332e5/cb0a049615f08f187ebedcd224bdf477/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "4c62902332e5/c0483002b94dfdf048106a4f4b5088f8/2": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "4c62902332e5/500ebcdd8734be07560b82f85bd56378/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "3904c0c10d51/60e7a40ac8be0441a935b9d78a42cd26/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://chatgpt.com/share/6aab6075-ef74-83ea-8ac1-9216d7ceb3b1\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://chrisg777.github.io/blog/2026/instructpix2pix-learning-to-follow-image-editing-instructions/\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/2⟧": "</a>",
+      "⟦3⟧": "<a href=\"https://arxiv.org/abs/2211.09800\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/3⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "0e737c4cfec3/10f873fd52103015a2836b66c14dbd88/1": {
+    "tokens": {
+      "⟦1⟧": "<strong>",
+      "⟦/1⟧": "</strong>"
+    },
+    "attribute": false
+  },
+  "0e737c4cfec3/e77539d3118ee2aed40ac93f416d97d9/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "134dc9e4f66f/05858aee96a63917a3943acc56b3f74f/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://niklas-luhmann-archiv.de/nachlass/zettelkasten\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/1⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "d9bd49fb6f3b/4ca6dc87c637d2e0327f10f29b51afba/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://arxiv.org/abs/2602.01450\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  },
+  "5ea49fabbfa6/5ec17c8c7003/1": {
+    "tokens": {
+      "⟦1⟧": "<a href=\"https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://arxiv.org/abs/2602.01450\" style=\"color: inherit; text-decoration: underline; text-decoration-color: rgb(175, 175, 175);\" target=\"_blank\">",
+      "⟦/2⟧": "</a>"
+    },
+    "attribute": false
+  }
+}
