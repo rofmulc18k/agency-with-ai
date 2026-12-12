@@ -14,7 +14,7 @@
 | [第 4 讲 · 编程的抽象阶梯](../build/zh-Hans/lecture04/index.html) | [YAML](lecture04/zh-Hans.yaml) | [按页读图](lecture04/figures.zh-Hans.md) |
 | [第 5 讲 · 运行框架](../build/zh-Hans/lecture05/index.html) | [YAML](lecture05/zh-Hans.yaml) | [按页读图](lecture05/figures.zh-Hans.md) |
 | [第 6 讲 · 多智能体：越多越好？](../build/zh-Hans/lecture06/index.html) | [YAML](lecture06/zh-Hans.yaml) | [按页读图](lecture06/figures.zh-Hans.md) |
-| [第 7 讲 · 外包的数据](../build/zh-Hans/lecture07/index.html) | [YAML](lecture07/zh-Hans.yaml) | [按页读图](lecture07/figures.zh-Hans.md) |
+| [第 7 讲 · 把数据工作交出去](../build/zh-Hans/lecture07/index.html) | [YAML](lecture07/zh-Hans.yaml) | [按页读图](lecture07/figures.zh-Hans.md) |
 | [第 8 讲 · 一身两职（AI 既写又评）](../build/zh-Hans/lecture08/index.html) | [YAML](lecture08/zh-Hans.yaml) | [按页读图](lecture08/figures.zh-Hans.md) |
 | [第 9 讲 · 把评估当作实验设计](../build/zh-Hans/lecture09/index.html) | [YAML](lecture09/zh-Hans.yaml) | [按页读图](lecture09/figures.zh-Hans.md) |
 | [第 10 讲 · 基础版 Transformer 之外的机制](../build/zh-Hans/lecture10/index.html) | [YAML](lecture10/zh-Hans.yaml) | [按页读图](lecture10/figures.zh-Hans.md) |
@@ -52,7 +52,7 @@ python tools/slides_i18n.py compose --locale zh-Hans lecture01
 
 课程用语参见[译词表](GLOSSARY.md)。
 
-审校时优先参照[用户反馈原文](PREFERENCES.zh-Hans.md)，再用[中文译稿审校检查单](REVIEW-CHECKLIST.zh-Hans.md)逐页复核。检查单以第 5 讲为例，列出了原文、旧译、改译和判断依据。
+审校时优先参照[用户反馈原文](PREFERENCES.zh-Hans.md)，再用[中文译稿审校检查单](REVIEW-CHECKLIST.zh-Hans.md)逐页复核。检查单以第 5、8 讲为例，列出了改译和判断依据。
 
 ## 原作与许可
 

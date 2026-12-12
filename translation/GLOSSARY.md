@@ -35,7 +35,7 @@
 | abstraction leak / broken abstraction | 抽象泄漏／底层违约 | 前者意味着底层细节影响了当前任务，且并未超出该层的约定。后者指底层没守住自己的约定。 |
 | enforcement / hook | 强制执行／钩子 | 第 4 讲用钩子来说明运行时怎样落实规则。 |
 | acceptance test | 验收测试 | 与「实验验收」分开，后者是课程环节。 |
-| observability / controllability | 可观测性／可控性 | 第 5 讲前者问运行时有什么能查，后者问哪些事情能由人控制。 |
+| observability / controllability | 可观测性／可控性 | 第 5 讲前者问人能看到哪些输入和运行记录，后者问人能在哪些环节介入、限制或改变系统行为。 |
 | transcript / trace | 会话记录／运行轨迹 | 第 5、6 讲区分交回的摘要和可查的原始记录。trace 也可按上下文写「运行记录」。 |
 | compaction | 上下文压缩 | 在第 5 讲的对话场景，压缩是用摘要替代对话历史。 |
 | reference monitor / least privilege / separation of privilege | 参考监视器／最小权限／权限分离 | 第 5 讲的安全设计术语。权限分离以两人各持一把钥匙作比喻。 |
@@ -48,7 +48,8 @@
 | data leakage / near-duplicate / provenance | 数据泄漏／近似重复项／数据溯源 | 第 7 讲的训练与测试串数据称「数据泄漏」。密钥或私人信息对外流出时用「泄露」。 |
 | covariate shift / label shift / concept shift | 协变量偏移／标签偏移／概念偏移 | 第 7 讲依次看输入分布、标签比例和判定规则。分布的 support 译作「支撑集」。 |
 | schema check / answer key | 结构校验／标准答案 | 前者检查数据是否符合规定的结构。后者可作为评估的参照，本身也可能有错。 |
-| position bias / style bias / self-enhancement bias | 位置偏差／文风偏差／偏爱自己生成的答案 | 第 8 讲按两份回答的顺序、写法和出处讨论偏好。用词和语气涉及文风，Markdown 涉及格式。 |
+| position bias | 回答顺序偏差 | 第 8 讲指评判模型可能因两份回答的呈现顺序而偏向其中一份。第 9 讲选择题的 position 则是正确选项排在 A、B、C、D 中哪一项。 |
+| style bias / self-enhancement bias | 排版偏差或文风偏差／偏爱自己生成的回答 | 第 8 讲第 6 页测 Markdown 排版，第 7 页比较用词和语气。Self-enhancement 指评判模型偏爱自己写的回答。 |
 | rubric / contextual calibration | 评分细则／上下文校准 | 第 8 讲的上下文校准用类似任务的人工评分作基准。 |
 | reward model / reward hacking | 奖励模型／奖励投机 | 口语中可说「钻奖励的空子」。第 8 讲区分所测奖励与实际质量。 |
 | RLHF / RLAIF | 基于人类反馈的强化学习／基于 AI 反馈的强化学习 | 幻灯片保留缩写。涉及偏好标签时，按原文说明标签由谁给出，标准由谁选定。 |
